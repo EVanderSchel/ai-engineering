@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Bike_Report"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "8ca16f6d-bbd9-b7c5-489e-b266e1a473c3"
+  }
+}
