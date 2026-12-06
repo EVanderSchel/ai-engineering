@@ -1,0 +1,40 @@
+{
+  "formatVersion": "202502",
+  "computeEngineSettings": {
+    "allowModernEvaluationEngine": true
+  },
+  "name": "Dataflow 1",
+  "queryGroups": [],
+  "documentLocale": "en-US",
+  "queriesMetadata": {
+    "DefaultDestination": {
+      "queryId": "ac43604f-9764-4ee0-82ff-0ba8067406f4",
+      "queryName": "DefaultDestination",
+      "isHidden": true,
+      "loadEnabled": false
+    },
+    "orders": {
+      "queryId": "0ed302d4-1ba8-4c85-9da1-291ac4bdb3d5",
+      "queryName": "orders",
+      "loadEnabled": false
+    },
+    "orders_DataDestination": {
+      "queryId": "3206c4a6-dfed-4e35-96ab-bf4f1af253cb",
+      "queryName": "orders_DataDestination",
+      "isHidden": true,
+      "loadEnabled": false
+    }
+  },
+  "connections": [
+    {
+      "path": "Lakehouse",
+      "kind": "Lakehouse",
+      "connectionId": "{\"ClusterId\":\"cfb17970-4b43-4a65-b986-e76cb277e244\",\"DatasourceId\":\"d5abf88f-b0eb-46a5-87f5-7c43fdb4690f\"}"
+    },
+    {
+      "path": "https://raw.githubusercontent.com/MicrosoftLearning/dp-data/main/orders.csv",
+      "kind": "Web",
+      "connectionId": "{\"ClusterId\":\"cfb17970-4b43-4a65-b986-e76cb277e244\",\"DatasourceId\":\"22df4161-69cb-431f-8146-1a393dee078a\"}"
+    }
+  ]
+}

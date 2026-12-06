@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "KQLQueryset",
+    "displayName": "Bike_Queryset",
+    "description": "Bike_Queryset"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "bff51ace-6a2f-9ce4-4ff3-09958c494358"
+  }
+}
