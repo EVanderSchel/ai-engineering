@@ -11,7 +11,7 @@
 # same image runs locally, in tests and in Lambda. x86_64 (the build machine's architecture).
 
 # AWS's Python 3.14 Lambda base image, pinned by digest so a rebuild gets the same OS and runtime.
-FROM public.ecr.aws/lambda/python:3.14@sha256:ada43e932bb0126f892fd935622eaab1199129865d7164ae66a06bcbbd975be0
+FROM public.ecr.aws/lambda/python:3.14@sha256:696a370244496a9da31a2c3348392e1c5547947b3d681fb3cee3dbf8b0f312a6
 
 # Dependencies first (a separate layer, rebuilt only when the lock changes): exactly the versions in uv.lock,
 # with their hashes checked, runtime dependencies only. uv is used only at build time and isn't in the image.
