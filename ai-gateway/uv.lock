@@ -77,7 +77,7 @@ compare = [
     { name = "langchain-openai", specifier = "==1.8.5" },
 ]
 dev = [
-    { name = "botocore", extras = ["crt"], specifier = ">=1.44.9" },
+    { name = "botocore", extras = ["crt"], specifier = ">=1.44.15" },
     { name = "httpx", specifier = ">=0.28" },
     { name = "langchain-core", specifier = "==1.8.4" },
     { name = "langchain-openai", specifier = "==1.8.5" },
