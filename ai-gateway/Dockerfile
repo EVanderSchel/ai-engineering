@@ -6,7 +6,7 @@
 # onto a clean Python base, so the image carries no build tools, no uv, no tests and no dev packages. Both base
 # images are pinned by digest: a rebuild gets exactly these, until they're updated on purpose.
 
-FROM python:3.14.10-slim@sha256:9aaa474097d094040649f2162a627c0049b408f52138d980916788d80f04802f AS build
+FROM python:3.14.10-slim@sha256:f57c4c23b985d95deea5bc5249e2f9c8a512b4cc9d5d3fd31900cbd2f5f0a604 AS build
 COPY --from=ghcr.io/astral-sh/uv:0.12.21@sha256:a7aed3216253ee804de3e2d8afa5073baa1a177335345d43845cd4165e43b711 /uv /bin/uv
 # Compile to bytecode now (faster start), copy files rather than link them (the venv moves to another stage), and use
 # the base image's Python, never a downloaded one.
@@ -16,7 +16,7 @@ COPY pyproject.toml uv.lock ./
 # Exactly uv.lock's versions, checksums verified (--frozen fails instead of re-resolving); production packages only.
 RUN uv sync --frozen --no-dev --no-install-project
 
-FROM python:3.14.10-slim@sha256:9aaa474097d094040649f2162a627c0049b408f52138d980916788d80f04802f
+FROM python:3.14.10-slim@sha256:f57c4c23b985d95deea5bc5249e2f9c8a512b4cc9d5d3fd31900cbd2f5f0a604
 # A user with no login and no home: the process can't write to the code or the system.
 RUN groupadd --system --gid 10001 gateway && useradd --system --uid 10001 --gid gateway --no-create-home gateway
 WORKDIR /app
