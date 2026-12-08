@@ -16,6 +16,7 @@ from providers import ProviderError
 from stub_provider import StubProvider
 
 SECRET = "my card is 4111 1111 1111 1111"  # stands in for content that must never reach a log
+# Search for "4111 1111", not "4111": request IDs are random hex and sometimes contain "4111".
 
 
 @pytest.fixture
@@ -58,7 +59,7 @@ def test_a_completion_gets_one_line_with_what_happened_and_no_content(client, li
     assert line["fallback"] is False and line["duration_ms"] >= 0
     assert "cost_usd" not in line  # no price list without a database: left out, not written as null
     text = json.dumps(line)
-    assert "4111" not in text and "Stub reply" not in text  # neither the question nor the answer
+    assert "4111 1111" not in text and "Stub reply" not in text  # neither the question nor the answer
 
 
 def test_a_stream_is_logged_after_its_last_event_with_the_first_token_time(client, lines):
@@ -126,7 +127,7 @@ def test_guardrail_findings_are_logged_as_kinds_only(lines):
         chat(TestClient(app), stream=stream)
     plain, streamed = lines()
     assert plain["guardrails"] == streamed["guardrails"] == "pii_input=flagged:card"
-    assert "4111" not in json.dumps([plain, streamed])
+    assert "4111 1111" not in json.dumps([plain, streamed])
 
 
 def test_health_checks_are_not_logged(client, lines):
