@@ -6,11 +6,11 @@ requires-python = ">=3.14,<3.15"
 # Direct dependencies; exact versions with checksums live in uv.lock. Install with `uv sync`.
 # Added by the steps that need them (the gateway service in step 2, PostgreSQL in step 4, ...).
 dependencies = [
-    "anthropic>=2.14.0",
-    "boto3>=1.44.15",
-    "fastapi>=0.165.0",
-    "httpx2>=2.17.0",
-    "opentelemetry-api>=1.45.2",
+    "anthropic>=2.17.0",
+    "boto3>=1.44.19",
+    "fastapi>=0.165.2",
+    "httpx2>=2.18.0",
+    "opentelemetry-api>=1.46.1",
     "opentelemetry-exporter-otlp-proto-http>=1.45.2",
     "opentelemetry-sdk>=1.45.2",
     "prometheus-client>=0.26.0",
@@ -27,7 +27,7 @@ lint = [
 dev = [
     "botocore[crt]>=1.44.15",
     "httpx>=0.29.0",
-    "openai>=3.60.0",
+    "openai>=3.65.0",
     "pytest>=9.2.0",
     { include-group = "lint" },
     { include-group = "classifier" },
@@ -42,8 +42,8 @@ classifier = [
 ]
 # Step 10 stage 4: a LangChain app run against both gateways (src/langchain_app.py); in dev so CI runs its tests.
 compare = [
-    "langchain-core==1.8.5",
-    "langchain-openai==1.8.5",
+    "langchain-core==1.9.2",
+    "langchain-openai==1.8.7",
 ]
 
 [tool.uv]
