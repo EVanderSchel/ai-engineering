@@ -1,0 +1,96 @@
+name: docs-assistant CI
+
+# Pull requests always start this workflow; the `changes` job decides whether docs-assistant/ was touched.
+# If not, the other jobs are skipped, and GitHub counts a skipped job as passing (same pattern as ai-gateway).
+on:
+  push:
+    branches: [main]
+    paths:
+      - "docs-assistant/**"
+      - ".github/workflows/docs-assistant-ci.yml"
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  changes:
+    name: docs-assistant-changes
+    runs-on: ubuntu-latest
+    outputs:
+      project: ${{ steps.filter.outputs.project }}
+    steps:
+      - name: Check out code
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 2
+      - name: Detect changes to docs-assistant/
+        id: filter
+        run: |
+          if [ "${{ github.event_name }}" != "pull_request" ]; then
+            echo "project=true" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          if git diff --name-only HEAD^1 HEAD | grep -qE '^(docs-assistant/|\.github/workflows/docs-assistant-ci\.yml$)'; then
+            echo "project=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "project=false" >> "$GITHUB_OUTPUT"
+          fi
+
+  python:
+    name: docs-assistant-python
+    needs: changes
+    if: needs.changes.outputs.project == 'true'
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: docs-assistant/python
+    steps:
+      - name: Check out code
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Set up uv
+        uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
+        with:
+          version: "0.12.21"
+      - name: Check uv.lock matches pyproject.toml
+        run: uv lock --check
+      - name: Lint
+        run: uv run --frozen ruff check . && uv run --frozen ruff format --check .
+      - name: Test
+        run: uv run --frozen pytest
+      - name: Audit dependencies
+        run: bash security/audit.sh
+
+  ts:
+    name: docs-assistant-ts
+    needs: changes
+    if: needs.changes.outputs.project == 'true'
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: docs-assistant/ts
+    steps:
+      - name: Check out code
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Set up pnpm (the version in package.json's packageManager)
+        uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+        with:
+          package_json_file: docs-assistant/ts/package.json
+      - name: Set up Node
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: "24"
+          cache: pnpm
+          cache-dependency-path: docs-assistant/ts/pnpm-lock.yaml
+      - name: Install (exactly the lock file)
+        run: pnpm install --frozen-lockfile
+      - name: Lint
+        run: pnpm lint
+      - name: Type-check
+        run: pnpm typecheck
+      - name: Test
+        run: pnpm test
+      - name: Build
+        run: pnpm build
+      - name: Audit dependencies
+        run: pnpm audit --audit-level=moderate
