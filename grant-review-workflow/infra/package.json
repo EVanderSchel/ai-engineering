@@ -8,10 +8,10 @@
     "synth": "cdk synth --strict"
   },
   "devDependencies": {
-    "@swc/core": "^1.16.22",
+    "@swc/core": "^1.16.30",
     "@swc/jest": "^0.2.39",
     "@types/jest": "^30",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "aws-cdk": "2.1149.0",
     "jest": "^30",
     "tsx": "^4.23.0",
