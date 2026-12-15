@@ -1,3 +1,13 @@
 # Known vulnerabilities that were reviewed and judged not to apply to this project.
 # security/audit.sh (CI check grant-review-workflow-audit) fails on any vulnerability NOT listed here.
 # Format: ID, then why it's accepted. Remove an entry once a fixed version is adopted.
+#
+# orjson, reviewed 2026-12-14. Four advisories published 2026-12-08 to 12-10 cover every version up to
+# 3.13.0, the latest release; no fixed version exists. orjson comes only through langgraph-sdk (the
+# client for LangGraph's hosted platform, unused: the graph runs in-process) and langsmith (tracing,
+# not configured), which LangGraph and LangChain require. This project never calls orjson itself.
+# Remove these once a fixed orjson is released and adopted.
+PYSEC-2026-4403  orjson: hash collisions in loads() can substitute one JSON object key for another
+PYSEC-2026-4404  orjson: heap buffer overflow in dumps() serializing strings followed by numbers
+PYSEC-2026-4405  orjson: use-after-free in loads() decoding a released memoryview
+PYSEC-2026-4406  orjson: heap buffer overflow in dumps() closing nested arrays

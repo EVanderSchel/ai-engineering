@@ -10,3 +10,13 @@ PYSEC-2026-311   chromadb: unauthenticated code execution via the server's colle
 PYSEC-2026-3814  chromadb: authenticated code execution via the server's collection endpoint
 PYSEC-2026-3815  chromadb: RBAC provider ignores which tenant/database a permission applies to
 PYSEC-2026-3813  chromadb: authenticated users can access other tenants' collections
+#
+# orjson, reviewed 2026-12-14. Four advisories published 2026-12-08 to 12-10 cover every version up to
+# 3.13.0, the latest release; no fixed version exists. orjson comes only through chromadb, which
+# requires it, and chromadb may call it when serializing stored data, so the affected code can run.
+# Accepted while the deployed API is offline (the Azure trial ended 2026-11-01) and no fix exists:
+# revisit before redeploying, and remove these once a fixed orjson is released and adopted.
+PYSEC-2026-4403  orjson: hash collisions in loads() can substitute one JSON object key for another
+PYSEC-2026-4404  orjson: heap buffer overflow in dumps() serializing strings followed by numbers
+PYSEC-2026-4405  orjson: use-after-free in loads() decoding a released memoryview
+PYSEC-2026-4406  orjson: heap buffer overflow in dumps() closing nested arrays
