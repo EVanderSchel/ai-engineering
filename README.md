@@ -10,6 +10,7 @@ Hands-on projects built while upskilling toward an AI Engineer role. Each folder
 | [ntee-classification](ntee-classification/) | Fine-tune vs. prompt on one task, nonprofit mission statement to NTEE category, released as `ntee-classification-v1.0.0`: a TF-IDF baseline, prompted Claude and LoRA fine-tuned Qwen2.5 models compared on held-out accuracy, latency and cost (a 1.5B model within a point of Claude Sonnet at 1/400th the cost), plus a data-size curve, a confidence cascade that matched Sonnet at 56% of its cost, and an error analysis with a blind label check | Python 3.14, uv, scikit-learn, Claude API, Hugging Face (PEFT/LoRA), Google Colab, matplotlib, GitHub Actions |
 | [grant-review-workflow](grant-review-workflow/) | A multi-step agent workflow on AWS that reviews nonprofit grant applications, released as `grant-review-workflow-v1.0.0`: extraction, classification, research and scoring with Claude on Amazon Bedrock, orchestrated with LangGraph, with durable checkpoints, human review in a React UI behind Cognito sign-in, evals, infrastructure as code, and a measured comparison with Step Functions | Python 3.14, uv, Amazon Bedrock (Claude), LangGraph, AWS Step Functions, DynamoDB, AWS CDK (TypeScript), React, Cognito, API Gateway, CloudFront, GitHub Actions |
 | [ai-gateway](ai-gateway/) | An AI gateway with self-hosted, optimized inference on Kubernetes, released as `ai-gateway-v1.0.0`: one OpenAI-compatible API in front of Claude (Anthropic API and Bedrock) and small self-hosted models, with routing and fallback, per-team keys, rate limits and budgets, guardrails, cost tracking, observability, eval-gated prompt changes, a measured comparison with LiteLLM, and the chart run on kind and Amazon EKS | Python 3.14, uv, FastAPI, PostgreSQL, Kubernetes (kind, Helm, Amazon EKS, eksctl), llama.cpp, vLLM, ONNX Runtime, OpenTelemetry, Prometheus, Grafana, k6 |
+| [docs-assistant](docs-assistant/) | *In progress.* A documentation assistant that combines RAG and MCP: answers questions about FastAPI from its docs, issues and code with citations, through a TypeScript MCP server and a VS Code extension, fed by a Python ingestion and eval pipeline, with hand-built hybrid search on pgvector measured against Azure AI Search | Python 3.14, uv, TypeScript, Node.js, pnpm, MCP (TypeScript SDK), PostgreSQL, pgvector, Azure AI Search, VS Code extension API, Vitest, pytest |
 | [ci-cd-workflow](ci-cd-workflow/) | A complete CI/CD pipeline built one stage at a time around a small FastAPI service: tests, lint gates, Docker, container registry, staged deployments with approval, and versioned releases | GitHub Actions, Docker, GHCR, Render, pytest, ruff |
 | [skills-training](skills-training/) | Guided notebooks learning deep-learning frameworks side by side, from tensors and autograd to an MNIST classifier | TensorFlow, Keras, PyTorch, Jupyter |
 
@@ -61,13 +62,14 @@ Hands-on projects built while upskilling toward an AI Engineer role. Each folder
 - **ntee-classification:** `ntee-classification-test`, `-lint`, `-audit`.
 - **grant-review-workflow:** `grant-review-workflow-test`, `-lint`, `-audit`.
 - **ci-cd-workflow:** `ci-cd-workflow-lint`, `-test`, `-build`.
+- **docs-assistant:** `docs-assistant-python` (lock check, lint, tests, audit) and `docs-assistant-ts` (lint, type-check, tests, build, audit).
 - Plus each project's `-changes` job, and **CodeQL**: a pull request that introduces a new high or critical security finding can't merge.
 
 Deployments to production environments additionally wait for manual approval.
 
 ## Security and maintenance
 
-- **Pinned dependencies:** Python packages are locked to exact versions with checksums (`uv.lock`), GitHub Actions are pinned to commit SHAs, and Docker base images to digests.
+- **Pinned dependencies:** Python packages are locked to exact versions with checksums (`uv.lock`), Node packages likewise (`package-lock.json`, `pnpm-lock.yaml`), GitHub Actions are pinned to commit SHAs, and Docker base images to digests.
 - **Dependabot** opens weekly update PRs for Python packages, Actions, and base images, plus immediate PRs for security fixes. Every update runs the full set of required checks.
 - **Secret scanning with push protection** blocks pushes that contain credentials. Every workflow's token is read-only unless a job explicitly needs more.
 
@@ -79,6 +81,7 @@ Deployments to production environments additionally wait for manual approval.
 4. ~~**Fine-tune vs. prompt**~~: done (`ntee-classification-v1.0.0`, see above).
 5. ~~**Multi-step agent workflow on AWS**~~: done (`grant-review-workflow-v1.0.0`, see above).
 6. ~~**AI gateway and self-hosted inference on Kubernetes**~~: done (`ai-gateway-v1.0.0`, see above).
+7. **Documentation assistant with RAG and MCP, in Python and TypeScript**: in progress (see `docs-assistant`).
 
 ## License
 

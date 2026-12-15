@@ -1,0 +1,12 @@
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+# TypeScript
+node_modules/
+dist/
+coverage/
+# Downloaded corpus and secrets
+python/data/
+.env

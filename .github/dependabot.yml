@@ -220,3 +220,37 @@ updates:
       docker-images-security:
         applies-to: security-updates
         patterns: ["*"]
+
+  - package-ecosystem: uv
+    directory: /docs-assistant/python
+    schedule:
+      interval: weekly
+      day: monday
+      time: "06:00"
+      timezone: America/Chicago
+    cooldown:
+      default-days: 7
+    groups:
+      docs-assistant-python:
+        update-types: [minor, patch]
+      # Security fixes in one PR, so they can't block each other's audit job (see rag-security).
+      docs-assistant-python-security:
+        applies-to: security-updates
+        patterns: ["*"]
+
+  - package-ecosystem: npm
+    directory: /docs-assistant/ts
+    schedule:
+      interval: weekly
+      day: monday
+      time: "06:00"
+      timezone: America/Chicago
+    cooldown:
+      default-days: 7
+    groups:
+      docs-assistant-ts:
+        update-types: [minor, patch]
+      # Security fixes in one PR, so they can't block each other's audit job (see rag-security).
+      docs-assistant-ts-security:
+        applies-to: security-updates
+        patterns: ["*"]

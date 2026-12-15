@@ -1,0 +1,29 @@
+[project]
+name = "docs-assistant"
+version = "0.1.0"
+requires-python = ">=3.14"
+dependencies = []
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    { include-group = "lint" }
+]
+lint = [
+    "ruff>=0.17.7",
+]
+[tool.uv]
+# An application, not a library: install its dependencies, don't build it as a package.
+package = false
+
+[tool.ruff]
+line-length = 120
+target-version = "py314"
+
+[tool.ruff.lint]
+# Same rules as the other projects: E/W style, F real bugs, I import order, B likely bugs, UP modern syntax.
+select = ["E", "W", "F", "I", "B", "UP"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
