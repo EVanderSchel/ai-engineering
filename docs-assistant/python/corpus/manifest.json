@@ -1,0 +1,4552 @@
+{
+  "repo": "fastapi/fastapi",
+  "tag": "0.168.1",
+  "commit": "37949d8ed5ff3be17e3ef776e8dd41f991707001",
+  "fetched_at": "2026-12-16T16:24:18+00:00",
+  "counts": {
+    "pages": 159,
+    "examples": 493
+  },
+  "files": [
+    {
+      "path": "docs/en/docs/_llm-test.md",
+      "bytes": 11247,
+      "sha256": "384c47b1755eeef2a43b217aef5f21a0136a001e0517d7739ec03f14963f3dfa"
+    },
+    {
+      "path": "docs/en/docs/about/index.md",
+      "bytes": 74,
+      "sha256": "b47a19143ea8845206cffb90103e3d1aaf5fc081891acc6c78d6310893b5d3a9"
+    },
+    {
+      "path": "docs/en/docs/advanced/additional-responses.md",
+      "bytes": 9027,
+      "sha256": "28c52600dd7fd914e51a99648cdb6e68552730b98bfea8e5ea6047c753a7e364"
+    },
+    {
+      "path": "docs/en/docs/advanced/additional-status-codes.md",
+      "bytes": 1993,
+      "sha256": "0d98e5a16f84e518f7b08e11f2dc5aa4c1f03a37286e3fe4d3b07bf1022f9d97"
+    },
+    {
+      "path": "docs/en/docs/advanced/advanced-dependencies.md",
+      "bytes": 14371,
+      "sha256": "232997f04431dcc28632368f1553511242f4acb4fc5b307d9997b29f87414f8e"
+    },
+    {
+      "path": "docs/en/docs/advanced/advanced-python-types.md",
+      "bytes": 2087,
+      "sha256": "cabf2d7ccaa178c7163899e837190bb89e90df1cc03db53acb256e74ab37ff9a"
+    },
+    {
+      "path": "docs/en/docs/advanced/async-tests.md",
+      "bytes": 4058,
+      "sha256": "acc1fab7babc79688c8eb6723dc826026e34fcc670231fbe4fce9d43ec4d2bb3"
+    },
+    {
+      "path": "docs/en/docs/advanced/behind-a-proxy.md",
+      "bytes": 14857,
+      "sha256": "25f5a7e667a541a38604175f3367269b4f77e2bfa77d41924ea849818ff478a6"
+    },
+    {
+      "path": "docs/en/docs/advanced/custom-response.md",
+      "bytes": 11207,
+      "sha256": "28083ea9bd282e35d0988b748944c3fdcfc2d69ac8c55ad197993a68c474335b"
+    },
+    {
+      "path": "docs/en/docs/advanced/dataclasses.md",
+      "bytes": 4086,
+      "sha256": "3ae17f6058d1e690d5b3196b2609f54322d5d346f5050a282b140e6316e8155a"
+    },
+    {
+      "path": "docs/en/docs/advanced/generate-clients.md",
+      "bytes": 8694,
+      "sha256": "a7b70e6e851ca01bb18d6700a4079fe89c22de8072ba15a652f3fa2c354c0c35"
+    },
+    {
+      "path": "docs/en/docs/advanced/index.md",
+      "bytes": 757,
+      "sha256": "b1f89adea85d3293e397ac6dccc774b4aa04cbc94b5d63604d272bf5c9df7f6c"
+    },
+    {
+      "path": "docs/en/docs/advanced/json-base64-bytes.md",
+      "bytes": 2456,
+      "sha256": "f4c699cd7f5f9a7d1af642c88aca802e30817dbe60ea5fb408d5f17649e81e67"
+    },
+    {
+      "path": "docs/en/docs/advanced/lifespan.md",
+      "bytes": 5306,
+      "sha256": "2c308f03ee477cd2606d0140bc010f1aa531456a55742f39ce9165c54fdd9554"
+    },
+    {
+      "path": "docs/en/docs/advanced/middleware.md",
+      "bytes": 4182,
+      "sha256": "7f5135045004b86a50bc6d8db08b69f055c73af031b1a15f03868e4c340506ff"
+    },
+    {
+      "path": "docs/en/docs/advanced/openapi-callbacks.md",
+      "bytes": 7833,
+      "sha256": "52ef8816972557300d40ffbe05fdbaf7f193e03f6dc6629ee4f24dd744d809ff"
+    },
+    {
+      "path": "docs/en/docs/advanced/openapi-webhooks.md",
+      "bytes": 2942,
+      "sha256": "12f0ceed27aa76a916f6632ab470084d11259a00f11afda572608ce5c61c15f0"
+    },
+    {
+      "path": "docs/en/docs/advanced/opentelemetry.md",
+      "bytes": 7970,
+      "sha256": "6f49c9e11ed8790057163b25ff252e3c6f48d202aa95f76fb412ef8faa4fdb45"
+    },
+    {
+      "path": "docs/en/docs/advanced/path-operation-advanced-configuration.md",
+      "bytes": 7072,
+      "sha256": "98401952d5a5dcb99c059c8e9cbf41cb6555a27a57ed929549434eead5f7a71e"
+    },
+    {
+      "path": "docs/en/docs/advanced/request-body-limits.md",
+      "bytes": 3876,
+      "sha256": "7a9a7fc4fba406d5a8897c5b0dcdafe7e030fb9b925770c8cc8fb5386c704482"
+    },
+    {
+      "path": "docs/en/docs/advanced/response-change-status-code.md",
+      "bytes": 1552,
+      "sha256": "8fa0d26f3e9d5e7f77f8d917958e7485c59389057e34c38c3a047fcc2a677008"
+    },
+    {
+      "path": "docs/en/docs/advanced/response-cookies.md",
+      "bytes": 2216,
+      "sha256": "c949687cbc70cd1511f51a6d8a1817e94277009c3d16acaa7e98ab67d2e7b505"
+    },
+    {
+      "path": "docs/en/docs/advanced/response-directly.md",
+      "bytes": 4119,
+      "sha256": "d4c7e7e040ec1ce923703595a78f6bde056c68bfebed779c9b39f05f5cbf90bb"
+    },
+    {
+      "path": "docs/en/docs/advanced/response-headers.md",
+      "bytes": 2188,
+      "sha256": "f742ad1dc4c068527db6c686367e7ff11e89dd9acbfa9956b61b240de564aa56"
+    },
+    {
+      "path": "docs/en/docs/advanced/security/http-basic-auth.md",
+      "bytes": 5097,
+      "sha256": "0a3bb9546f8054419968b310500879aee419aff72ca4b2c8fbf99a53e71e4264"
+    },
+    {
+      "path": "docs/en/docs/advanced/security/index.md",
+      "bytes": 648,
+      "sha256": "533f365dfe52ab453074e3ccf4e551a5dad6620028aa7ab1787cc24f5dc5e415"
+    },
+    {
+      "path": "docs/en/docs/advanced/security/oauth2-scopes.md",
+      "bytes": 13697,
+      "sha256": "2f544820482bf8c2f3398bdcbf5704eb9ef1f14738d98512369b69a3763e1469"
+    },
+    {
+      "path": "docs/en/docs/advanced/settings.md",
+      "bytes": 11738,
+      "sha256": "979f0a7a259bc128383096b01241595760d29688841d18cbe95e7a3cf1589706"
+    },
+    {
+      "path": "docs/en/docs/advanced/stream-data.md",
+      "bytes": 5446,
+      "sha256": "f2236244fecf992cd5a26dc58e2060c47f1f99febdfdd73e973e7b97569ded36"
+    },
+    {
+      "path": "docs/en/docs/advanced/strict-content-type.md",
+      "bytes": 3157,
+      "sha256": "e56b1477e6963682f83d9e7359a5a389d22c1bccd1f2c879f120f703902ab9ce"
+    },
+    {
+      "path": "docs/en/docs/advanced/sub-applications.md",
+      "bytes": 2938,
+      "sha256": "c9a327efb4ea3654a503a16a4fd3f2ee662fa26f4bd253bc758233610e00f3d4"
+    },
+    {
+      "path": "docs/en/docs/advanced/templates.md",
+      "bytes": 4386,
+      "sha256": "31e1d81a6e8e289a22aa5c6d2b20cddbf507c1b8c8d17a6293efd6f01b7a77bd"
+    },
+    {
+      "path": "docs/en/docs/advanced/testing-dependencies.md",
+      "bytes": 2404,
+      "sha256": "e47d7ded4a25aad464ad4e237d375285762846e55039b27d0c661559f44dd710"
+    },
+    {
+      "path": "docs/en/docs/advanced/testing-lifespan.md",
+      "bytes": 1467,
+      "sha256": "ed77af5c9a2698eac93f568d667a8766a0fed56885a83500ab8ffe722c615e04"
+    },
+    {
+      "path": "docs/en/docs/advanced/testing-websockets.md",
+      "bytes": 401,
+      "sha256": "e6d24beb7d8d3a77ff728c9c792ea856f1c590d20b28dca829bb67014dfb87cf"
+    },
+    {
+      "path": "docs/en/docs/advanced/using-request-directly.md",
+      "bytes": 2330,
+      "sha256": "0c0823d63fcdb4fab91165d7852797f41f35bd8f5c133997e1fe3f02ab11a46d"
+    },
+    {
+      "path": "docs/en/docs/advanced/websockets.md",
+      "bytes": 5361,
+      "sha256": "1ab125c65801ab9ef029ac5a3bbbcbd36e48d59b31ceecfb2960640eebf20f1b"
+    },
+    {
+      "path": "docs/en/docs/advanced/wsgi.md",
+      "bytes": 1472,
+      "sha256": "ae2c14def40da4b3fadd0a6a6f9598f5c16b1b6af548cad593d54c26687001bb"
+    },
+    {
+      "path": "docs/en/docs/agent-banner.md",
+      "bytes": 211,
+      "sha256": "2ec16592177611850f50d93e5b5ee86cb64b097b48986fa9ea304358e32bd610"
+    },
+    {
+      "path": "docs/en/docs/ai-development.md",
+      "bytes": 2301,
+      "sha256": "e217ae20d2a4d665d4d0b925584e0583332208ff37c74069e9509f9f9534733f"
+    },
+    {
+      "path": "docs/en/docs/alternatives.md",
+      "bytes": 22689,
+      "sha256": "70a75d06d9c0941adc4c2dfcd323e216b06bb3a74d4b8a41d364460ab0f3ddc9"
+    },
+    {
+      "path": "docs/en/docs/async.md",
+      "bytes": 23978,
+      "sha256": "5c112ab0e608d07324b13d9e8e61f670a932437a159d34e6a73779f65bfc9960"
+    },
+    {
+      "path": "docs/en/docs/benchmarks.md",
+      "bytes": 3503,
+      "sha256": "8834332af09b28fdee2c2490a8f9422b8f6d4952d4fd0517edf7a09f213608c6"
+    },
+    {
+      "path": "docs/en/docs/contributing.md",
+      "bytes": 271,
+      "sha256": "6dc18b05e194e864a9fd0353ae68bf89d66a531517306a38687f7b2d1b577126"
+    },
+    {
+      "path": "docs/en/docs/css/custom.css",
+      "bytes": 11507,
+      "sha256": "d0a1968b353c6ebd5581a2607b61e5e2f18e74c9ef5171a0717e74d9d378a155"
+    },
+    {
+      "path": "docs/en/docs/css/termynal.css",
+      "bytes": 2448,
+      "sha256": "1b80b147a0dec61c4c509a66ca3fffedda02f728348dccac41f39b9240d7c193"
+    },
+    {
+      "path": "docs/en/docs/deployment/cloud.md",
+      "bytes": 1090,
+      "sha256": "dbd7b0dfca7df7e9dc2fd864050e1c88ff5c2cc54ecea77ae5626b1041423974"
+    },
+    {
+      "path": "docs/en/docs/deployment/concepts.md",
+      "bytes": 18936,
+      "sha256": "cd6e86bb5725fed1807b343a17b302ea8b1106b9049326b63707de499e2ee606"
+    },
+    {
+      "path": "docs/en/docs/deployment/docker.md",
+      "bytes": 28932,
+      "sha256": "b85ccb5ac266d685296e5b78f5efbec78ace9f6cb170caa99ddf6f3ea6d5cc98"
+    },
+    {
+      "path": "docs/en/docs/deployment/fastapicloud.md",
+      "bytes": 1757,
+      "sha256": "2b1367d719cb81aaff9bd51e1d75de96ddb5e376245b1ef78ba07fe54d3756c5"
+    },
+    {
+      "path": "docs/en/docs/deployment/https.md",
+      "bytes": 14304,
+      "sha256": "96ab47d0bdd57399bc93fcf44877c6849e7f0513377273e25f783b5bb3117ad6"
+    },
+    {
+      "path": "docs/en/docs/deployment/index.md",
+      "bytes": 1520,
+      "sha256": "db01bbd0f4bc3cb78acaeec8a4a7ba94f11b4ca08acbd78d5f56f466cab0f1c0"
+    },
+    {
+      "path": "docs/en/docs/deployment/manually.md",
+      "bytes": 6603,
+      "sha256": "092f1a9a7b85634c20c2fd9a709f274201d109accdf620ccda12ff7be285c410"
+    },
+    {
+      "path": "docs/en/docs/deployment/server-workers.md",
+      "bytes": 8379,
+      "sha256": "5b4bd1b6afe1c9ef70bd210aa101ce386f6c48ee9f8c97e4066ab667545b74da"
+    },
+    {
+      "path": "docs/en/docs/deployment/versions.md",
+      "bytes": 3510,
+      "sha256": "be142679260fcd584d5b67d82099ef853ff095b0ba9b436d464794c08ab20432"
+    },
+    {
+      "path": "docs/en/docs/editor-support.md",
+      "bytes": 2648,
+      "sha256": "0129f93f962812b8868c7d5db2df9e9e6be79c7574c9db6ecbb53fcad6fb5454"
+    },
+    {
+      "path": "docs/en/docs/environment-variables.md",
+      "bytes": 771,
+      "sha256": "a2e41b48587953b605929203b7ab6c4cec51e6bec79c22e8b2c55aa37b356277"
+    },
+    {
+      "path": "docs/en/docs/external-links.md",
+      "bytes": 932,
+      "sha256": "169ce77a08238c80a1ef51ba77ebf14c542bc4e641830789d7604a9ce38d76d8"
+    },
+    {
+      "path": "docs/en/docs/fastapi-cli.md",
+      "bytes": 6710,
+      "sha256": "ad3860dd30364ab774324d61580dd2b7b175e28a0a3fbd3fc1b2c5ec779ffe3f"
+    },
+    {
+      "path": "docs/en/docs/fastapi-people.md",
+      "bytes": 6413,
+      "sha256": "2381d7e4dce0bc2a9c9f61ca0c41d3e4bb49238ba80ed2490c5455599316a994"
+    },
+    {
+      "path": "docs/en/docs/features.md",
+      "bytes": 9231,
+      "sha256": "21bf6300667d5166997def65e4e4640f24a3784d9268db1d8eb4e2b11a2d18e2"
+    },
+    {
+      "path": "docs/en/docs/help-fastapi.md",
+      "bytes": 3472,
+      "sha256": "e62936152a7bd13f0736c9232b88e26bf793426b2480888024a15740b17b2b2f"
+    },
+    {
+      "path": "docs/en/docs/history-design-future.md",
+      "bytes": 4086,
+      "sha256": "c557c39563c2d67ce6516d0753aa9e12b22e6208d066c698dfbf59b2c269e16a"
+    },
+    {
+      "path": "docs/en/docs/how-to/authentication-error-status-code.md",
+      "bytes": 1181,
+      "sha256": "bc9913a8337366520584825c53b6dfe9d45bffd5209aafb6834eb8c12cf81c6a"
+    },
+    {
+      "path": "docs/en/docs/how-to/conditional-openapi.md",
+      "bytes": 2430,
+      "sha256": "b73412e57dab947f1199b20ec196eebc7d489030bc280fe3e04d987a3b6824f8"
+    },
+    {
+      "path": "docs/en/docs/how-to/configure-swagger-ui.md",
+      "bytes": 2873,
+      "sha256": "726198f071374e270dd513acd2a2ce2746cd648fb845fae69a5bbb28a2c58af0"
+    },
+    {
+      "path": "docs/en/docs/how-to/custom-docs-ui-assets.md",
+      "bytes": 7651,
+      "sha256": "81535ba4afc378fbfcb73b543eedc69f683fd3abc9fbef84c20b3b7656cd18af"
+    },
+    {
+      "path": "docs/en/docs/how-to/custom-request-and-route.md",
+      "bytes": 4504,
+      "sha256": "f22f7309453123859584576d2c566edbfddf2ccf44285d5d987289171a057857"
+    },
+    {
+      "path": "docs/en/docs/how-to/extending-openapi.md",
+      "bytes": 3710,
+      "sha256": "a101fcc2d2a1595c55bbfe1c8bf4509319832d457f7ce1b6269d5c3833a800c2"
+    },
+    {
+      "path": "docs/en/docs/how-to/general.md",
+      "bytes": 2834,
+      "sha256": "e500a3aabb5ea2498feea2dd4eb8bab22546a1f7c29b5ca3fd7dfd485eb0351e"
+    },
+    {
+      "path": "docs/en/docs/how-to/graphql.md",
+      "bytes": 2779,
+      "sha256": "fe103fde3a61f9badf26cadc7ee0d99f6c49d90364ef2f3d103cc1ddae981263"
+    },
+    {
+      "path": "docs/en/docs/how-to/index.md",
+      "bytes": 582,
+      "sha256": "def013c4e40ea6573fa8a87beaa0fc7867b84b8ce8138936fca25f25c8d06e95"
+    },
+    {
+      "path": "docs/en/docs/how-to/migrate-from-pydantic-v1-to-pydantic-v2.md",
+      "bytes": 6287,
+      "sha256": "05ce70438b3a3e28a73db9828bdb7c5f91d6b3e811f50145273ffea111cf8c43"
+    },
+    {
+      "path": "docs/en/docs/how-to/separate-openapi-schemas.md",
+      "bytes": 4632,
+      "sha256": "51c83c504660ced85c74e0000088842cb3f212610c319d991b22c9907a7320bd"
+    },
+    {
+      "path": "docs/en/docs/how-to/testing-database.md",
+      "bytes": 393,
+      "sha256": "9e6f3d9e2344cc927bd48e4ac8b7cb30b7acec46887a25778c602fef132b159d"
+    },
+    {
+      "path": "docs/en/docs/img/async/concurrent-burgers/concurrent-burgers-01.png",
+      "bytes": 203390,
+      "sha256": "00225f99623188ef4472464b7a8327059fd7018aa9369dda0f3ff13717fd4243"
+    },
+    {
+      "path": "docs/en/docs/img/async/concurrent-burgers/concurrent-burgers-02.png",
+      "bytes": 166992,
+      "sha256": "974ceb815172648a98b6fb123fad98e0898bff98d636e54af6eb40452af7bfbf"
+    },
+    {
+      "path": "docs/en/docs/img/async/concurrent-burgers/concurrent-burgers-03.png",
+      "bytes": 172943,
+      "sha256": "8d507762a180ea6a7563d0d9fcec83576e160d78ea1abd1c5c4083ab91b6f934"
+    },
+    {
+      "path": "docs/en/docs/img/async/concurrent-burgers/concurrent-burgers-04.png",
+      "bytes": 163423,
+      "sha256": "ee69731424e4e755eb41b3c317cae207f98e269aaea6250cf541d3f6910e8ba9"
+    },
+    {
+      "path": "docs/en/docs/img/async/concurrent-burgers/concurrent-burgers-05.png",
+      "bytes": 159869,
+      "sha256": "2aa96db5904a5846001343effc336aadb70bb772344552e2f958366b854b5821"
+    },
+    {
+      "path": "docs/en/docs/img/async/concurrent-burgers/concurrent-burgers-06.png",
+      "bytes": 164838,
+      "sha256": "71aba17394d31ee0a6c508eb67f36cf78cb973324f3b6c10edc25c34ea62ed43"
+    },
+    {
+      "path": "docs/en/docs/img/async/concurrent-burgers/concurrent-burgers-07.png",
+      "bytes": 169968,
+      "sha256": "a17025e55220a7e666d8b7aa5568890cb07b04770669cf643cb461e20222669b"
+    },
+    {
+      "path": "docs/en/docs/img/async/parallel-burgers/parallel-burgers-01.png",
+      "bytes": 225993,
+      "sha256": "2d09f692e5d9b1bb1d59074a6313769735699adf46cf515faef6fa5772a80547"
+    },
+    {
+      "path": "docs/en/docs/img/async/parallel-burgers/parallel-burgers-02.png",
+      "bytes": 203644,
+      "sha256": "957fcf51abf0edd24e185410b66bf6ea6653d5661c24bf339ba8f339812747dc"
+    },
+    {
+      "path": "docs/en/docs/img/async/parallel-burgers/parallel-burgers-03.png",
+      "bytes": 168628,
+      "sha256": "c1daf053fa96ad378bf4331041b4ba5687023de523bf9447f30fd9e87e50ce32"
+    },
+    {
+      "path": "docs/en/docs/img/async/parallel-burgers/parallel-burgers-04.png",
+      "bytes": 219429,
+      "sha256": "1b5e28ef1edd6397ef55e4d37683d4895d60d22e92e56cb5441fff98ce7a0838"
+    },
+    {
+      "path": "docs/en/docs/img/async/parallel-burgers/parallel-burgers-05.png",
+      "bytes": 185116,
+      "sha256": "50d55a3fcb34b13ab28e43af7aef55b8b167859ff162001ce7bcef8417dd7a08"
+    },
+    {
+      "path": "docs/en/docs/img/async/parallel-burgers/parallel-burgers-06.png",
+      "bytes": 157113,
+      "sha256": "562020d7f2ae504d17403d48261ccaf30bedbe25c2fd9f422d2345f45f7e1227"
+    },
+    {
+      "path": "docs/en/docs/img/deployment/concepts/image01.png",
+      "bytes": 124827,
+      "sha256": "0e2dd72a1f23690811f113e8f7326354470060c6ceffc624e1641d7de6121e72"
+    },
+    {
+      "path": "docs/en/docs/img/deployment/concepts/process-ram.drawio.svg",
+      "bytes": 25071,
+      "sha256": "56bff2996889b38e1bd48f478be2adbd0a28e56eeae72ac41f89cfb672549f3e"
+    },
+    {
+      "path": "docs/en/docs/img/deployment/deta/image01.png",
+      "bytes": 39996,
+      "sha256": "3a0628e8ed6afbacfa2a3f0a9d44231bde00289280030227834acdcfd5415349"
+    },
+    {
+      "path": "docs/en/docs/img/deployment/deta/image02.png",
+      "bytes": 48297,
+      "sha256": "7ae19d4fe67d17d1cfcb8eb01013ce5443a185ecb8d3e45db183a800ee90aca6"
+    },
+    {
+      "path": "docs/en/docs/img/deployment/deta/image03.png",
+      "bytes": 52704,
+      "sha256": "ffabf3ab5ecbafd092d994f2e057964c986aff60ab2836cc4f45658ba58c8d92"
+    },
+    {
+      "path": "docs/en/docs/img/deployment/deta/image04.png",
+      "bytes": 49760,
+      "sha256": "e542d3cf35520bfb6f42a020e82df7bbc9e61bfbb19686ae5ec0382cbe08fb59"
+    },
+    {
+      "path": "docs/en/docs/img/deployment/deta/image05.png",
+      "bytes": 33130,
+      "sha256": "8578d84124651b1c736aef33bab0b41dadb6c82782e32b66267181b8be3f4027"
+    },
+    {
+      "path": "docs/en/docs/img/deployment/deta/image06.png",
+      "bytes": 105270,
+      "sha256": "f22ec84be62a39b52fb835e9569d15aa5fabd43013b210cd7139b4bd4f0adddb"
+    },
+    {
+      "path": "docs/en/docs/img/deployment/https/https.drawio.svg",
+      "bytes": 662904,
+      "sha256": "c0838e3e56f7cf3e8c0ff3a6f37918ad77c8c0869e357f3f7f78812ecb186323"
+    },
+    {
+      "path": "docs/en/docs/img/deployment/https/https01.drawio.svg",
+      "bytes": 12590,
+      "sha256": "c390c094dc028b9f71f85afe6f2886a398d1ca53808d643104438f435747caf9"
+    },
+    {
+      "path": "docs/en/docs/img/deployment/https/https02.drawio.svg",
+      "bytes": 21561,
+      "sha256": "5dd8011cb2843a71407072f219a7cd119183b9f2e9dd782f275672963fa2bb06"
+    },
+    {
+      "path": "docs/en/docs/img/deployment/https/https03.drawio.svg",
+      "bytes": 1230733,
+      "sha256": "ac463f4989bc6fa79ecf63ed11903029031b36120bcc608e8c315324de156c86"
+    },
+    {
+      "path": "docs/en/docs/img/deployment/https/https04.drawio.svg",
+      "bytes": 35186,
+      "sha256": "0a4694ad93151e34fdb030c9e220279b4e5e1468de17812d15cdc628dd43ee2c"
+    },
+    {
+      "path": "docs/en/docs/img/deployment/https/https05.drawio.svg",
+      "bytes": 639231,
+      "sha256": "cf1211945f5e6dd73bf4bd4c09bde1856f3dac73f6ac096de613e9f95af3a551"
+    },
+    {
+      "path": "docs/en/docs/img/deployment/https/https06.drawio.svg",
+      "bytes": 642102,
+      "sha256": "82c09b6a881454157534d45fefbba0a244ebf514e7439c553c1312962c0fab5c"
+    },
+    {
+      "path": "docs/en/docs/img/deployment/https/https07.drawio.svg",
+      "bytes": 45906,
+      "sha256": "1fed1654747c14ab9e428e6449cb9afcc897df62895cb5df607052b8ececfc72"
+    },
+    {
+      "path": "docs/en/docs/img/deployment/https/https08.drawio.svg",
+      "bytes": 52918,
+      "sha256": "73c3bd55a391ea8ea2f630d2099d73edd343543901724ece3452c4bb0c622fbe"
+    },
+    {
+      "path": "docs/en/docs/img/fastapi-documentary.jpg",
+      "bytes": 191709,
+      "sha256": "24765a4fa1f5593706ec71b6e57d12626fc53b3df47448c85e94921ee2f0e26c"
+    },
+    {
+      "path": "docs/en/docs/img/favicon.png",
+      "bytes": 5043,
+      "sha256": "d16f72cf5a2773eba499cc7f3db1923c6f5f73de990f739e3a05806aafec15b7"
+    },
+    {
+      "path": "docs/en/docs/img/github-social-preview.png",
+      "bytes": 62301,
+      "sha256": "736bc9ff99d1c09ec93c781b6a2a25ad69ea13cf1b15002b2acc5092239b5f50"
+    },
+    {
+      "path": "docs/en/docs/img/github-social-preview.svg",
+      "bytes": 3226,
+      "sha256": "02fe8a6702c4cc9c43dc8e79ee7303dd87a50a2045af0b74df419909bc790a6a"
+    },
+    {
+      "path": "docs/en/docs/img/icon-white.svg",
+      "bytes": 1363,
+      "sha256": "4df893703e4f165e5fc1f0270fe70d63aea454135ebdb98a646a2d7967ceef6e"
+    },
+    {
+      "path": "docs/en/docs/img/index/index-01-swagger-ui-simple.png",
+      "bytes": 74158,
+      "sha256": "a1cb761f3f2073ecbf50d9c627b8b7c6dc59e25b66bcfb29c14026635edce550"
+    },
+    {
+      "path": "docs/en/docs/img/index/index-02-redoc-simple.png",
+      "bytes": 68468,
+      "sha256": "3c721c4c0f98034f8568cd7c0b4e92d4cd2fa30a021c88287a9de47642e0608e"
+    },
+    {
+      "path": "docs/en/docs/img/index/index-03-swagger-02.png",
+      "bytes": 75099,
+      "sha256": "0d5a1fe5fd64e54b741efaf3f030a75499af556569414b5b148ad539a21d1fdd"
+    },
+    {
+      "path": "docs/en/docs/img/index/index-04-swagger-03.png",
+      "bytes": 67572,
+      "sha256": "3a02a6e56c6f4ae41bdf8113f54f467c54caa155dc934a01d556499a1c6a1619"
+    },
+    {
+      "path": "docs/en/docs/img/index/index-05-swagger-04.png",
+      "bytes": 71441,
+      "sha256": "8506a5f636726ca544a579b7aaa858af79226c8b6602e3a108a0a0fda4fd2275"
+    },
+    {
+      "path": "docs/en/docs/img/index/index-06-redoc-02.png",
+      "bytes": 78842,
+      "sha256": "6b84abd88727302c42875f80458eab463d0e91821efa422175e6796dcf5cd44c"
+    },
+    {
+      "path": "docs/en/docs/img/logo-margin/logo-teal-vector.svg",
+      "bytes": 6367,
+      "sha256": "c234817fa005db47e90421d42402333d77fa211e0929dc466630622113ec79f3"
+    },
+    {
+      "path": "docs/en/docs/img/logo-margin/logo-teal.png",
+      "bytes": 19843,
+      "sha256": "2b354050dac18de6eb4b3b0411390b4deaf7787f47800698619e61fafae18293"
+    },
+    {
+      "path": "docs/en/docs/img/logo-margin/logo-teal.svg",
+      "bytes": 6548,
+      "sha256": "08fab88478c618e25d8706673a543d0dfe9c6f7a2c2b57d07d55d0a9b3a6710e"
+    },
+    {
+      "path": "docs/en/docs/img/logo-margin/logo-white-bg.png",
+      "bytes": 20841,
+      "sha256": "af0131b36027bd3b607c9401412ad2cdb3adf2388edb6359e0efbbee547d9ce0"
+    },
+    {
+      "path": "docs/en/docs/img/logo-teal-vector.svg",
+      "bytes": 6309,
+      "sha256": "90b195ca3aac3a7ed940946ab8a64f48961d7f77bbf7f808c58b14f3b3e6f812"
+    },
+    {
+      "path": "docs/en/docs/img/logo-teal.svg",
+      "bytes": 2075,
+      "sha256": "98cacbb6a2589f9930d8bf00001b28d927d53dac0c53076857d16f5570cc808a"
+    },
+    {
+      "path": "docs/en/docs/img/logos/cisco.svg",
+      "bytes": 2396,
+      "sha256": "5b4035237c926ae0f67b70853f708edaa9616aabeb57610538986a9e351a2581"
+    },
+    {
+      "path": "docs/en/docs/img/logos/microsoft.svg",
+      "bytes": 3163,
+      "sha256": "34ec1619e4a62515d67c5240fe5762ef5a1838fe67d2fb1fb0b001099cebf1db"
+    },
+    {
+      "path": "docs/en/docs/img/logos/netflix.svg",
+      "bytes": 1119,
+      "sha256": "89c2ef92331e775971be591cca2049bbfe7bcce9a7c0afec45e3e1eb1d6dbde6"
+    },
+    {
+      "path": "docs/en/docs/img/logos/uber.svg",
+      "bytes": 3582,
+      "sha256": "be2e4d01f03207b8da8ff584516e52c2c861e1070487caab185dabcf55d6b156"
+    },
+    {
+      "path": "docs/en/docs/img/pycharm-completion.png",
+      "bytes": 51205,
+      "sha256": "ca2eb4bef8e679d7b54f41ba434b11a8fd2ad234760cdc65f16d8b43282d0151"
+    },
+    {
+      "path": "docs/en/docs/img/python-types/image01.png",
+      "bytes": 17722,
+      "sha256": "09276bb053e153b8462d86d02d8bb3a15f65dee45147ed15878612f476a22c9e"
+    },
+    {
+      "path": "docs/en/docs/img/python-types/image02.png",
+      "bytes": 47799,
+      "sha256": "e37e493c27b908ec67cca21224a34c3994e80f57789942fac8220f22b4f78bb2"
+    },
+    {
+      "path": "docs/en/docs/img/python-types/image03.png",
+      "bytes": 42872,
+      "sha256": "28e182691de0fa16dedfd064d6dcf482fb319a585e3757789a4c35168305132a"
+    },
+    {
+      "path": "docs/en/docs/img/python-types/image04.png",
+      "bytes": 18604,
+      "sha256": "7b234dca25f68b66cbb4d692438b9cf37897a1eb84f1561cc8ee0c1ccc3d6db9"
+    },
+    {
+      "path": "docs/en/docs/img/python-types/image05.png",
+      "bytes": 42637,
+      "sha256": "c7b757b6be2d13237d8db39842894c89ef26aa223e16bee7ca4f3c5a4a9868a8"
+    },
+    {
+      "path": "docs/en/docs/img/python-types/image06.png",
+      "bytes": 29581,
+      "sha256": "cc7833ec4a57e77d611343fd0fe941e0e5c241c82b4771eee73003754e8e403b"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/bairesdev.svg",
+      "bytes": 3770,
+      "sha256": "09b9cf8c0f70a4689fb5d80501566edf0059a2e2a3941165e1ae4fa48611e83c"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/blockbee-banner.png",
+      "bytes": 11353,
+      "sha256": "d8789da31422583094f89faa49ecd882c156e05ebf1b139f5768772114502f44"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/blockbee.png",
+      "bytes": 13006,
+      "sha256": "68a551cf3d0d3d1d5a621aa3a09c0f9783f8cc055386e6747953a167ad84b877"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/budget-insight.svg",
+      "bytes": 37057,
+      "sha256": "f0a0bcff2fc95fdd94f4f8c51c7d3b15bf53d0433d83790db2845ba8dcee1d1b"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/bump-sh-banner.png",
+      "bytes": 10139,
+      "sha256": "8e98afe8085327d2261e5fc9ae30cded34a2ef66f4becbf0ae8104a808f19c34"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/bump-sh-banner.svg",
+      "bytes": 38493,
+      "sha256": "f76bfbc9e4e9b95e5f7026ffd584b8b068058f8f596f3b22bbeec9b597280726"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/bump-sh.png",
+      "bytes": 18609,
+      "sha256": "1b0408ef2e23267b384a7abd81dd452b8e02498fe5546e31bf3e5904e0f966e4"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/bump-sh.svg",
+      "bytes": 46530,
+      "sha256": "7e79adf1e45d44519abc0825ad5569e264800d081479abdd62a6bb0e10d49247"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/calmcode.jpg",
+      "bytes": 16949,
+      "sha256": "e0deaf805d45a7ebe8e26bb2298396b37e8ba9455148ebae343ea18f24d16641"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/classiq-banner.png",
+      "bytes": 5321,
+      "sha256": "4e52c4535afb2a44a12dc3b019d2c4a651f5a6956e7d2556f1077ce517461b84"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/classiq.png",
+      "bytes": 6286,
+      "sha256": "51167d58e82b4eb702d61b9c3a1ebf5aac984ad7d977859638c0a02d2a4a34e6"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/codacy.png",
+      "bytes": 30480,
+      "sha256": "2dc506fb85e580ce350631dd3349ce7b0d322d86d98dca989fbe4aab6a581412"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/coderabbit-banner.png",
+      "bytes": 9522,
+      "sha256": "71e768d83b4eaadc46ab02b2c8d1610c8474730c3f84410229301d674f3626a0"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/coderabbit.png",
+      "bytes": 21167,
+      "sha256": "5fd0be2b503e749e1282229cfb3734cea56e0fb34e982bd05346cf363b9d2992"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/coherence-banner.png",
+      "bytes": 18388,
+      "sha256": "8c3325a2082dc9cf9f85b34a89858afd81c03ac49b84ff17bce8ed63b41f4fca"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/coherence.png",
+      "bytes": 27886,
+      "sha256": "d7b13a82e7384f6e7367f74319d5fe156d5ab89ae8277dc2f5a9ff7160469a54"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/cryptapi-banner.svg",
+      "bytes": 133690,
+      "sha256": "2e7651192ebf766d37867b74deb886adece305d1ba00b78bd8b53bff9e9bbee4"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/cryptapi.svg",
+      "bytes": 111142,
+      "sha256": "a507ac0bfde9055c8ed6efc48072ab2bc128691e1514a412133c3aca9c3c1dc8"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/databento.svg",
+      "bytes": 122267,
+      "sha256": "a923bd4911fe5578c4645d6503713e140919cf28cee56c9c6719b49f8f07e668"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/deta-banner.svg",
+      "bytes": 38162,
+      "sha256": "37dc25de3c015720506c85c997676b32f9fe8c5c4be1e91f7366ba116d62a1c6"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/deta.svg",
+      "bytes": 56518,
+      "sha256": "3936c32eaddf6394ea768ef4b1921a35ac57bdbe17831f63d7cbf7a25f4f210e"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/docarray-top-banner.svg",
+      "bytes": 110000,
+      "sha256": "8908652b1e3de3da430ee1018def467e3a62262924ce5d1cc221c9cd0d4cf9d1"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/docarray.svg",
+      "bytes": 129629,
+      "sha256": "97ad63b6a18a3d3f8ecd2db954ddd1c4c27e081fc8debb0f185f5d5895e45d8b"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/doist-banner.svg",
+      "bytes": 53417,
+      "sha256": "4d086d1fc478d433bfb09039c65cabdf3cbc5b4a9c15ca72bc2348cecbb1b887"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/doist.svg",
+      "bytes": 93166,
+      "sha256": "ff7707629ed84c7617ae739cc8677d7a1453e6cfbbeab64222739b55b89fa016"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/dribia.png",
+      "bytes": 19211,
+      "sha256": "449fae5478cef14c1df11f2913a64e32dc0565b68d8411b398c8dae1df199539"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/dropbase-banner.svg",
+      "bytes": 21211,
+      "sha256": "02c0e326a331d9773c61774cb0e18cfa9c46aab7b73bd23f136d38bbeec95984"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/dropbase.svg",
+      "bytes": 7520,
+      "sha256": "8b5cf52ec0d4071de39437effeb3b142118b83a0be04c48eff13faf8f0483ada"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/encore.png",
+      "bytes": 6333,
+      "sha256": "fdeb654e010e41e2166349cc4e2cd87733198f82a15ccbe4c09eedb6ca828532"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/exoflare.png",
+      "bytes": 10556,
+      "sha256": "761556588412898c2f525ca729c4ac1bc30e298f3949e79a0d4eaf87e11ba184"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/fastapi-course-bundle-banner.png",
+      "bytes": 16235,
+      "sha256": "4bb9597198d8ffa1646fadadd1ee6135ed4407e7508a3f27815d20f907f0ad47"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/fastapi-course-bundle-banner.svg",
+      "bytes": 34985,
+      "sha256": "24b3f194ba13f93b3c63cbcc2b8720f6f729623b8bb6f6d132277b5c500601d1"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/fastapicloud.png",
+      "bytes": 75933,
+      "sha256": "ff0e0b2d69402e8a605ef3b9783247da4ffdb0029195c17ca3375a6201cd009d"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/fern-banner.png",
+      "bytes": 8801,
+      "sha256": "0bf3cb6c60af2e79fecdf2817fd4d622750f49c6c189e626a9d7ad877440e2e4"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/fern-banner.svg",
+      "bytes": 41101,
+      "sha256": "8fb54d9c8a6ed28e5449667d53a54265dc0f7f892fe2ad312abba02f712d2b8c"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/fern.png",
+      "bytes": 10924,
+      "sha256": "150063e29b6bbf9a3583ffe5ab01fcd97361390e1767b4c8861cf90f89234d58"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/fern.svg",
+      "bytes": 357652,
+      "sha256": "28946c58f1edaacaabe20ac5273b34c285b872b6d201a5801a976ffffdc4ee3b"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/fine-banner.png",
+      "bytes": 11458,
+      "sha256": "e748786c8771e16018e78149e02f06c9e8db315fd7c7fa09b062edf7c3dad22a"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/fine.png",
+      "bytes": 21925,
+      "sha256": "bc3ed18423fe7d67f43caa10072b902adb28ea8f85eb36513dc6c540264c26b1"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/flint.png",
+      "bytes": 10409,
+      "sha256": "3c1ba91c3171d6285bbb95caf20ac70a53e6d59d6f9d7e3079ca4723400b971d"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/greptile-banner.png",
+      "bytes": 7222,
+      "sha256": "82663361b8fc1f9770da62897c803d63e72c6e9e5d9a35749141891070db2027"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/greptile.png",
+      "bytes": 7381,
+      "sha256": "edb6f1ea051fde53f00000761ae27e33d6f22bd085fc387cbe98ec9e0294b772"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/haystack-fastapi.svg",
+      "bytes": 31985,
+      "sha256": "20b0007490b1fe0ef810289a6e642f6fbead987c0d443bfcd19ca7f3e6215a16"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/imgwhale-banner.svg",
+      "bytes": 107893,
+      "sha256": "7ec169db5682db0069c4f09037cc81db48438aef1abf32d5e700495018374df3"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/imgwhale.svg",
+      "bytes": 108995,
+      "sha256": "2d226c69e4df2a19fca924b1169026b43a7dec024c2fe594bf82eb9813c37d6e"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/ines-course.jpg",
+      "bytes": 11727,
+      "sha256": "b5b1df3da1f61b2456c94bc6103a938b91579489ab5f84d7b1b00d8dee905cb0"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/interviewpal.png",
+      "bytes": 25890,
+      "sha256": "1756ee0006f5e07c255ea74c0a8953ebfc4a2e49f1f3c19ede7b9e37d211dde3"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/investsuite.svg",
+      "bytes": 9048,
+      "sha256": "9981c12fc32b872ab66a03a59deace0ba08693be9a5bc0d3ff479f6cbc7c23c0"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/jina-ai-banner.png",
+      "bytes": 14153,
+      "sha256": "c034c577e08fbe5938e97e0cf5aeafc9625864f2b6004038c210d5e863f5d0af"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/jina-ai.png",
+      "bytes": 26112,
+      "sha256": "93fa439c59be116f61d9eb2ad36bb2b3997a813eea373de175acfde635bf56aa"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/jina-banner.svg",
+      "bytes": 42239,
+      "sha256": "4bf5d8e44c3cc02e33f26fb50194f2df87d718981c259931601dbb30a509bb68"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/jina-top-banner.svg",
+      "bytes": 162873,
+      "sha256": "3270aef42f3c8c07c311b25d906cbe0c1080dff840511c228fe821537dd2813b"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/jina.svg",
+      "bytes": 220435,
+      "sha256": "df93977f73d633102b081742025f981fcd617e32af7a0ecc89dce3afd3219b56"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/jina2.svg",
+      "bytes": 108837,
+      "sha256": "77cd6127c6fa04bd1252fe4cd7bed0b3e79b73583b04199162bbdefa21178cca"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/kong-banner.png",
+      "bytes": 21116,
+      "sha256": "1dc35ccf1f88213631e863091f507d101c840e60cea8cf97647c475578dfd4e2"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/kong.png",
+      "bytes": 30723,
+      "sha256": "846ce327815512b121e10d70912888a67339415d102d37d440fb982e53bd27fa"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/lambdatest.png",
+      "bytes": 6320,
+      "sha256": "af44f596fda6aef8216ecad902a25ab8ca7ea2ab2f7426c57281d8cd366d2e79"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/liblab-banner.png",
+      "bytes": 12453,
+      "sha256": "b989cb77f55a5e3be3644e2c5832242c0abc8be9daf3fa6b663c29e5744adbd1"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/liblab.png",
+      "bytes": 8637,
+      "sha256": "6d0a04928378ac94e274672d790174cd2f083eb3320b86d873ac027d02fb6c6f"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/microauth-banner.png",
+      "bytes": 7278,
+      "sha256": "b1d323e19a6924781c448b501a1eb4785dcbc9a3f9eea9ad94161b9c5b8f4b10"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/microauth.png",
+      "bytes": 9359,
+      "sha256": "e0859fc4282156ec480b524621366f86b1134ca00edf9566dffe31045a4e55dc"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/mobbai-banner.png",
+      "bytes": 3704,
+      "sha256": "7b29d748726252c02df3b97cf33b3d2010d109558b2e04b707a09a5539e942bc"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/mobbai.png",
+      "bytes": 4137,
+      "sha256": "7ce97db6c078fdf544f814a3a57d1851c9b1d22241699d065f3290e205ec6c4c"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/mongodb-banner.png",
+      "bytes": 4044,
+      "sha256": "858afaca6927d0d6f8debb76e9a500d8283e4e678d9327ea95591447f1473c58"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/mongodb.png",
+      "bytes": 10884,
+      "sha256": "067c3fc725a97a9617ff996ca0fc8c31eb77b9cd38d5da357aca38e816afaf64"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/permit.png",
+      "bytes": 39234,
+      "sha256": "2ab23586347b210b7ed98c510a4431f8cc3e6b2946680a6f802e40d920958bcb"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/platform-sh-banner.png",
+      "bytes": 6313,
+      "sha256": "070313a77ea62480421e6b10efbc95b0cc84dab3d255cd44870ff24b82fa9929"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/platform-sh.png",
+      "bytes": 5779,
+      "sha256": "0648d6a083d229d28ae8810871bb67d91b3e1c6965f55beeb6fd25b1bca15070"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/porter-banner.png",
+      "bytes": 17260,
+      "sha256": "404674f83a258aa459d20dcf937ac5ce8f5aec75a7c0dc8b2bd897ffb1d12512"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/porter.png",
+      "bytes": 23992,
+      "sha256": "41cc0fe9b2b6948470aa87217a050f37cda61456d5f3c1be09df99ee5d8dd879"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/powens.png",
+      "bytes": 15311,
+      "sha256": "4dc630a5b809868cf20907cb51e5c75934685e197fb8e8650877553720179388"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/propelauth-banner.png",
+      "bytes": 12806,
+      "sha256": "3ad4d6d68ab39c2de2a72860862b5c8fa1465b4dcd21ef2232b575717f306178"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/propelauth.png",
+      "bytes": 28140,
+      "sha256": "c53aa065e98df7bf27929f853da3232dbee752499f780dd511f139d413295db0"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/railway-banner.png",
+      "bytes": 11596,
+      "sha256": "ba96da1c9ea20d11a4606fbb0ab36ff38df014b805ccf7e50717e4dfcc150377"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/railway.png",
+      "bytes": 26226,
+      "sha256": "c06c97dbc81bd37bbc1db85e3a611ffd766a871bbe0368a0718e99e0d764d862"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/rapidproxy.png",
+      "bytes": 13005,
+      "sha256": "38636945072a707d5f8c50ee9004c109ab7865dabdcde5e6947d7dd5e54f7d11"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/reflex-banner.png",
+      "bytes": 8143,
+      "sha256": "87f78e928b1cc53ca368763c2e7c7ddfc999412ac3b53e13d1c2ffbc180bb600"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/reflex.png",
+      "bytes": 11293,
+      "sha256": "9aeb157f7b5ffe27b7bd9ec44c9a465a9eb410c85dd26f85a9b7ad734e9afdbe"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/render-banner.svg",
+      "bytes": 12867,
+      "sha256": "bbeba810a50f14b1752c2c7c1005afb847b89d5f8550df584adaa9d06c746890"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/render.svg",
+      "bytes": 12793,
+      "sha256": "23e81298150ce2ff92cb310bbff7eabac4af2bae071b083365c86c2c972b9ca4"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/requestly.png",
+      "bytes": 18379,
+      "sha256": "aedbe447538410a1d3954aa087e77c1a799a5bb120a5781bbd086278e6b5fc27"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/scalar-banner.svg",
+      "bytes": 6516,
+      "sha256": "6c5ee5129a258c8639f0d30aeee0b39f968908aea23c558428a98cedec8d0a86"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/scalar.svg",
+      "bytes": 36694,
+      "sha256": "7efbfc3179bc2f408493d8bd06223a91ee0c0c4c31904fbf84974fc286269035"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/serpapi-banner.png",
+      "bytes": 6458,
+      "sha256": "4ac53251b4b11e171cc33a2ecd14e7a44b2ef961411bd67d3742cc9ac595d529"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/serpapi.png",
+      "bytes": 10694,
+      "sha256": "ba7a6d67c52182ff57be3413b192988c351c36d7875322dab5d2641c7d196ca2"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/speakeasy.png",
+      "bytes": 18817,
+      "sha256": "0e1dd1e04fa39f9fd30a190f08ee281285673cc26e51ff7497a92091783f1515"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/stainless.png",
+      "bytes": 29572,
+      "sha256": "440eeccfe788bfeb87ca5670954f30d94c16ef48eaebd77a66b7209eaee79b0f"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/striveworks-banner.png",
+      "bytes": 9681,
+      "sha256": "64910dff579c4391c636b1612891aae874f37db6b721fa76fba2ecedb1aff975"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/striveworks.png",
+      "bytes": 22639,
+      "sha256": "594bba749b9ffe33bdb11c5c5d126e1a5c05929c8e1f7a5a7770edab5d48431a"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/striveworks2.png",
+      "bytes": 34780,
+      "sha256": "97ae8871ab535203f5b2383fdc599118fc136e3f0237fe437e7eb082e7a88726"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/subtotal-banner.svg",
+      "bytes": 24730,
+      "sha256": "de1d0f1d47d5990f6bd50605408a743996e6fe11289725d929473708b16ef6ad"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/subtotal.svg",
+      "bytes": 10276,
+      "sha256": "3ce9a9f8ecbe4c8d21a50bb21880da1886a5a19553689a33fdadd7b3e981afa3"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/svix.svg",
+      "bytes": 22430,
+      "sha256": "a2e1d6eb051d13f671694f96c88753027edf7eda67d615f16850a0f522489f59"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/talkpython-v2.jpg",
+      "bytes": 9778,
+      "sha256": "ea5ecc3c5d0e5a922fe6db3e6e0dcd91e0e851023622c370d94e03311d1db341"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/talkpython.png",
+      "bytes": 14807,
+      "sha256": "b1e9d1181bdf9ac2d05fb1ef14dd4f9567f9e228529b2b5414194759ff705505"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/talordata.png",
+      "bytes": 14921,
+      "sha256": "d28b10608c36a91b776aa59d23dccb3971c3c57f570c126e83009e0db05bd2e9"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/testdriven.svg",
+      "bytes": 26425,
+      "sha256": "3ceeec0968a1d8a503515bec57933e27c4570b6030bcb643ff21451f805cd5f9"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/testmu.png",
+      "bytes": 5725,
+      "sha256": "2e2fd6006c6f4260cd16366a09f5c5fc2b1796322137431def447cd162673013"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/tutorcruncher.png",
+      "bytes": 8061,
+      "sha256": "67e1307ce72bcc209d1876d44c25f7952c3ab1ec90a6dc60a2c7df219f1d9694"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/vimso.png",
+      "bytes": 15198,
+      "sha256": "6223c94dbc566479bbda14dcb39c3350580b15a02327a7607b654e7b25f73442"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/wetransfer.svg",
+      "bytes": 6944,
+      "sha256": "5621ef52f736c5bcc4c11d711434d69311b5954d36552b102c5f3a04fef22970"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/zuplo-banner.png",
+      "bytes": 1760,
+      "sha256": "468eb31a7053eb26c3fcd4e149bb64a0c16f21ede17b9dd1b874fc78e193a391"
+    },
+    {
+      "path": "docs/en/docs/img/sponsors/zuplo.png",
+      "bytes": 7551,
+      "sha256": "7e783450a09a6a99594d3df642a634248d2aee5492c16e587f23f4813a97f0a4"
+    },
+    {
+      "path": "docs/en/docs/img/tutorial/additional-responses/image01.png",
+      "bytes": 72424,
+      "sha256": "bd80973e6a534c0b1e15a88a52b49d1188f23636e3edb6e5ec1e5b851f324d03"
+    },
+    {
+      "path": "docs/en/docs/img/tutorial/async-sql-databases/image01.png",
+      "bytes": 70687,
+      "sha256": "ee7a1a0ca43878c2b7024a1b113d0a7027dd97487b5c0bab19f02d4e7133b4ef"
+    },
+    {
+      "path": "docs/en/docs/img/tutorial/behind-a-proxy/image01.png",
+      "bytes": 29123,
+      "sha256": "508f46bdd8028b5e93469c50b8a0eb67dc90ee10ec9d85ce4109abefb084e6bf"
+    },
+    {
+      "path": "docs/en/docs/img/tutorial/behind-a-proxy/image02.png",
+      "bytes": 62026,
+      "sha256": "2b21d31f855ff4d36e36e058b5621e680e5724a22f53b348ecb1dd1e65fb44db"
+    },
+    {
+      "path": "docs/en/docs/img/tutorial/behind-a-proxy/image03.png",
+      "bytes": 74280,
+      "sha256": "a035e59eecfaeb4eed8f6c47120c4303cb3181b12e9605770e72c275e8a23f62"
+    },
+    {
+      "path": "docs/en/docs/img/tutorial/bigger-applications/image01.png",
+      "bytes": 74516,
+      "sha256": "30f04bd4cf3449d403b60a02cde1d57ff851d9399cc253a3d9fb4c5631e04d42"
+    },
+    {
+      "path": "docs/en/docs/img/tutorial/bigger-applications/package.drawio.svg",
+      "bytes": 618917,
+      "sha256": "a5ec3ab658df139d1cd71f8510f5c74283503e00a215dbfcecd5fede0b6a45db"
+    },
+    {
+      "path": "docs/en/docs/img/tutorial/body/image01.png",
+      "bytes": 55506,
+      "sha256": "582409e7904019ccb80cec490373c12f8e60878be2598f74f9db81a91722afdd"
+    },
+    {
+      "path": "docs/en/docs/img/tutorial/body/image02.png",
+      "bytes": 81208,
+      "sha256": "98fb7affab8be6d0125cadf492f9a02af95511c8c1eaa5a662c98bb1eaeb2d39"
+    },
+    {
+      "path": "docs/en/docs/img/tutorial/body/image03.png",
+      "bytes": 66011,
+      "sha256": "efe0a0c6ce0d380668e3d22161ddd78a9aa3b4d10fcb3667b45187feea3861ba"
+    },
+    {
+      "path": "docs/en/docs/img/tutorial/body/image04.png",
+      "bytes": 40151,
+      "sha256": "eafe88707c97e9d02e3b598af48c02116e9ad52caede160fbf0d09a735861c37"
+    },
+    {
+      "path": "docs/en/docs/img/tutorial/body/image05.png",
+      "bytes": 52951,
+      "sha256": "f579eaba23c48bfbab27c466d19d65bae824acd67dba81af51354ac42d3ff834"
+    },
+    {
+      "path": "docs/en/docs/img/tutorial/body-fields/image01.png",
+      "bytes": 78746,
+      "sha256": "27c8f3cbc190790aaad49d32e88fb8d413aa4c07cc3bae0f307319a02d828d17"
+    },
+    {
+      "path": "docs/en/docs/img/tutorial/body-fields/image02.png",
+      "bytes": 93828,
+      "sha256": "6189eeb68446f04368bc3d60feb5793f0eecc9eafa8ac1292ea29a8e639f9c2f"
+    },
+    {
+      "path": "docs/en/docs/img/tutorial/body-nested-models/image01.png",
+      "bytes": 44866,
+      "sha256": "b4e06b45c1013eb690b56e3fb8a11dfa7fe9c91319035fed275d7dda1e23f12e"
+    },
+    {
+      "path": "docs/en/docs/img/tutorial/cookie-param-models/image01.png",
+      "bytes": 45217,
+      "sha256": "ac3a44a202b9918f450e47e0b4e22e0236e142cfa514140289864e57bb065374"
+    },
+    {
+      "path": "docs/en/docs/img/tutorial/custom-response/image01.png",
+      "bytes": 54866,
+      "sha256": "f2da459426e86f5b19ee4cd2462ab0537c0f6999c62f54c07ff8024dd31cabc8"
+    },
+    {
+      "path": "docs/en/docs/img/tutorial/dataclasses/image01.png",
+      "bytes": 72574,
+      "sha256": "ad68e15f8cbcdce74656b282cf4b92f0f2a71ee50ae848cced2427c211704b0d"
+    },
+    {
+      "path": "docs/en/docs/img/tutorial/debugging/image01.png",
+      "bytes": 173614,
+      "sha256": "923f48192da1a177a8ec708e76ffa18c0443982049eb20b0dc9d70dc9d0700f1"
+    },
+    {
+      "path": "docs/en/docs/img/tutorial/debugging/image02.png",
+      "bytes": 99443,
+      "sha256": "a0e3d3fce526488e8f17d54e00d07ab032a4844ad36498a522c0a1ad6b54052d"
+    },
+    {
+      "path": "docs/en/docs/img/tutorial/dependencies/image01.png",
+      "bytes": 79658,
+      "sha256": "97b9a92ce0037e818e7417486a2a8b80e7b8731a90d1909b416c0dc4dfc9fb33"
+    },
+    {
+      "path": "docs/en/docs/img/tutorial/dependencies/image02.png",
+      "bytes": 66817,
+      "sha256": "cc07e42d6fbb436e5c58b18bb020a2e7c5f1531187bbce2ec819423741d61215"
+    },
+    {
+      "path": "docs/en/docs/img/tutorial/extending-openapi/image01.png",
+      "bytes": 64786,
+      "sha256": "237231d53341e9d002b979160a5969319b8a9cb6c72e732f03921b6c499ee59f"
+    },
+    {
+      "path": "docs/en/docs/img/tutorial/extending-openapi/image02.png",
+      "bytes": 11292,
+      "sha256": "597909c027bdcc2002e36470f2e007b5e273bed92fef8026633d75103c85fc97"
+    },
+    {
+      "path": "docs/en/docs/img/tutorial/extending-openapi/image03.png",
+      "bytes": 11176,
+      "sha256": "6ab98cad944d9a9e522782d3b472ed4532057368f7d2139b804f356b5f01291a"
+    },
+    {
+      "path": "docs/en/docs/img/tutorial/extending-openapi/image04.png",
+      "bytes": 11180,
+      "sha256": "4ffae9fddce69fce68e85e6e2798331fa5cb2ae0da1c6b0a47de1184034a0061"
+    },
+    {
+      "path": "docs/en/docs/img/tutorial/generate-clients/image01.png",
+      "bytes": 78022,
+      "sha256": "40091db136ac3f163b97e704c4c0dedb2497e28439d4af5dccec6a952ecf8f8e"
+    },
+    {
+      "path": "docs/en/docs/img/tutorial/generate-clients/image02.png",
+      "bytes": 59828,
+      "sha256": "50a4177059671e279189e914f83c690434f4840558fdc16488b45032030e4dd4"
+    },
+    {
+      "path": "docs/en/docs/img/tutorial/generate-clients/image03.png",
+      "bytes": 61043,
+      "sha256": "76a5ec89df9a3a5fe40ef11789c0a9e54274e345a77342094d7774315f4dd119"
+    },
+    {
+      "path": "docs/en/docs/img/tutorial/generate-clients/image04.png",
+      "bytes": 53853,
+      "sha256": "5607817753e355d03b8c24efaa11ea6ae6d6ee3ee0fd6683ff82b999ef877d48"
+    },
+    {
+      "path": "docs/en/docs/img/tutorial/generate-clients/image05.png",
+      "bytes": 31091,
+      "sha256": "5c786ce32706e399d2aff1d84ec4d8dda563fef259b911f7487c0b6e9333c4f3"
+    },
+    {
+      "path": "docs/en/docs/img/tutorial/generate-clients/image06.png",
+      "bytes": 43434,
+      "sha256": "6e2c26fe353c51129c9b29a73a74404508495985a8bada98b3f19819f9f6e184"
+    },
+    {
+      "path": "docs/en/docs/img/tutorial/generate-clients/image07.png",
+      "bytes": 49947,
+      "sha256": "925e10919a8cf0c91ceb2c0e5788d7a8057bd1e45643146c21506556fe85b1ce"
+    },
+    {
+      "path": "docs/en/docs/img/tutorial/generate-clients/image08.png",
+      "bytes": 30019,
+      "sha256": "b81fe25673f3f7ecaf75d0b3ab8ad65fc317971b21869ec902827666c0d1e820"
+    },
+    {
+      "path": "docs/en/docs/img/tutorial/graphql/image01.png",
+      "bytes": 95541,
+      "sha256": "52ffa30a47ebf19916061b2114de48b14c7f28cf90b20afa77bb85949467d931"
+    },
+    {
+      "path": "docs/en/docs/img/tutorial/header-param-models/image01.png",
+      "bytes": 62257,
+      "sha256": "1b9cc96a121938b2fff34bd291f52de7b3eca779eb3dee5f73d6b3c5a13d0345"
+    },
+    {
+      "path": "docs/en/docs/img/tutorial/json-base64-bytes/image01.png",
+      "bytes": 72638,
+      "sha256": "8bf42dd2207a68c14fad63a09c4f5815c504d42e27116580f53f15bf058e718e"
+    },
+    {
+      "path": "docs/en/docs/img/tutorial/metadata/image01.png",
+      "bytes": 86437,
+      "sha256": "dc4be404e799a46c230a08d1f1bc36a4133c46ce6656a7d61f961a032c33dabf"
+    },
+    {
+      "path": "docs/en/docs/img/tutorial/metadata/image02.png",
+      "bytes": 47719,
+      "sha256": "a88ab198511127ebbb209f8bd43ddae5ae7f42e64b0ea8f4e1f1b642930cca5a"
+    },
+    {
+      "path": "docs/en/docs/img/tutorial/openapi-callbacks/image01.png",
+      "bytes": 99295,
+      "sha256": "6398a44bc25794847d80b4e4928bbe8275dbb423350747d1b2e463622627cb83"
+    },
+    {
+      "path": "docs/en/docs/img/tutorial/openapi-webhooks/image01.png",
+      "bytes": 86925,
+      "sha256": "4fb1aac30efb05810e7cafb876adccc2403631a1231de0198cec90e9688695e1"
+    },
+    {
+      "path": "docs/en/docs/img/tutorial/opentelemetry/image01.png",
+      "bytes": 225326,
+      "sha256": "8de1ab5665f29913d8a9644c0c9221e9935c49a344140463051e1d9fae5ced7a"
+    },
+    {
+      "path": "docs/en/docs/img/tutorial/path-operation-advanced-configuration/image01.png",
+      "bytes": 68080,
+      "sha256": "ce161a4418f3c09e90b6e50156b66ad8eb4283cf13a4c2719e7dc4fa4eb4103c"
+    },
+    {
+      "path": "docs/en/docs/img/tutorial/path-operation-configuration/image01.png",
+      "bytes": 41919,
+      "sha256": "bc934274a400455d3c1101d7cd5f2f8bb6fa286e24cbdef072ff13c920787f1b"
+    },
+    {
+      "path": "docs/en/docs/img/tutorial/path-operation-configuration/image02.png",
+      "bytes": 86975,
+      "sha256": "312c32307979aced4586a35b9f2e6257ea681840b6d897496595d957eca5763b"
+    },
+    {
+      "path": "docs/en/docs/img/tutorial/path-operation-configuration/image03.png",
+      "bytes": 71050,
+      "sha256": "a6ec3c1f7052f4040a721813f89a86f538fda78d4a82402fc0bfefe0f92f3433"
+    },
+    {
+      "path": "docs/en/docs/img/tutorial/path-operation-configuration/image04.png",
+      "bytes": 38687,
+      "sha256": "64aa86b083fd7ae8363f825718b591144d06631c71f9609ae1e413024e3be3c0"
+    },
+    {
+      "path": "docs/en/docs/img/tutorial/path-operation-configuration/image05.png",
+      "bytes": 74423,
+      "sha256": "2085eefd449f1cc127ef79f5441556b23883dc69c940811ef33c9481e486f70e"
+    },
+    {
+      "path": "docs/en/docs/img/tutorial/path-params/image01.png",
+      "bytes": 79109,
+      "sha256": "fcda17b18a0092c6b919b43e29efa0731a26d7e64be627a09715e40ac8ebe3bf"
+    },
+    {
+      "path": "docs/en/docs/img/tutorial/path-params/image02.png",
+      "bytes": 67289,
+      "sha256": "337408b812efeaa07f01d17074ecd21785dd200d6597c51674c31a891a4c72b8"
+    },
+    {
+      "path": "docs/en/docs/img/tutorial/path-params/image03.png",
+      "bytes": 118540,
+      "sha256": "c0739fc7d958974514fa6b3b219bae53a6cbfa312fe5b3fd27ca5c9cb715a83b"
+    },
+    {
+      "path": "docs/en/docs/img/tutorial/query-param-models/image01.png",
+      "bytes": 45571,
+      "sha256": "411521708bf62a2cde01f5dd9c1676aadf2470e420a5cc187283bb512b5e828d"
+    },
+    {
+      "path": "docs/en/docs/img/tutorial/query-params-str-validations/image01.png",
+      "bytes": 86345,
+      "sha256": "64110b458efca8ef803c6e0fd38442ed4c70de4235c89c5fb57fd32648438846"
+    },
+    {
+      "path": "docs/en/docs/img/tutorial/query-params-str-validations/image02.png",
+      "bytes": 72770,
+      "sha256": "cbf61fa77ad1101686c3c542663295a3fba5a570bbcd0c93619f2bf32e0048da"
+    },
+    {
+      "path": "docs/en/docs/img/tutorial/request-form-models/image01.png",
+      "bytes": 44487,
+      "sha256": "960f5072b4fbb4b54c280e1b18806c04875a7da79b8333de1bf6e9ed04140dfb"
+    },
+    {
+      "path": "docs/en/docs/img/tutorial/response-model/image01.png",
+      "bytes": 76191,
+      "sha256": "0c0766f38717a478be9cd3ee1e86f2c8a62fdc595fb0b742a0792f73f7075787"
+    },
+    {
+      "path": "docs/en/docs/img/tutorial/response-model/image02.png",
+      "bytes": 89115,
+      "sha256": "5c1cb4b97ef10038ea2b4333c4fd411315cf0ed5c9e1ac82d028ce1eb968f694"
+    },
+    {
+      "path": "docs/en/docs/img/tutorial/response-status-code/image01.png",
+      "bytes": 74275,
+      "sha256": "fc380b92f8bed0af1eb4d6676085b192023787c68775471c1b83a2ddb5257b35"
+    },
+    {
+      "path": "docs/en/docs/img/tutorial/response-status-code/image02.png",
+      "bytes": 30455,
+      "sha256": "1697cd778e71f4a94bed56ae65f213f59ceb0ce6749a2ef596d743462a47e6af"
+    },
+    {
+      "path": "docs/en/docs/img/tutorial/security/image01.png",
+      "bytes": 53959,
+      "sha256": "dce3aa612a907c0046e375660c8785524cea858fed936482c654714f50e3ae8a"
+    },
+    {
+      "path": "docs/en/docs/img/tutorial/security/image02.png",
+      "bytes": 90212,
+      "sha256": "df3773f7dbf00cacc76e19cfa16213a381621e5658b701f38b888152c3fd1d07"
+    },
+    {
+      "path": "docs/en/docs/img/tutorial/security/image03.png",
+      "bytes": 92466,
+      "sha256": "0208253fe6cd6eb31d02df6b1e72832598fc8afd9a37bac04a1b9773cb20823e"
+    },
+    {
+      "path": "docs/en/docs/img/tutorial/security/image04.png",
+      "bytes": 84481,
+      "sha256": "9e7874fd4d1c8a14e97c904bccad340814c3cfb860991f218922c3eb44295898"
+    },
+    {
+      "path": "docs/en/docs/img/tutorial/security/image05.png",
+      "bytes": 81962,
+      "sha256": "feed63d5a81f6f9a6ced9f59f4720f3b0fd840930c50b100f6f2e70cb51ed7ed"
+    },
+    {
+      "path": "docs/en/docs/img/tutorial/security/image06.png",
+      "bytes": 91545,
+      "sha256": "a7d6bb2344db4cdb1d8ded040f5897b0f4aac1c75e425d8761a207ee2876af29"
+    },
+    {
+      "path": "docs/en/docs/img/tutorial/security/image07.png",
+      "bytes": 61135,
+      "sha256": "1c5b48bf7ff2c2a5dadde7fbc7a13caa455536c79f7a6ea34568c683df82eaf1"
+    },
+    {
+      "path": "docs/en/docs/img/tutorial/security/image08.png",
+      "bytes": 88705,
+      "sha256": "cbb41b2a3d632157f93df633f2c5159b55f059f6d396a54262f3321cd0c7a135"
+    },
+    {
+      "path": "docs/en/docs/img/tutorial/security/image09.png",
+      "bytes": 110760,
+      "sha256": "e35e5122cc2310c506a4ef018421fa8300dc9c5de68f91f5754b13cb182c25d2"
+    },
+    {
+      "path": "docs/en/docs/img/tutorial/security/image10.png",
+      "bytes": 159081,
+      "sha256": "4a55b1a1d9c98510665e528706b91d7a8a7229074566eb3500cd24212dbd3fd8"
+    },
+    {
+      "path": "docs/en/docs/img/tutorial/security/image11.png",
+      "bytes": 77654,
+      "sha256": "190ce42fe3b724356b746b1ca6995ab7bd804dff0a57a9446bb04cd6d2a75ab3"
+    },
+    {
+      "path": "docs/en/docs/img/tutorial/security/image12.png",
+      "bytes": 69280,
+      "sha256": "003f580b6b047545569c66bc229a71505926a6a66abda394dcda2f2e27c90f41"
+    },
+    {
+      "path": "docs/en/docs/img/tutorial/separate-openapi-schemas/image01.png",
+      "bytes": 81548,
+      "sha256": "a1b3339794e7c93000633453b2cf3c48984b11e4a3a3c906e2d778aeb24b22f3"
+    },
+    {
+      "path": "docs/en/docs/img/tutorial/separate-openapi-schemas/image02.png",
+      "bytes": 92417,
+      "sha256": "cd8dfd296f352e4b696205219ec8297835947bdb8cabf9050b1134f162c64d38"
+    },
+    {
+      "path": "docs/en/docs/img/tutorial/separate-openapi-schemas/image03.png",
+      "bytes": 85171,
+      "sha256": "22d9f1f297e2ef0f43f88b9eb45adae3fc181e47b4bcd15764b76322288d067f"
+    },
+    {
+      "path": "docs/en/docs/img/tutorial/separate-openapi-schemas/image04.png",
+      "bytes": 58285,
+      "sha256": "7b5d42bad753b2b203dac4b0300e0040f1da74793af6870d4dea099a53071b6d"
+    },
+    {
+      "path": "docs/en/docs/img/tutorial/separate-openapi-schemas/image05.png",
+      "bytes": 45618,
+      "sha256": "1f4e1714a29fbe1f11a216c43f7ef1766200ec97a3d677eb7fb20ae9c06cc97a"
+    },
+    {
+      "path": "docs/en/docs/img/tutorial/sql-databases/image01.png",
+      "bytes": 69755,
+      "sha256": "5fd4de944eaa26b9c0f32077c5f3d7929d67ca33d07850b5c38ec5857ca2dd46"
+    },
+    {
+      "path": "docs/en/docs/img/tutorial/sql-databases/image02.png",
+      "bytes": 69197,
+      "sha256": "b6da6d44068911602348805c21fd5f86f415fbc01affe8a575956c201d351866"
+    },
+    {
+      "path": "docs/en/docs/img/tutorial/sub-applications/image01.png",
+      "bytes": 50472,
+      "sha256": "1f301476b36fb0bb22ce5c27742872c37b37af63f653decc800c0c43e66ba332"
+    },
+    {
+      "path": "docs/en/docs/img/tutorial/sub-applications/image02.png",
+      "bytes": 53366,
+      "sha256": "c89f2c9d0f381916ea91b7d1a6a637862663b0168441a79eb6b2ad8c0f71de66"
+    },
+    {
+      "path": "docs/en/docs/img/tutorial/websockets/image01.png",
+      "bytes": 17229,
+      "sha256": "12fdf653b7316e44ce4c23994540c4b4232a4340243a1dea0cdb3788b7d84a8b"
+    },
+    {
+      "path": "docs/en/docs/img/tutorial/websockets/image02.png",
+      "bytes": 18326,
+      "sha256": "6d9219d1186ef01e6cb67f697ef9a040a77b094781d9eed7e7118a036ce376fd"
+    },
+    {
+      "path": "docs/en/docs/img/tutorial/websockets/image03.png",
+      "bytes": 21283,
+      "sha256": "70c658f9fd945cb99fbc37e63332c61a51b0946a925b8a53cc6541b3875aed71"
+    },
+    {
+      "path": "docs/en/docs/img/tutorial/websockets/image04.png",
+      "bytes": 30900,
+      "sha256": "cb3b6226d76e799adb5272403fb89ef8040c2cbc25ac9960141c5f5f5295fc25"
+    },
+    {
+      "path": "docs/en/docs/img/tutorial/websockets/image05.png",
+      "bytes": 53330,
+      "sha256": "82a18f11b383393350f1e25aebd603e164808156a131a045c9bf34a95bdc6b56"
+    },
+    {
+      "path": "docs/en/docs/img/vscode-completion.png",
+      "bytes": 62417,
+      "sha256": "6b7ea1939367e094971bd5d2bd504754922d5668a2c9071bb88605ff45a52a0d"
+    },
+    {
+      "path": "docs/en/docs/index.md",
+      "bytes": 25379,
+      "sha256": "16ee17123cbc82849d01ead37201be5da6a9272b15d3e9a8682938607cbaf056"
+    },
+    {
+      "path": "docs/en/docs/js/custom.js",
+      "bytes": 10759,
+      "sha256": "db0aab80b106f3600dfbd7fc41b4083c12117ec0a1f228fb3e987a6f8526519b"
+    },
+    {
+      "path": "docs/en/docs/js/init_kapa_widget.js",
+      "bytes": 2333,
+      "sha256": "7a5f289df92dab78c530403bac4e263f91706617538c2fdb71470a63a39ea278"
+    },
+    {
+      "path": "docs/en/docs/js/termynal.js",
+      "bytes": 9500,
+      "sha256": "099697c6e3ffd539c8880f5bdc48f295d769c167f33d0234ca2d386ca1f351f3"
+    },
+    {
+      "path": "docs/en/docs/learn/index.md",
+      "bytes": 206,
+      "sha256": "accb670db6bc727d40aca998f2cef1a6c510c0f76cf5d9b84bf5c39e45dbfb72"
+    },
+    {
+      "path": "docs/en/docs/management.md",
+      "bytes": 640,
+      "sha256": "f7a2054cb40fae265b595a3797dc08a9ae20789fe84977f52d7f76c14ed256e0"
+    },
+    {
+      "path": "docs/en/docs/newsletter.md",
+      "bytes": 305,
+      "sha256": "cda957d4cf844d0b63ffa6b57822a6ed7d4670cc7ba33f3a80141ec9d0166f12"
+    },
+    {
+      "path": "docs/en/docs/project-generation.md",
+      "bytes": 1998,
+      "sha256": "100e076b86ce3c10b8b434e6de36632436dc83a9009fbe595c699a8c6aaf2b2c"
+    },
+    {
+      "path": "docs/en/docs/python-types.md",
+      "bytes": 11118,
+      "sha256": "2481c22eea5676d681cdd8c6bf863234965fb9ef7abe79b700c516988359ac44"
+    },
+    {
+      "path": "docs/en/docs/reference/apirouter.md",
+      "bytes": 547,
+      "sha256": "7fc7c1b8504cdb80e8ab1fcf232e12b45a9a4b06d2603bca45b32afb44995c7e"
+    },
+    {
+      "path": "docs/en/docs/reference/background.md",
+      "bytes": 377,
+      "sha256": "895ad7f9418b148b66ecd9a50b66e02bc1bf55a0f4abb0b6db87090ec60122d1"
+    },
+    {
+      "path": "docs/en/docs/reference/dependencies.md",
+      "bytes": 671,
+      "sha256": "7c4376a61fa086d3d8cfbfe59e80e401ba50aaf6149a0fec4c1d457008841444"
+    },
+    {
+      "path": "docs/en/docs/reference/encoders.md",
+      "bytes": 71,
+      "sha256": "1da15322f32044f832a48395b252c975d4fdf227f15c44be05d2f0de6d57341a"
+    },
+    {
+      "path": "docs/en/docs/reference/exceptions.md",
+      "bytes": 597,
+      "sha256": "409cadc3d831c4487ed7b67277cac93f91a8494a7827009cc3150aff264a0f50"
+    },
+    {
+      "path": "docs/en/docs/reference/fastapi.md",
+      "bytes": 724,
+      "sha256": "24ae7edeabea12e47165c6026470a201b261c67ea108f762ef4faff756b72504"
+    },
+    {
+      "path": "docs/en/docs/reference/httpconnection.md",
+      "bytes": 359,
+      "sha256": "fa08fcde919ccc974cab1fc4228e3f32da33172d006a31306f019ad95bb74cbb"
+    },
+    {
+      "path": "docs/en/docs/reference/index.md",
+      "bytes": 285,
+      "sha256": "153c1466906b1b0b31ac74273b1da7a1887b9384e2ec386b56051dd51d650afa"
+    },
+    {
+      "path": "docs/en/docs/reference/middleware.md",
+      "bytes": 845,
+      "sha256": "cd65f3b4089c7dc3471549c08cbce75c279875400bc5febbd9bc37030b9e1131"
+    },
+    {
+      "path": "docs/en/docs/reference/openapi/docs.md",
+      "bytes": 360,
+      "sha256": "b33fe420bac7a66e3ed06f242d5001c47f0d35be5fcd8bea9e43e2a7f829865d"
+    },
+    {
+      "path": "docs/en/docs/reference/openapi/index.md",
+      "bytes": 158,
+      "sha256": "3c0b3bcf377c4701e62dcde0c58194c90885d66f11f1f7fd577e63aada0f9d71"
+    },
+    {
+      "path": "docs/en/docs/reference/openapi/models.md",
+      "bytes": 125,
+      "sha256": "edcc6862b45c3c393494c66db826080da6125afb4cbe13f9d05c182db49a45ab"
+    },
+    {
+      "path": "docs/en/docs/reference/parameters.md",
+      "bytes": 603,
+      "sha256": "205cda636e7a52445ae377baddff4f81a1c5337b9bfa7ed8e61379cefc98d4e8"
+    },
+    {
+      "path": "docs/en/docs/reference/request.md",
+      "bytes": 652,
+      "sha256": "0ce7d18cde49f128ebf837f9cd601736aab9ba6f6b0effec70188e2fe66ab75e"
+    },
+    {
+      "path": "docs/en/docs/reference/response.md",
+      "bytes": 559,
+      "sha256": "fffc4a258731280cb16ff0af65a9865d9755ecdf26340bcc36b45508cbef1560"
+    },
+    {
+      "path": "docs/en/docs/reference/responses.md",
+      "bytes": 4546,
+      "sha256": "6ef59328b4a2ecc399c5e366f8ac098311792e12f428f2c43de0be55f2f86282"
+    },
+    {
+      "path": "docs/en/docs/reference/security/index.md",
+      "bytes": 1778,
+      "sha256": "7ada99ce8cc1150a0ec6723958bcc377a51ed7afddd1cf9f00593c15a2a96dc1"
+    },
+    {
+      "path": "docs/en/docs/reference/sse.md",
+      "bytes": 662,
+      "sha256": "9181734adce713f41d7bd3f6079f0c60842e0200b5ffc3ffd6cc03f99657eba0"
+    },
+    {
+      "path": "docs/en/docs/reference/staticfiles.md",
+      "bytes": 391,
+      "sha256": "1a70b7a256609449b572980901b2afefc157cb4361ed436dd96d1c43da8787f8"
+    },
+    {
+      "path": "docs/en/docs/reference/status.md",
+      "bytes": 861,
+      "sha256": "9b7a73cf2afbb76cc22678027f5240c6c676b65bd0ba68a06586e1fe75d86ac3"
+    },
+    {
+      "path": "docs/en/docs/reference/templating.md",
+      "bytes": 365,
+      "sha256": "fed7923444090e924caa677c451b93920a5d84a6c5b1b71e0c8c5c2bb927ffeb"
+    },
+    {
+      "path": "docs/en/docs/reference/testclient.md",
+      "bytes": 450,
+      "sha256": "5c2c07456342432f90fd3596262011d9f318d6de98ea9027c6ecb12f9b6aee71"
+    },
+    {
+      "path": "docs/en/docs/reference/uploadfile.md",
+      "bytes": 472,
+      "sha256": "977f6f171246d09756fc71a52e3129e312f3480b8043b9e6930f55afe61eb40b"
+    },
+    {
+      "path": "docs/en/docs/reference/websockets.md",
+      "bytes": 2007,
+      "sha256": "a7c65db4bd585c2057badb95d059d0d34c408fc906721960fa67a7640b7e13d6"
+    },
+    {
+      "path": "docs/en/docs/release-notes.md",
+      "bytes": 747907,
+      "sha256": "1f463840acfd1b2e79df4d7e6cfe071115695f15f06a1ce320481dd662f3357b"
+    },
+    {
+      "path": "docs/en/docs/resources/index.md",
+      "bytes": 83,
+      "sha256": "620b83b00fa7bd7c3a6ffa4c1675232f08c7662806847b2bb6769b3ef45e4303"
+    },
+    {
+      "path": "docs/en/docs/translation-banner.md",
+      "bytes": 379,
+      "sha256": "55f3f738430273583b97595d37ca427e42f55eb0d546fdee2ce4a8840e4b1a46"
+    },
+    {
+      "path": "docs/en/docs/translations.md",
+      "bytes": 1796,
+      "sha256": "ea75834d82cca26c8b89381bba93000938d17b7f882ded58ee2fc81b15059905"
+    },
+    {
+      "path": "docs/en/docs/tutorial/background-tasks.md",
+      "bytes": 4759,
+      "sha256": "2e822de65be155162bd0e3b410503e63be6f9838064fc3c971dd394335df8aa4"
+    },
+    {
+      "path": "docs/en/docs/tutorial/bigger-applications.md",
+      "bytes": 20277,
+      "sha256": "779545cc4d693ef5c07c1d304f916cb8f072f23355467d8edb76ad1a27d8a436"
+    },
+    {
+      "path": "docs/en/docs/tutorial/body-fields.md",
+      "bytes": 2399,
+      "sha256": "09d3ce7b11549944923750a55c94e912bc661cdd9fc67feb98b6f10369f18ba3"
+    },
+    {
+      "path": "docs/en/docs/tutorial/body-multiple-params.md",
+      "bytes": 4890,
+      "sha256": "ef4a0598b4640b2a836501444addc3c76b4a16882e7b00970502255d0c95f010"
+    },
+    {
+      "path": "docs/en/docs/tutorial/body-nested-models.md",
+      "bytes": 6758,
+      "sha256": "76c0b2e28c6dd92556ee8331fc438eee442dd6df8a1d71f655491276af038455"
+    },
+    {
+      "path": "docs/en/docs/tutorial/body-updates.md",
+      "bytes": 4067,
+      "sha256": "47851de8f8acce5d4d85da0fed66a839a814897ffa01b69d45c45d1afb72c746"
+    },
+    {
+      "path": "docs/en/docs/tutorial/body.md",
+      "bytes": 6575,
+      "sha256": "c6a169cc7d6c273457811a905acab92edc2db7755445991ca694aaca57645cbc"
+    },
+    {
+      "path": "docs/en/docs/tutorial/cookie-param-models.md",
+      "bytes": 4226,
+      "sha256": "f3ca7fc80ef07f721da2245b723b2181aa9e69a37c2694c3592ec3c88ea72a1a"
+    },
+    {
+      "path": "docs/en/docs/tutorial/cookie-params.md",
+      "bytes": 1584,
+      "sha256": "8adba2a96a9cb7a142281760f190908dc1c4ca7fee8d099e4cf9af6023b7a423"
+    },
+    {
+      "path": "docs/en/docs/tutorial/cors.md",
+      "bytes": 5364,
+      "sha256": "e22353c42a79d2e4f1fc4de52ea21148121dc1107cc78a8af927c20e3a51016a"
+    },
+    {
+      "path": "docs/en/docs/tutorial/debugging.md",
+      "bytes": 2464,
+      "sha256": "5290ab730afc0c24df1ad90c4a9cf89004c9403d6a723c321e1e5ceac1bdf488"
+    },
+    {
+      "path": "docs/en/docs/tutorial/dependencies/classes-as-dependencies.md",
+      "bytes": 6780,
+      "sha256": "8fe5d10ccc81f2c50968b5fc6e660c213dd1b8fbb77c57c74bb7b0e7259b1577"
+    },
+    {
+      "path": "docs/en/docs/tutorial/dependencies/dependencies-in-path-operation-decorators.md",
+      "bytes": 3187,
+      "sha256": "d16b64c123ede22f4041d34a51d8657eaa4a5bd9dc6ff16e6b3c1a0a81f6d89d"
+    },
+    {
+      "path": "docs/en/docs/tutorial/dependencies/dependencies-with-yield.md",
+      "bytes": 14276,
+      "sha256": "543d9d55122d5185204d7dcd1fbec52f5b3911c7585eb31e0f9825bb1e7d702a"
+    },
+    {
+      "path": "docs/en/docs/tutorial/dependencies/global-dependencies.md",
+      "bytes": 1051,
+      "sha256": "e0d1193ef92c42a0b9f804b74af814e55f0acb6561cb415f63ac7d063b7e2923"
+    },
+    {
+      "path": "docs/en/docs/tutorial/dependencies/index.md",
+      "bytes": 9735,
+      "sha256": "8fa701ac03aa4d71accac607f58e11e355793e33253734398393a7891a92e806"
+    },
+    {
+      "path": "docs/en/docs/tutorial/dependencies/sub-dependencies.md",
+      "bytes": 3788,
+      "sha256": "fb5f022e4726e6f83e0fd2956bfb1d23a483c641bbd5142fdc8991a70a4c977b"
+    },
+    {
+      "path": "docs/en/docs/tutorial/encoder.md",
+      "bytes": 1602,
+      "sha256": "795afb65a57ff333bfd1a479498bb3007ddb65acbc296324d76ad577dcdd47c8"
+    },
+    {
+      "path": "docs/en/docs/tutorial/extra-data-types.md",
+      "bytes": 2675,
+      "sha256": "0fde7d8736126dfa6175740effa9f49bf7188c5234932e94d468ebe9c0f49bd5"
+    },
+    {
+      "path": "docs/en/docs/tutorial/extra-models.md",
+      "bytes": 6838,
+      "sha256": "675d48cfabec31048fa7abf0bc0e73d8e52a1d8b9015a80c8fcdc9568bd857c4"
+    },
+    {
+      "path": "docs/en/docs/tutorial/first-steps.md",
+      "bytes": 14113,
+      "sha256": "d5ad797fb65e7cb856cd6ff8561de588e9e3541e50978d9e8d4d674bfb1bb56c"
+    },
+    {
+      "path": "docs/en/docs/tutorial/frontend.md",
+      "bytes": 6376,
+      "sha256": "868599ad227dd8621f0c87bf385be851683be6188274053d8910ea70df50b238"
+    },
+    {
+      "path": "docs/en/docs/tutorial/handling-errors.md",
+      "bytes": 9108,
+      "sha256": "02631dd41c0067e7e09090693d99211bb76f089e267db897e87df37be6717b2f"
+    },
+    {
+      "path": "docs/en/docs/tutorial/header-param-models.md",
+      "bytes": 4112,
+      "sha256": "0486066d53b5ba82eb0cbad2a5359551130a919dbc55a8d2a410b36e373ef0e5"
+    },
+    {
+      "path": "docs/en/docs/tutorial/header-params.md",
+      "bytes": 2996,
+      "sha256": "6c7b021eb4ab9af536bd6b07cf9ec2ec5e87c36f56feae2ef9f7ab44423516e3"
+    },
+    {
+      "path": "docs/en/docs/tutorial/index.md",
+      "bytes": 7527,
+      "sha256": "60dee1f6297d2c980b0017a56aa1f9d7ad726cc42e860d4156a549abd82392a8"
+    },
+    {
+      "path": "docs/en/docs/tutorial/metadata.md",
+      "bytes": 5938,
+      "sha256": "6c8cea05fd1c9a6ffda4addb65fd26c857a4cda29fcf034886f5405c8f971d1f"
+    },
+    {
+      "path": "docs/en/docs/tutorial/middleware.md",
+      "bytes": 3939,
+      "sha256": "cbeaadf4e1a352dcb8f4373f94223f834ff53409626c63094311d92ad739c151"
+    },
+    {
+      "path": "docs/en/docs/tutorial/path-operation-configuration.md",
+      "bytes": 4079,
+      "sha256": "059ba43489690a51df4d1cfe2e77153650d3b553e59f5ce14356e17a9902a04a"
+    },
+    {
+      "path": "docs/en/docs/tutorial/path-params-numeric-validations.md",
+      "bytes": 6146,
+      "sha256": "57ec8cc17cd226cf1456a132a76f58df0e3429209235619a3bc57ec6e4e37812"
+    },
+    {
+      "path": "docs/en/docs/tutorial/path-params.md",
+      "bytes": 8961,
+      "sha256": "3a7d794074c198916ffb114c2b95814cc8e988120663a3876133d82138147279"
+    },
+    {
+      "path": "docs/en/docs/tutorial/query-param-models.md",
+      "bytes": 4323,
+      "sha256": "63bbbc5880a429815e75aaf6a7a16c39550655399382a1fc50cda99a707e0b10"
+    },
+    {
+      "path": "docs/en/docs/tutorial/query-params-str-validations.md",
+      "bytes": 16931,
+      "sha256": "4b4a8e9918e40e915f8e39155ca5acff4bbb517423859b55d8146411efe88cca"
+    },
+    {
+      "path": "docs/en/docs/tutorial/query-params.md",
+      "bytes": 4850,
+      "sha256": "e992ad7135f43859d186dfd87b5cdeb47c97251fef7ede0d41c749be2162010e"
+    },
+    {
+      "path": "docs/en/docs/tutorial/request-files.md",
+      "bytes": 7017,
+      "sha256": "a3796a64708a8bb58c8bf847ad3db61b7afa5065eeccb20f96a58eebc3dbf060"
+    },
+    {
+      "path": "docs/en/docs/tutorial/request-form-models.md",
+      "bytes": 4767,
+      "sha256": "5fd864ef77bfccaa8e58204927fe158279ae75689a0d5df8cfd7b79c0603c826"
+    },
+    {
+      "path": "docs/en/docs/tutorial/request-forms-and-files.md",
+      "bytes": 1334,
+      "sha256": "e042ee9117f062e40b3af5625253d9fb43e3483118560165362cafc57732cc09"
+    },
+    {
+      "path": "docs/en/docs/tutorial/request-forms.md",
+      "bytes": 3531,
+      "sha256": "31a0d46965c44c90010f43d7b95d9fa78a0c0799b64a119cf36a8bc5202ac681"
+    },
+    {
+      "path": "docs/en/docs/tutorial/response-model.md",
+      "bytes": 15794,
+      "sha256": "20b443e3c8a83615c7ffd4b493a36e60c7fdd7d4455b5bc2a8bb272a7db4c2f3"
+    },
+    {
+      "path": "docs/en/docs/tutorial/response-status-code.md",
+      "bytes": 3976,
+      "sha256": "9ba821b5a9ea30375dafa6d0c977ff4bcafc96b2ff08f240b9e10b709056d599"
+    },
+    {
+      "path": "docs/en/docs/tutorial/schema-extra-example.md",
+      "bytes": 8931,
+      "sha256": "7759b710e1bc7e6b0f8efc9d600628f03933aa087e70240d94ef3a2b77933ab6"
+    },
+    {
+      "path": "docs/en/docs/tutorial/security/first-steps.md",
+      "bytes": 8330,
+      "sha256": "869cd38783f91ccecc407ffadc477556997d918e432a07666952655ad22bdb11"
+    },
+    {
+      "path": "docs/en/docs/tutorial/security/get-current-user.md",
+      "bytes": 4063,
+      "sha256": "d927ba0bca8eefa9fea7e34a2de16d0d3a69cc37aa9fc6f7d84b187d48ab1b9f"
+    },
+    {
+      "path": "docs/en/docs/tutorial/security/index.md",
+      "bytes": 4548,
+      "sha256": "6c316110d145e16cc08e6e3caff00ebe7247470e85af3ce212d1ba3391092da8"
+    },
+    {
+      "path": "docs/en/docs/tutorial/security/oauth2-jwt.md",
+      "bytes": 10726,
+      "sha256": "c7c0dfee0213c7cc4c72ef7a088425231cd10787ce651d2acf7aafaf61f69e19"
+    },
+    {
+      "path": "docs/en/docs/tutorial/security/simple-oauth2.md",
+      "bytes": 9534,
+      "sha256": "99c0601a7bdaca603ffc1599936be647824c4d08a9b75a8ceeebb35a3c2601d5"
+    },
+    {
+      "path": "docs/en/docs/tutorial/server-sent-events.md",
+      "bytes": 4656,
+      "sha256": "5b9e589cbc6ae387ceb3f3f11f38e9c958d28a135f42682406564108193501ae"
+    },
+    {
+      "path": "docs/en/docs/tutorial/sql-databases.md",
+      "bytes": 15515,
+      "sha256": "78b00857469c3d2dfb4a42d0f085b133d5055d40969cff2e5abf87d12b2ff13e"
+    },
+    {
+      "path": "docs/en/docs/tutorial/static-files.md",
+      "bytes": 1915,
+      "sha256": "f9ca5b775d78169fa527b4ae0d2fb6182bdf13337eea59ae7f6e85f149c976bd"
+    },
+    {
+      "path": "docs/en/docs/tutorial/stream-json-lines.md",
+      "bytes": 4428,
+      "sha256": "852907bdae0fedb09e82e12687c8311f5a9d964bb0c9e99449a02f150de1dc6d"
+    },
+    {
+      "path": "docs/en/docs/tutorial/testing.md",
+      "bytes": 5588,
+      "sha256": "f241b926ac6f2e4cab5d53046862c5eff65b3f776f3ec5ec7bc217edd1c83e4e"
+    },
+    {
+      "path": "docs/en/docs/virtual-environments.md",
+      "bytes": 1140,
+      "sha256": "c8b41132d9979b10fdb6e469f87f3c0425fec59b710336d2e4e053007ec40dcc"
+    },
+    {
+      "path": "docs_src/additional_responses/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/additional_responses/tutorial001.py",
+      "bytes": 506,
+      "sha256": "612da60c415c496d69abe57869aa440fbcda1d6c532d1e37432f7f136f28d0dd"
+    },
+    {
+      "path": "docs_src/additional_responses/tutorial002.py",
+      "bytes": 596,
+      "sha256": "9affbc269aa5ac588f3024310c39e02a79778160fe75901ad8c1468fb28bdae5"
+    },
+    {
+      "path": "docs_src/additional_responses/tutorial003.py",
+      "bytes": 837,
+      "sha256": "6fc74f39c96da18ac4d179ba3fc4dd0a035288e31022d91cfa49dbaf440c662c"
+    },
+    {
+      "path": "docs_src/additional_responses/tutorial004.py",
+      "bytes": 669,
+      "sha256": "cab81f82d4e279d5c8185830647e9c38c1d858730262e8a4666ecbb08fa48f9d"
+    },
+    {
+      "path": "docs_src/additional_status_codes/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/additional_status_codes/tutorial001.py",
+      "bytes": 686,
+      "sha256": "243ef632dea60a9492750e5f1c57411d6e050417c211f5fe8e9b11c6f4870783"
+    },
+    {
+      "path": "docs_src/additional_status_codes/tutorial001_non_an.py",
+      "bytes": 646,
+      "sha256": "51d2b5effdc47584b7c45d16cb7c163b6df8cbbea8ad4c5b3fd3f09bdc06e5c6"
+    },
+    {
+      "path": "docs_src/advanced_middleware/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/advanced_middleware/tutorial001.py",
+      "bytes": 231,
+      "sha256": "33e9e46c522fda0144e0223d58f2e1f18ee54da574ddf2d4aae68e2430b60f96"
+    },
+    {
+      "path": "docs_src/advanced_middleware/tutorial002.py",
+      "bytes": 279,
+      "sha256": "503289271cfef94141627667ffdee2584a289cb88a022dc26ee94bea5c2bd02c"
+    },
+    {
+      "path": "docs_src/advanced_middleware/tutorial003.py",
+      "bytes": 230,
+      "sha256": "d21fa2479c14650e0f63c4489504671b1d63e8376bd13e9db65e5437b8b7b45b"
+    },
+    {
+      "path": "docs_src/app_testing/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/app_testing/app_a/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/app_testing/app_a/main.py",
+      "bytes": 118,
+      "sha256": "799a66ca241638380ba6e08101ed0da161b8635b4938b46fe30beb3694cb8ab0"
+    },
+    {
+      "path": "docs_src/app_testing/app_a/test_main.py",
+      "bytes": 238,
+      "sha256": "e7206e066c05dfff12979153ccefe474986f5fc8ca2a55c3e2738ad6ef788af2"
+    },
+    {
+      "path": "docs_src/app_testing/app_b/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/app_testing/app_b/main.py",
+      "bytes": 1163,
+      "sha256": "bb5514b0dbea75e676a9447acf428d6a130727fa6a751c865cc302aaf476a053"
+    },
+    {
+      "path": "docs_src/app_testing/app_b/test_main.py",
+      "bytes": 1866,
+      "sha256": "0983f6ade01f3eee326f77e6c160deb437a67f3907880ee35c68eee5348aa08c"
+    },
+    {
+      "path": "docs_src/app_testing/app_b_non_an/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/app_testing/app_b_non_an/main.py",
+      "bytes": 1113,
+      "sha256": "157621ee91788ce4047dd3171000d85e6d32db48acfed183f5013368510025e0"
+    },
+    {
+      "path": "docs_src/app_testing/app_b_non_an/test_main.py",
+      "bytes": 1866,
+      "sha256": "0983f6ade01f3eee326f77e6c160deb437a67f3907880ee35c68eee5348aa08c"
+    },
+    {
+      "path": "docs_src/app_testing/tutorial001.py",
+      "bytes": 334,
+      "sha256": "193b66240f88d01a65bb1bddc43dc1a36cd13b5c43e50a226decfc4f1c0cd775"
+    },
+    {
+      "path": "docs_src/app_testing/tutorial002.py",
+      "bytes": 757,
+      "sha256": "98c45888d90f3ca0ea2fdcdd27b617fe74d0e00ed83fae404aef2f51e0eabb90"
+    },
+    {
+      "path": "docs_src/app_testing/tutorial003.py",
+      "bytes": 528,
+      "sha256": "b40f9768ee8e7a1dbc8afa594975a24f19be411b58968e55b024f37cafce21e2"
+    },
+    {
+      "path": "docs_src/app_testing/tutorial004.py",
+      "bytes": 1187,
+      "sha256": "8b9936fc81135a831d39ab9190d8be9dd77a218959afd7578de04ba0947ad61e"
+    },
+    {
+      "path": "docs_src/async_tests/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/async_tests/app_a/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/async_tests/app_a/main.py",
+      "bytes": 112,
+      "sha256": "f28e4cbedad7a9e0a8f72e6fb71a677c40a01977cf79f238b9e0f6402810e0ce"
+    },
+    {
+      "path": "docs_src/async_tests/app_a/test_main.py",
+      "bytes": 360,
+      "sha256": "a129755184f168aaa0f56307f4e43541ca6e5d392a185a3442983400ab3daffb"
+    },
+    {
+      "path": "docs_src/authentication_error_status_code/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/authentication_error_status_code/tutorial001.py",
+      "bytes": 618,
+      "sha256": "6146407664b4861afb2c077d20bbd199075ae8e37709648f77f649024c3ee5da"
+    },
+    {
+      "path": "docs_src/background_tasks/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/background_tasks/tutorial001.py",
+      "bytes": 519,
+      "sha256": "8218ad01272cffb42643773619fe7025bee2d3a826361fe9db4f7cf5db8a8308"
+    },
+    {
+      "path": "docs_src/background_tasks/tutorial002.py",
+      "bytes": 683,
+      "sha256": "9550189a7e3385a09d46cf8b636514a610845f4c32ce06ee03d1735999bc2272"
+    },
+    {
+      "path": "docs_src/background_tasks/tutorial002_non_an.py",
+      "bytes": 643,
+      "sha256": "5a6034b96b936c9d507f5ac38e7fec9e2b1c4ef4624b9a836efd345535ff6bc9"
+    },
+    {
+      "path": "docs_src/behind_a_proxy/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/behind_a_proxy/tutorial001.py",
+      "bytes": 189,
+      "sha256": "801a2f91be33c28c39eb2413abce0d0236eaffd8830abc758cbb389ea14bbe35"
+    },
+    {
+      "path": "docs_src/behind_a_proxy/tutorial001_01.py",
+      "bytes": 122,
+      "sha256": "168a030deb720740892a8e523aec9409d3532d5d81cac054e48be86e80be2bed"
+    },
+    {
+      "path": "docs_src/behind_a_proxy/tutorial002.py",
+      "bytes": 208,
+      "sha256": "3605c987044b55a696860b1625420935af3f54837ae4aded4ea7b3b066a8c0e6"
+    },
+    {
+      "path": "docs_src/behind_a_proxy/tutorial003.py",
+      "bytes": 380,
+      "sha256": "6bb913536872b4ba94a3e1e659691508d1c89e0f7f98a148fb453d5c6bce14ed"
+    },
+    {
+      "path": "docs_src/behind_a_proxy/tutorial004.py",
+      "bytes": 412,
+      "sha256": "07cb22973278c3c2bbc49b6cf9e9e7876e0ee1e28f380e26619f1d4e45fc4e94"
+    },
+    {
+      "path": "docs_src/bigger_applications/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/bigger_applications/app/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/bigger_applications/app/dependencies.py",
+      "bytes": 409,
+      "sha256": "b55adb4cbc5adec1ec76e8ea3d6ce181a2770552fd569b3f51a84d82436eec58"
+    },
+    {
+      "path": "docs_src/bigger_applications/app/internal/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/bigger_applications/app/internal/admin.py",
+      "bytes": 147,
+      "sha256": "2c81315bfe86c99ab3481f74420d561cf9d9a59c340db702ec6e1bf6ab6806c1"
+    },
+    {
+      "path": "docs_src/bigger_applications/app/main.py",
+      "bytes": 552,
+      "sha256": "8df1c8f236376374a2cc065fe08ca2d8888b0a3b3bfe916e4f5d35e75b6f22c8"
+    },
+    {
+      "path": "docs_src/bigger_applications/app/routers/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/bigger_applications/app/routers/items.py",
+      "bytes": 1011,
+      "sha256": "b5fd6677ef47e3861eb39135015702b4a9f452a47cd5e6f0ebecd7b1d7ea55bb"
+    },
+    {
+      "path": "docs_src/bigger_applications/app/routers/users.py",
+      "bytes": 407,
+      "sha256": "b2276e608ff0937a12e74103ef2966cd468b1e156675a4b936babbba7d9d3756"
+    },
+    {
+      "path": "docs_src/body/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/body/tutorial001.py",
+      "bytes": 271,
+      "sha256": "e481030f5b9ceaddc5e1ab2cd7bb36ef415799d457e54fa89f58b93510166a3a"
+    },
+    {
+      "path": "docs_src/body/tutorial002.py",
+      "bytes": 447,
+      "sha256": "f866d820fe050d6cfc1db57b6cd398c02f7229088e3a6c1295ee4948b65ec141"
+    },
+    {
+      "path": "docs_src/body/tutorial003.py",
+      "bytes": 330,
+      "sha256": "4800cfffa0fc0a62d4c5b9869f434d4eff156e073793bcfba4e1335050076c95"
+    },
+    {
+      "path": "docs_src/body/tutorial004.py",
+      "bytes": 414,
+      "sha256": "c8d30be2043035931dba7140f525857311418184574e9c22cdb7f78e70eb7f03"
+    },
+    {
+      "path": "docs_src/body_fields/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/body_fields/tutorial001.py",
+      "bytes": 563,
+      "sha256": "56bc9126f371dc8f6781410733452d13392551da6908eb50dffb38a80e6154aa"
+    },
+    {
+      "path": "docs_src/body_fields/tutorial001_non_an.py",
+      "bytes": 523,
+      "sha256": "e19ecd88a9127dc8b95cf8307d499919c1d585c594b99960615a609f5643065c"
+    },
+    {
+      "path": "docs_src/body_multiple_params/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/body_multiple_params/tutorial001.py",
+      "bytes": 579,
+      "sha256": "a4dd2eb635a96f02fdc3d0e86df6b4b21340173f2ac997547d9665428ebcbe95"
+    },
+    {
+      "path": "docs_src/body_multiple_params/tutorial001_non_an.py",
+      "bytes": 546,
+      "sha256": "66fc1374ce3e06d9e379d0c870eddac3f3d53734271f484f8d267b538ed2fbb7"
+    },
+    {
+      "path": "docs_src/body_multiple_params/tutorial002.py",
+      "bytes": 446,
+      "sha256": "dbe98c9ac3ad52e12b7f71a7ed7b925648e62e7b0934d21aac237f3f1d212816"
+    },
+    {
+      "path": "docs_src/body_multiple_params/tutorial003.py",
+      "bytes": 550,
+      "sha256": "cc19bc26b69965dc72c97abe5128f7f903073bff2d82cd6146446f4821a11f59"
+    },
+    {
+      "path": "docs_src/body_multiple_params/tutorial003_non_an.py",
+      "bytes": 504,
+      "sha256": "5b2de0233f05436eb8134e91eaf10a36028ba56d82a83388c6fe019ea26d55ff"
+    },
+    {
+      "path": "docs_src/body_multiple_params/tutorial004.py",
+      "bytes": 643,
+      "sha256": "2f4e34a76b52675e59fa8a0198d9ba5c2b1291e124c4b1c8c6d1da0c8fbf3d8f"
+    },
+    {
+      "path": "docs_src/body_multiple_params/tutorial004_non_an.py",
+      "bytes": 603,
+      "sha256": "277330efb0843b6111ae955e897e9f0104126e0c283fb813b169c9b3f24fe8e4"
+    },
+    {
+      "path": "docs_src/body_multiple_params/tutorial005.py",
+      "bytes": 409,
+      "sha256": "a1b219436f9042cf3685e4a7c923138e7ace69143b87af96a450bd241e09443b"
+    },
+    {
+      "path": "docs_src/body_multiple_params/tutorial005_non_an.py",
+      "bytes": 369,
+      "sha256": "fca40a5b2e4b7d312ed2465f509e81e687ed75ec4717490b87d7146bf0e96694"
+    },
+    {
+      "path": "docs_src/body_nested_models/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/body_nested_models/tutorial001.py",
+      "bytes": 364,
+      "sha256": "2f24ba4132e09b43e6956517ec9d2da13bfc6d950a3db9d023d5de4455dcd467"
+    },
+    {
+      "path": "docs_src/body_nested_models/tutorial002.py",
+      "bytes": 369,
+      "sha256": "d11582a1e9997ebe670e925c260c00ef8304b04bcf0ac75e969ea08ba610476c"
+    },
+    {
+      "path": "docs_src/body_nested_models/tutorial003.py",
+      "bytes": 371,
+      "sha256": "0ea95f9d014b22c7c9f3a9de5234ed7f6d1e9e4c670e034e9de8acca0f2a790c"
+    },
+    {
+      "path": "docs_src/body_nested_models/tutorial004.py",
+      "bytes": 455,
+      "sha256": "bb8b73fc9a5509f97cea1055ac6c48078f696fd43d37bf2e955ee91f5c40eef0"
+    },
+    {
+      "path": "docs_src/body_nested_models/tutorial005.py",
+      "bytes": 468,
+      "sha256": "c994b6ecf60776bb705b250c756850191c36f5d34a347e2cdb9d8c8e01ddcbae"
+    },
+    {
+      "path": "docs_src/body_nested_models/tutorial006.py",
+      "bytes": 475,
+      "sha256": "c560343e03b8d1f51036be63047b5cd77569b89e377b042623c2c1482dd80311"
+    },
+    {
+      "path": "docs_src/body_nested_models/tutorial007.py",
+      "bytes": 520,
+      "sha256": "e150518d47637a092a0bacfca26591fa3130ef9181ed8067d34ae40b3cb502a5"
+    },
+    {
+      "path": "docs_src/body_nested_models/tutorial008.py",
+      "bytes": 248,
+      "sha256": "cab9a942d5265955449d3973321cacce8141b18abbacc2e95141b57510b76063"
+    },
+    {
+      "path": "docs_src/body_nested_models/tutorial009.py",
+      "bytes": 154,
+      "sha256": "71da8f8bfda33df8d9253041fb6964cd02d1e678e352329a01d89e5b52094fd7"
+    },
+    {
+      "path": "docs_src/body_updates/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/body_updates/tutorial001.py",
+      "bytes": 856,
+      "sha256": "af11e561fad763575bb70b3ae507ef732f3899a16b7a98dcf26b1bb81b4adc95"
+    },
+    {
+      "path": "docs_src/body_updates/tutorial002.py",
+      "bytes": 1009,
+      "sha256": "de0238d08318a3e5c3c2d2a2c6b080ea1a4a0e35ab8083d060edb78e08996e0c"
+    },
+    {
+      "path": "docs_src/conditional_openapi/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/conditional_openapi/tutorial001.py",
+      "bytes": 281,
+      "sha256": "8049c85a4efcc2a3a2df15619fbcb131dcbb9d849471cdbd60711c10d0481e11"
+    },
+    {
+      "path": "docs_src/configure_swagger_ui/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/configure_swagger_ui/tutorial001.py",
+      "bytes": 205,
+      "sha256": "a6e82c05dcaf74e13999a2a0edd1f73f68574d2285b1aac236227350f88f0e7d"
+    },
+    {
+      "path": "docs_src/configure_swagger_ui/tutorial002.py",
+      "bytes": 221,
+      "sha256": "3aafab40ca3b5b69669ef6591d2bd3a6c0700bef2fb97c6fe88302637146d036"
+    },
+    {
+      "path": "docs_src/configure_swagger_ui/tutorial003.py",
+      "bytes": 201,
+      "sha256": "96620dfec68305426d49ebc9408d2d7a38509c5b337992cf9237e73f00e1280e"
+    },
+    {
+      "path": "docs_src/cookie_param_models/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/cookie_param_models/tutorial001.py",
+      "bytes": 343,
+      "sha256": "92400f6fb555dc30c50c67f620c5bd6201ca70ab61c900e26c937d1f8d18e841"
+    },
+    {
+      "path": "docs_src/cookie_param_models/tutorial001_non_an.py",
+      "bytes": 303,
+      "sha256": "585072cc4742361bf3216d6e6c2e731246112470b8f7e0e38bb45e5ea988881e"
+    },
+    {
+      "path": "docs_src/cookie_param_models/tutorial002.py",
+      "bytes": 383,
+      "sha256": "03f9fc8f98a24e8c0dc76245def6fb89903010cd24922d1943e9ba05745a9180"
+    },
+    {
+      "path": "docs_src/cookie_param_models/tutorial002_non_an.py",
+      "bytes": 343,
+      "sha256": "965e18c69180a7747171d536139e382839795ea03c05e7a3e033945d686d1929"
+    },
+    {
+      "path": "docs_src/cookie_param_models/tutorial003.py",
+      "bytes": 305,
+      "sha256": "e0c9058dc0c4ac008a8aeccd5a45f2f8ee15270b4cb8163a70d90981c127dd00"
+    },
+    {
+      "path": "docs_src/cookie_param_models/tutorial003_non_an.py",
+      "bytes": 270,
+      "sha256": "1487774b440ee49a245018a0a2a25d8f7c7a615a6334bcda532a4c4a2efe3bef"
+    },
+    {
+      "path": "docs_src/cookie_params/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/cookie_params/tutorial001.py",
+      "bytes": 205,
+      "sha256": "7e29d6ab7494efeb57f6bbfa09520169abd11b1b0a5836b1447310f152e085ae"
+    },
+    {
+      "path": "docs_src/cookie_params/tutorial001_non_an.py",
+      "bytes": 170,
+      "sha256": "93bd8618219341362f6cde82bc993a7426a9a93eb81119753a3fb7dbdabd88e0"
+    },
+    {
+      "path": "docs_src/cors/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/cors/tutorial001.py",
+      "bytes": 459,
+      "sha256": "145cde24734c8bb5e11184c97596449162e234f5cd770f79e959976bd61877b2"
+    },
+    {
+      "path": "docs_src/custom_docs_ui/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/custom_docs_ui/tutorial001.py",
+      "bytes": 1143,
+      "sha256": "a72e8cc9ca74f2450041827f0f2335cc98ae8c308b63413b35d43ce18cce08ac"
+    },
+    {
+      "path": "docs_src/custom_docs_ui/tutorial002.py",
+      "bytes": 1175,
+      "sha256": "4455834e31101bef8a318274c0c73670109c47db6abf2b2bef8a97718cb04446"
+    },
+    {
+      "path": "docs_src/custom_request_and_route/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/custom_request_and_route/tutorial001.py",
+      "bytes": 1015,
+      "sha256": "9a10b7d52f3e607ed8bb189af2834b43c6905f274a9dc39de7c733e16db27d68"
+    },
+    {
+      "path": "docs_src/custom_request_and_route/tutorial001_non_an.py",
+      "bytes": 976,
+      "sha256": "a84a1e1ec12b9b343e2de30e2d36c0c7ff4cf019baf64d53684fa2e1ecc9f97d"
+    },
+    {
+      "path": "docs_src/custom_request_and_route/tutorial002.py",
+      "bytes": 974,
+      "sha256": "406c5be20ff39d82d0ad5d13f988c9445d856b6964a88e110712640553fd1a4a"
+    },
+    {
+      "path": "docs_src/custom_request_and_route/tutorial002_non_an.py",
+      "bytes": 935,
+      "sha256": "9f11bf13cc8b19f1f51316027bcd0f12817e170c6151289ae2115e4ab44d8b63"
+    },
+    {
+      "path": "docs_src/custom_request_and_route/tutorial003.py",
+      "bytes": 1051,
+      "sha256": "2fc74e148cce29cbe9dffdea75faf5d6a293c5086746d461e14d8f987639766a"
+    },
+    {
+      "path": "docs_src/custom_response/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/custom_response/tutorial001.py",
+      "bytes": 197,
+      "sha256": "0001f32b8f6ec4c1e5c329302a3f5c65a2fafc1624b6a723ebcce84b5370ddfa"
+    },
+    {
+      "path": "docs_src/custom_response/tutorial001b.py",
+      "bytes": 215,
+      "sha256": "45ccedfa991f22e2e89fb186b8196d173ef181f764503ef30d52aa468994a62d"
+    },
+    {
+      "path": "docs_src/custom_response/tutorial002.py",
+      "bytes": 352,
+      "sha256": "60017c3ca4ffa4d3edd6b046bb932d73f2ded42dd8e3334fa0d30ba6f5c9623e"
+    },
+    {
+      "path": "docs_src/custom_response/tutorial003.py",
+      "bytes": 394,
+      "sha256": "1af26e9e091a5f69dea6c85703bfd49491281f0ffd905ca6aeb6be61fb7ec42e"
+    },
+    {
+      "path": "docs_src/custom_response/tutorial004.py",
+      "bytes": 491,
+      "sha256": "71ee3cedadab4feb75c79eedab6cfc9bc62fe980146220fa58199f6b10c38e6d"
+    },
+    {
+      "path": "docs_src/custom_response/tutorial005.py",
+      "bytes": 186,
+      "sha256": "69ad204fa756166e8e2a105d752fadf6f86cbdaf5331e904e6ce9c305672dfb9"
+    },
+    {
+      "path": "docs_src/custom_response/tutorial006.py",
+      "bytes": 199,
+      "sha256": "3f1bbd64331088196e1c8ca160527d3df03497ec10514f828432b14f48b1d094"
+    },
+    {
+      "path": "docs_src/custom_response/tutorial006b.py",
+      "bytes": 220,
+      "sha256": "9dc3e253bb77c8dc59d0b3d9f8593272fd1926227746c984ade2da4ccad045bf"
+    },
+    {
+      "path": "docs_src/custom_response/tutorial006c.py",
+      "bytes": 237,
+      "sha256": "f52244116cece2b716798322c13a4028828177dc179802e76d3068fc75d1ab23"
+    },
+    {
+      "path": "docs_src/custom_response/tutorial007.py",
+      "bytes": 319,
+      "sha256": "55364469146c6890300e56c280fbdd55ae1514a9f5a7597428621fe605e8afb8"
+    },
+    {
+      "path": "docs_src/custom_response/tutorial008.py",
+      "bytes": 360,
+      "sha256": "a407ad71ce38125105860f81115697abe1516012786dbdff7c331b9b5f0ebf38"
+    },
+    {
+      "path": "docs_src/custom_response/tutorial009.py",
+      "bytes": 202,
+      "sha256": "186849eeceec2bc03691f98381b18d7358296338fda2b3cc45d179750e9556f7"
+    },
+    {
+      "path": "docs_src/custom_response/tutorial009b.py",
+      "bytes": 217,
+      "sha256": "9b4827db0dc59b19f9a9a8f3361d10f8b17175097ffa0e68c08f99d6c7e3cfda"
+    },
+    {
+      "path": "docs_src/custom_response/tutorial009c.py",
+      "bytes": 451,
+      "sha256": "eeda12578a6d23f09a9b80a92a771f79b47cfd2a283883982a153e5912391366"
+    },
+    {
+      "path": "docs_src/custom_response/tutorial010.py",
+      "bytes": 228,
+      "sha256": "3d9166f63d0970ba4c0d2c6c52cbb1a6b2be4602c0ce6878430511405eea204e"
+    },
+    {
+      "path": "docs_src/dataclasses_/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/dataclasses_/tutorial001.py",
+      "bytes": 275,
+      "sha256": "6dc3cb4a8d92dda49497cc3c82f23045d4864b776fe60cbe1a7e0789f883cdfc"
+    },
+    {
+      "path": "docs_src/dataclasses_/tutorial002.py",
+      "bytes": 506,
+      "sha256": "dfbeb94c16378fe54e1f888aad59f727087561191e60e39a50a0a5781b1baaa7"
+    },
+    {
+      "path": "docs_src/dataclasses_/tutorial003.py",
+      "bytes": 1363,
+      "sha256": "4925116e9ad95b096a855599c5c927b73003b44e96de2054732a1259a1e34d85"
+    },
+    {
+      "path": "docs_src/debugging/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/debugging/tutorial001.py",
+      "bytes": 223,
+      "sha256": "2bc07b02cd97cd215de0accc4ca3295003d7cad7860999e2678ff1bfd681c19a"
+    },
+    {
+      "path": "docs_src/dependencies/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/dependencies/tutorial001.py",
+      "bytes": 454,
+      "sha256": "d86dfe481e6e8fc1a90a5be496102bd260c514c73599a7a4655a538a1c7e6647"
+    },
+    {
+      "path": "docs_src/dependencies/tutorial001_02.py",
+      "bytes": 447,
+      "sha256": "823aea3f4777d1b4bcc13c946ecff73a85b895766dc503d6a0a2f9eb1ff88583"
+    },
+    {
+      "path": "docs_src/dependencies/tutorial001_non_an.py",
+      "bytes": 404,
+      "sha256": "48493e7d3c3838c944778581a9c3b6d4f96b2d9e7d1dfaf45f71ebc1e6dec55a"
+    },
+    {
+      "path": "docs_src/dependencies/tutorial002.py",
+      "bytes": 664,
+      "sha256": "c5ea85b02c76f70616b1af01d5ffb17b9c5a30718e73a17475442a15ada01380"
+    },
+    {
+      "path": "docs_src/dependencies/tutorial002_non_an.py",
+      "bytes": 624,
+      "sha256": "e5173852eaca110e165c2a1a6106f140237c4eba491e2d90c4ba308855f93ae7"
+    },
+    {
+      "path": "docs_src/dependencies/tutorial003.py",
+      "bytes": 655,
+      "sha256": "523e6cefcd27b69d9359abb3b39d5813c7ef9c76de3533e9779b66877e538a3e"
+    },
+    {
+      "path": "docs_src/dependencies/tutorial003_non_an.py",
+      "bytes": 603,
+      "sha256": "d361ce8cb763fce12ed2ac6d2532f14dad57ee5eaa16dd8fd11afd05dbc2917e"
+    },
+    {
+      "path": "docs_src/dependencies/tutorial004.py",
+      "bytes": 647,
+      "sha256": "1081bcff4434da24d2eaf618e3a9c944742d6b4adc84b1c36885676e95b983d4"
+    },
+    {
+      "path": "docs_src/dependencies/tutorial004_non_an.py",
+      "bytes": 607,
+      "sha256": "65a89b57cba4773dc12db444851ed94b29320f5ad346c05d8ac9d576e62a9fbe"
+    },
+    {
+      "path": "docs_src/dependencies/tutorial005.py",
+      "bytes": 510,
+      "sha256": "04927c56654908254f8ef335ac3949244a921d20313664dc10837ce49208ec82"
+    },
+    {
+      "path": "docs_src/dependencies/tutorial005_non_an.py",
+      "bytes": 443,
+      "sha256": "2c471ec1ca637c2641e05f80b00050b6a73fc8cd663fdeddd350d989079f2715"
+    },
+    {
+      "path": "docs_src/dependencies/tutorial006.py",
+      "bytes": 633,
+      "sha256": "bee6574cf5b7ec43dcdf333e8c3bdaac87ef75db76e2958260fdfdda858fbe35"
+    },
+    {
+      "path": "docs_src/dependencies/tutorial006_non_an.py",
+      "bytes": 583,
+      "sha256": "5a716a62cdd087e449fcb472831db4292de99a5a26fb711ec4bd8918ff3fa9da"
+    },
+    {
+      "path": "docs_src/dependencies/tutorial007.py",
+      "bytes": 99,
+      "sha256": "f73b07eb2d9caa2225227e8d57fc348f3912a1640ff9dcf3d9f68b3eae8f6508"
+    },
+    {
+      "path": "docs_src/dependencies/tutorial008.py",
+      "bytes": 521,
+      "sha256": "439bdc0dd6bdaa08a4d428f41fcfc45d350fc96cd29d451a60c3f7f80b7c365d"
+    },
+    {
+      "path": "docs_src/dependencies/tutorial008_non_an.py",
+      "bytes": 455,
+      "sha256": "77033370bf44797294f4c02ce1a432c33e86fad8e4c1754c4ab72d3c1410cfc1"
+    },
+    {
+      "path": "docs_src/dependencies/tutorial008b.py",
+      "bytes": 775,
+      "sha256": "a401e288a548d12ac72b307f54dc792413896b70db731dec49d65fb08fc6369d"
+    },
+    {
+      "path": "docs_src/dependencies/tutorial008b_non_an.py",
+      "bytes": 735,
+      "sha256": "b106c0c620dcf44f6e45461abf0993e37023a62aa20a49b760bb090751a370db"
+    },
+    {
+      "path": "docs_src/dependencies/tutorial008c.py",
+      "bytes": 700,
+      "sha256": "6e0ea198f11f19c2812d040d7757e486497f771ec5d0fa9ce03551c879298fe8"
+    },
+    {
+      "path": "docs_src/dependencies/tutorial008c_non_an.py",
+      "bytes": 660,
+      "sha256": "55fe98698b5905cfd99926832798f1ae691be65c7f4a127c57ef6e2981af1ade"
+    },
+    {
+      "path": "docs_src/dependencies/tutorial008d.py",
+      "bytes": 734,
+      "sha256": "3b49b4fb2321efaf78def86ca4c11ff6c8aff4690fdaf66953bec49adc90c294"
+    },
+    {
+      "path": "docs_src/dependencies/tutorial008d_non_an.py",
+      "bytes": 694,
+      "sha256": "614470dd257097853e0252def01d5ae786196487c9879bc7f0816f2b049793b6"
+    },
+    {
+      "path": "docs_src/dependencies/tutorial008e.py",
+      "bytes": 329,
+      "sha256": "8c4681e9ce9cd67c743806f6ffc65d3e6fe9869e1538248e5b52fcc06d7823dc"
+    },
+    {
+      "path": "docs_src/dependencies/tutorial008e_non_an.py",
+      "bytes": 289,
+      "sha256": "767602f0b98d8724450c40220255f4ce0e52678d6fc62c0d7bce8007a17054e6"
+    },
+    {
+      "path": "docs_src/dependencies/tutorial010.py",
+      "bytes": 292,
+      "sha256": "ff0c310d621034082022bfee2a5cafa552dc5528422aaa30be109ed4dd40c676"
+    },
+    {
+      "path": "docs_src/dependencies/tutorial010b.py",
+      "bytes": 598,
+      "sha256": "bd8cf99991ab74d5677bc893fb2e2ad4b353829ae4fa6d4e9be73bee81d718ab"
+    },
+    {
+      "path": "docs_src/dependencies/tutorial010b_non_an.py",
+      "bytes": 529,
+      "sha256": "915e734682d4a4e6539360f084b635309828d4f5a4e09c0dac8868fddb5c0985"
+    },
+    {
+      "path": "docs_src/dependencies/tutorial011.py",
+      "bytes": 544,
+      "sha256": "70725400f6bdeef3bd6d73fc1dd34d9edc015a74ffdf6d29c8238aaa09d165f2"
+    },
+    {
+      "path": "docs_src/dependencies/tutorial011_non_an.py",
+      "bytes": 504,
+      "sha256": "25d1fcf73d07d8510537978cca549c83de9f4c3d24d36a5258551934bc87056b"
+    },
+    {
+      "path": "docs_src/dependencies/tutorial012.py",
+      "bytes": 746,
+      "sha256": "2ade2645483ab52666faefbf57601a4a225966c852fd5025a881e2f8759a5d63"
+    },
+    {
+      "path": "docs_src/dependencies/tutorial012_non_an.py",
+      "bytes": 696,
+      "sha256": "86bac127674144d1e538dd6383ff28aa724afa8dee3d4af59f5d00fb3a497c8a"
+    },
+    {
+      "path": "docs_src/dependencies/tutorial013.py",
+      "bytes": 937,
+      "sha256": "8d98a9b2edea3f06d5749e6c8b1eaa7afb7844c1570ab7001352770dc1c84eb2"
+    },
+    {
+      "path": "docs_src/dependencies/tutorial014.py",
+      "bytes": 957,
+      "sha256": "d78a92ba4458f8cab7c0ef1837c6d883c0952f67f26b765dec5dc112e166befa"
+    },
+    {
+      "path": "docs_src/dependency_testing/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/dependency_testing/tutorial001.py",
+      "bytes": 1528,
+      "sha256": "4a2bce30cf302bd035c13ead1b0c8a013db6c53e0f482f030e1010ff1c188d3a"
+    },
+    {
+      "path": "docs_src/dependency_testing/tutorial001_non_an.py",
+      "bytes": 1478,
+      "sha256": "a8471bf2b1ff846f388fb4b45ea134fd03d7bf7fc84b25475b4003ebc8b91aaa"
+    },
+    {
+      "path": "docs_src/encoder/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/encoder/tutorial001.py",
+      "bytes": 430,
+      "sha256": "a06f3772ba98331b67d09cca79f0f7778e209236f3fb809a9706fdf01d9db5f1"
+    },
+    {
+      "path": "docs_src/events/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/events/github/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/events/github/main.py",
+      "bytes": 1001,
+      "sha256": "355f25d2f72eeea3f2a09020968a68b3d15f9ac35e29466a8629f38430c9d93c"
+    },
+    {
+      "path": "docs_src/events/github/main_non_an.py",
+      "bytes": 915,
+      "sha256": "f6551af0f18967248520454579c8f36371ce5ec93073b79e55ad1bb51f4f7ff8"
+    },
+    {
+      "path": "docs_src/events/github/test_main.py",
+      "bytes": 1032,
+      "sha256": "c202c9dc2bad78e92907eacd7c4764b577585269a4dab1dce7bfdfe013891873"
+    },
+    {
+      "path": "docs_src/events/tutorial001.py",
+      "bytes": 283,
+      "sha256": "604cbccedd27a9b4923c143b21df0d2bcf7e74635ee76af610c555c7244cc9c0"
+    },
+    {
+      "path": "docs_src/events/tutorial002.py",
+      "bytes": 255,
+      "sha256": "2fcaf57d6821142045a7e66ced2591164d83983286e5339ee30d51efc0dc7386"
+    },
+    {
+      "path": "docs_src/events/tutorial003.py",
+      "bytes": 569,
+      "sha256": "9eea93386ade43893270e8fbd00bd2da053ea4e1e4eea9e35c65d849e8eaaaf0"
+    },
+    {
+      "path": "docs_src/extending_openapi/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/extending_openapi/tutorial001.py",
+      "bytes": 737,
+      "sha256": "84926bf81e10d22bc84d7d69dc108435b1ec502097f2edde7d2f3f27ca75d1a1"
+    },
+    {
+      "path": "docs_src/extra_data_types/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/extra_data_types/tutorial001.py",
+      "bytes": 788,
+      "sha256": "696d1c1b682ee66dd4ebe1741efa5528b182b46740c3e577519d513585f94776"
+    },
+    {
+      "path": "docs_src/extra_data_types/tutorial001_non_an.py",
+      "bytes": 724,
+      "sha256": "14c983f3999efe118b7c11c9ce0bb37961ab64a32798984597fcdcaf60a26f63"
+    },
+    {
+      "path": "docs_src/extra_models/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/extra_models/tutorial001.py",
+      "bytes": 905,
+      "sha256": "b19212af4799db5c408d2dd6ccd1b447694990772505e427a0ed1529e9da6980"
+    },
+    {
+      "path": "docs_src/extra_models/tutorial002.py",
+      "bytes": 798,
+      "sha256": "303a663e4d4b77b381459c68697c7200053cc9a3e5ba580f6569c1f5f3c7c849"
+    },
+    {
+      "path": "docs_src/extra_models/tutorial003.py",
+      "bytes": 612,
+      "sha256": "0c231ca8880f39279e29e21e5e909c3fe3eefaca872581cfedbe744c3d56fb7c"
+    },
+    {
+      "path": "docs_src/extra_models/tutorial004.py",
+      "bytes": 356,
+      "sha256": "565a155c731327afb01a291bcfe9bd3640cedcfd897d020a4e1a837343622b6f"
+    },
+    {
+      "path": "docs_src/extra_models/tutorial005.py",
+      "bytes": 180,
+      "sha256": "65bba303a1785c06c76a8e02e158937f2a31b707ba4c0eb234bbac4c0110c967"
+    },
+    {
+      "path": "docs_src/first_steps/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/first_steps/tutorial001.py",
+      "bytes": 117,
+      "sha256": "88c744bf8154cc2a96793f9df1058431588029f7422ee0bcb62b74130a801650"
+    },
+    {
+      "path": "docs_src/first_steps/tutorial003.py",
+      "bytes": 111,
+      "sha256": "b0ba3b1d47204510640516d3808558eb6fa65f15cc027dd86db2e236eea57375"
+    },
+    {
+      "path": "docs_src/frontend/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/frontend/tutorial001.py",
+      "bytes": 82,
+      "sha256": "f7c806115d0d3d11150a8370d600351f806d50cf37aa0247013e801cbd07463e"
+    },
+    {
+      "path": "docs_src/frontend/tutorial002.py",
+      "bytes": 105,
+      "sha256": "e90ad6cee620d73f4c5058f0c9598cff1a0ff79c2a88e06bc38e65153566f1b8"
+    },
+    {
+      "path": "docs_src/frontend/tutorial003.py",
+      "bytes": 103,
+      "sha256": "a50c1d1f3dca1016f82ddfee46dc7dfd7f442a0d583df7114fcc30d5364e0ca4"
+    },
+    {
+      "path": "docs_src/frontend/tutorial004.py",
+      "bytes": 182,
+      "sha256": "04a7595a4a0eee04fb54c98ca9985ab9e69ed1482fdbaba5b3e85b8f8d9dd71b"
+    },
+    {
+      "path": "docs_src/frontend/tutorial005.py",
+      "bytes": 97,
+      "sha256": "85d2ecaca604f2fe40baa92fcd2ff4b76b7721c013506885912ae8662fc8e497"
+    },
+    {
+      "path": "docs_src/frontend/tutorial006.py",
+      "bytes": 99,
+      "sha256": "dca50f171c528d4acff3c2ef6836ac49ff3c1dcb79521e7f9e5c11e266968b44"
+    },
+    {
+      "path": "docs_src/generate_clients/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/generate_clients/tutorial001.py",
+      "bytes": 494,
+      "sha256": "da926c9102e5640405283d439678440cea07a851057cb00ae672156bd5df2060"
+    },
+    {
+      "path": "docs_src/generate_clients/tutorial002.py",
+      "bytes": 730,
+      "sha256": "30aa4df90c3ba350ab1918a6306b67ace5b5e8f357fec0dded14f0cdf692b04d"
+    },
+    {
+      "path": "docs_src/generate_clients/tutorial003.py",
+      "bytes": 914,
+      "sha256": "f9d83568e433f4e82ca8899ed7dfc23571b22a6ca796aca1434643ce4dbe527a"
+    },
+    {
+      "path": "docs_src/generate_clients/tutorial004.js",
+      "bytes": 1066,
+      "sha256": "65fc95dc3646991646a1175e7cf28f46425b53e08f35ae009d4d2c5bc2b773a1"
+    },
+    {
+      "path": "docs_src/generate_clients/tutorial004.py",
+      "bytes": 493,
+      "sha256": "97ed98ad353e86ff5ddf6819fdcf61d029e25896329462dc2e291addaeefca71"
+    },
+    {
+      "path": "docs_src/graphql_/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/graphql_/tutorial001.py",
+      "bytes": 424,
+      "sha256": "f166f89a97dab9569e3c735713130d00c2a8bb3badd53b2a1f7436b17dac7513"
+    },
+    {
+      "path": "docs_src/handling_errors/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/handling_errors/tutorial001.py",
+      "bytes": 299,
+      "sha256": "ae11c344b30574d3ef126de0d05a96b6c9d2466fc7c566e4e8bf989704807b5c"
+    },
+    {
+      "path": "docs_src/handling_errors/tutorial002.py",
+      "bytes": 404,
+      "sha256": "c022ef435507bef0a0dcb8c889b8c1a9d0abf48da9b83cb5f626ac5c9c3fd38d"
+    },
+    {
+      "path": "docs_src/handling_errors/tutorial003.py",
+      "bytes": 626,
+      "sha256": "6d9cc868c5b98d899b1e199a7ee4ad0f0e914a56a6b265e88e635c05afb9e722"
+    },
+    {
+      "path": "docs_src/handling_errors/tutorial004.py",
+      "bytes": 920,
+      "sha256": "441941d2fd7140375ca2b453652cedeea619d2eb1a12dd33cfece168b0973330"
+    },
+    {
+      "path": "docs_src/handling_errors/tutorial005.py",
+      "bytes": 626,
+      "sha256": "1bcb5bf2f454c78eb11fea05198da4e0a174c1aebffec21cc321399b9f2d3a41"
+    },
+    {
+      "path": "docs_src/handling_errors/tutorial006.py",
+      "bytes": 928,
+      "sha256": "ce86939ebe2b508226de8f01d760dd8e0c34ed6238b526306257c49eb274aa01"
+    },
+    {
+      "path": "docs_src/header_param_models/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/header_param_models/tutorial001.py",
+      "bytes": 392,
+      "sha256": "75eae6b28791bf757d3ee0900f78941a3ff0196dd5fddc62d71c9d5be7944150"
+    },
+    {
+      "path": "docs_src/header_param_models/tutorial001_non_an.py",
+      "bytes": 352,
+      "sha256": "22e338212331f4bde8c06b732d17e63cb0bc9d0cbe8d9c0d3b775a1e0bfb9116"
+    },
+    {
+      "path": "docs_src/header_param_models/tutorial002.py",
+      "bytes": 432,
+      "sha256": "c04ac28af71381b3e3c4ae5a0f2f7ca9957bfa3f2a7388c846dfb34831395efb"
+    },
+    {
+      "path": "docs_src/header_param_models/tutorial002_non_an.py",
+      "bytes": 392,
+      "sha256": "af09e000b32aa183f581a2c908a8c42d52efd874930af9f543d7050cf80595b9"
+    },
+    {
+      "path": "docs_src/header_param_models/tutorial003.py",
+      "bytes": 424,
+      "sha256": "a5a89638990ea383dba5fc67d348842a5850cd4e9c2f8619c4cce54ca14826ba"
+    },
+    {
+      "path": "docs_src/header_param_models/tutorial003_non_an.py",
+      "bytes": 377,
+      "sha256": "15127b3848eaaf5f8115a2375bf9731a1a067aec49c0bbde4a7870ab7e18f368"
+    },
+    {
+      "path": "docs_src/header_param_models/tutorial004.py",
+      "bytes": 317,
+      "sha256": "393a90c1dbb2a4bedb8f59be55893821b4f4b089ee92041a0db9378e6ba42fd7"
+    },
+    {
+      "path": "docs_src/header_param_models/tutorial004_non_an.py",
+      "bytes": 282,
+      "sha256": "5bed181dd21090f55d91ab36d5a8a2a4e303f510c0ad8caa2ee04a013f47e161"
+    },
+    {
+      "path": "docs_src/header_params/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/header_params/tutorial001.py",
+      "bytes": 217,
+      "sha256": "638a78705c95fc524d5fcd970442dffd65591b623d01c3ee456ca98a29dd2415"
+    },
+    {
+      "path": "docs_src/header_params/tutorial001_non_an.py",
+      "bytes": 182,
+      "sha256": "1ec7828ca9aa2fe6612fe0e4fcced3e39509994eee34837d24d6b0730fe8f095"
+    },
+    {
+      "path": "docs_src/header_params/tutorial002.py",
+      "bytes": 261,
+      "sha256": "deb25cb19f089f242479e0ff91f018dbcbdfa0b49d00f850eb57aad3b4803f95"
+    },
+    {
+      "path": "docs_src/header_params/tutorial002_non_an.py",
+      "bytes": 228,
+      "sha256": "8cf4cb0a51da92d324e4230824a77075a43bd9c2c941b4c99fd41333a66107a6"
+    },
+    {
+      "path": "docs_src/header_params/tutorial003.py",
+      "bytes": 221,
+      "sha256": "ec5c54abfa44f67afb14d2ffbfce9daff6e88803d1458fc8b47c2dd9d28c5d31"
+    },
+    {
+      "path": "docs_src/header_params/tutorial003_non_an.py",
+      "bytes": 186,
+      "sha256": "d423e7866d44113fabd9a458ee17ecbfa6148e000e3192d2b49d5c564da755d8"
+    },
+    {
+      "path": "docs_src/json_base64_bytes/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/json_base64_bytes/tutorial001.py",
+      "bytes": 892,
+      "sha256": "8822992a3febec5c9e442a1f4fbf3ab70da0376b5ab08bbaf26fede5053343ea"
+    },
+    {
+      "path": "docs_src/metadata/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/metadata/tutorial001.py",
+      "bytes": 805,
+      "sha256": "9b7279fed766be1ec15ae64610961e53e883325055a61e43f06d54059a82b88e"
+    },
+    {
+      "path": "docs_src/metadata/tutorial001_1.py",
+      "bytes": 774,
+      "sha256": "81a2b03bf4842c237ba12d1861b9bfb8dc854e2fe67c33b83d8b630ab96421ad"
+    },
+    {
+      "path": "docs_src/metadata/tutorial002.py",
+      "bytes": 154,
+      "sha256": "943c4dc2fe678f95f80c11573ee5177c3630dd4b7b4dab09ea1dc04c110da6da"
+    },
+    {
+      "path": "docs_src/metadata/tutorial003.py",
+      "bytes": 161,
+      "sha256": "b8f358b495345ff80b8170d21ac9feee940b0f5a2e6dee022ac7ddf33027d401"
+    },
+    {
+      "path": "docs_src/metadata/tutorial004.py",
+      "bytes": 693,
+      "sha256": "80d93fb0c211e9826da29be6c9483351bd12d1e7c6fc88db29f535943a5777be"
+    },
+    {
+      "path": "docs_src/middleware/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/middleware/tutorial001.py",
+      "bytes": 365,
+      "sha256": "bf7786e78360628c04482e348ae8b749e54dff17b8448f6ec8971470d38e3800"
+    },
+    {
+      "path": "docs_src/openapi_callbacks/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/openapi_callbacks/tutorial001.py",
+      "bytes": 1333,
+      "sha256": "54ee7386c80d6a5c9a284591e0b0ca52d44f82fab40798eea5435040a262c50a"
+    },
+    {
+      "path": "docs_src/openapi_webhooks/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/openapi_webhooks/tutorial001.py",
+      "bytes": 550,
+      "sha256": "30196fdcea3854902687bba02684053af519ddb07c11fdcb60bf13948b4a0fa9"
+    },
+    {
+      "path": "docs_src/opentelemetry/tutorial001.py",
+      "bytes": 143,
+      "sha256": "e315342e8a391de45042201b39fd985c65f9107559581e2516b06f97e433e0f4"
+    },
+    {
+      "path": "docs_src/opentelemetry/tutorial002.py",
+      "bytes": 437,
+      "sha256": "b24cd23ef172357cd5323caaf7fe2257d6374dfebbd45095d2f6e8f77d04848d"
+    },
+    {
+      "path": "docs_src/opentelemetry/tutorial003.py",
+      "bytes": 179,
+      "sha256": "f6b51de14ed1766dbad48090665c599d5a0db9f99d51e241ac3209897ab4318d"
+    },
+    {
+      "path": "docs_src/path_operation_advanced_configuration/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/path_operation_advanced_configuration/tutorial001.py",
+      "bytes": 167,
+      "sha256": "67b4b2b3e1edaaae45c0bf141c40d8976249608ed1df1e161ad8f92339497398"
+    },
+    {
+      "path": "docs_src/path_operation_advanced_configuration/tutorial002.py",
+      "bytes": 293,
+      "sha256": "f71c19db5bf9ad22112f1a57639b4cbee691322e22fb81c90ca90de08467958b"
+    },
+    {
+      "path": "docs_src/path_operation_advanced_configuration/tutorial003.py",
+      "bytes": 148,
+      "sha256": "941873b2122df66345d4f4cc14d4e9b5d16ac352b43e3aa9b38bea7425c85699"
+    },
+    {
+      "path": "docs_src/path_operation_advanced_configuration/tutorial004.py",
+      "bytes": 661,
+      "sha256": "4818580a61b4b4ddc5fdde438c43158e30759c15cbb0fef8257008ff4f9ba349"
+    },
+    {
+      "path": "docs_src/path_operation_advanced_configuration/tutorial005.py",
+      "bytes": 180,
+      "sha256": "5b1d169aba821d02d2dd3212d3d80c98b5e4ffad6d4c9fa331bd1fa500d54f5a"
+    },
+    {
+      "path": "docs_src/path_operation_advanced_configuration/tutorial006.py",
+      "bytes": 1043,
+      "sha256": "55ae78a4c0de3ed0e077abaa51742502d873c70006390da799104fd6c1aacec5"
+    },
+    {
+      "path": "docs_src/path_operation_advanced_configuration/tutorial007.py",
+      "bytes": 797,
+      "sha256": "52c8e22286f863df09629216edd6f76e6e8fceb2e743337bbb21ffda99ae5fa1"
+    },
+    {
+      "path": "docs_src/path_operation_configuration/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/path_operation_configuration/tutorial001.py",
+      "bytes": 350,
+      "sha256": "bc81403d3667db3c7cc62c0443dacf6e589a5705aebaf4f6086eb203490b5aa5"
+    },
+    {
+      "path": "docs_src/path_operation_configuration/tutorial002.py",
+      "bytes": 524,
+      "sha256": "0688c1046350c50ae0eaec440aecfffc7f972d977c8fe046e6ad2c2e80e34d9c"
+    },
+    {
+      "path": "docs_src/path_operation_configuration/tutorial002b.py",
+      "bytes": 323,
+      "sha256": "8764b356f82a85a84540e5c369ec724e386118a654fa86e8bcc4d7ddeb7a1b74"
+    },
+    {
+      "path": "docs_src/path_operation_configuration/tutorial003.py",
+      "bytes": 457,
+      "sha256": "05e59a5f6f5653129ea398fa1451fa0c9496bce664a785bfe838dedfac27c4a9"
+    },
+    {
+      "path": "docs_src/path_operation_configuration/tutorial004.py",
+      "bytes": 625,
+      "sha256": "4012acc36d2b2ebb0bf77be911885befac350f764899889d0a2df18fea90ce54"
+    },
+    {
+      "path": "docs_src/path_operation_configuration/tutorial005.py",
+      "bytes": 681,
+      "sha256": "09c55b22c91db750a2a248e898892ed44599a45bf2d152993d11d8cf3fbd0b2a"
+    },
+    {
+      "path": "docs_src/path_operation_configuration/tutorial006.py",
+      "bytes": 365,
+      "sha256": "5056b0c416045694765968b7a4f7c3dfbaffe4a1cee1947826b03add7b1ea8a1"
+    },
+    {
+      "path": "docs_src/path_params/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/path_params/tutorial001.py",
+      "bytes": 138,
+      "sha256": "c10c9be93c07a592e1bc473ff53027152459d6565043d9fef5548089752fd0e2"
+    },
+    {
+      "path": "docs_src/path_params/tutorial002.py",
+      "bytes": 143,
+      "sha256": "e315342e8a391de45042201b39fd985c65f9107559581e2516b06f97e433e0f4"
+    },
+    {
+      "path": "docs_src/path_params/tutorial003.py",
+      "bytes": 236,
+      "sha256": "8e61b9cf938034484ada46a920f68e7ac54e28e9fc1b5305e591cd88247bdca2"
+    },
+    {
+      "path": "docs_src/path_params/tutorial003b.py",
+      "bytes": 193,
+      "sha256": "f53e4f4f236d1f95ddfe9ae853ec2a99e2209b890946ba73044d6fc5eaebb056"
+    },
+    {
+      "path": "docs_src/path_params/tutorial004.py",
+      "bytes": 156,
+      "sha256": "7d51acce2e571de480e402ae7cc1f3e383e3751f4a661becddd0001c0469fd71"
+    },
+    {
+      "path": "docs_src/path_params/tutorial005.py",
+      "bytes": 547,
+      "sha256": "18292d2b200fd3cf8d3880a000b379770fdae667ef32bb637ff44bd5b4bb8f96"
+    },
+    {
+      "path": "docs_src/path_params_numeric_validations/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/path_params_numeric_validations/tutorial001.py",
+      "bytes": 375,
+      "sha256": "0d12ce071f0bcc1973064bcf7a95caa90f4547c59f6827d74688a24d78544d51"
+    },
+    {
+      "path": "docs_src/path_params_numeric_validations/tutorial001_non_an.py",
+      "bytes": 332,
+      "sha256": "ce23e93167c1d5eb7ebac94bca05400ed4afa68b8e0e1cd096cd11b9319ca6ce"
+    },
+    {
+      "path": "docs_src/path_params_numeric_validations/tutorial002.py",
+      "bytes": 311,
+      "sha256": "5a45a08f382d3c3a060b5171568fff9f20889f6831fbdc7ef2c9b3eb4930c763"
+    },
+    {
+      "path": "docs_src/path_params_numeric_validations/tutorial002_non_an.py",
+      "bytes": 265,
+      "sha256": "7a11d3256e6140daf836ede85da6a6ba70e87f556da04d6d6a0d077f260ac37e"
+    },
+    {
+      "path": "docs_src/path_params_numeric_validations/tutorial003.py",
+      "bytes": 311,
+      "sha256": "0b4135c4181468c2915d2a5242fc7ff91e4d5ceb541094336b3ae3954e4d5ab6"
+    },
+    {
+      "path": "docs_src/path_params_numeric_validations/tutorial003_non_an.py",
+      "bytes": 268,
+      "sha256": "a3f144f675f2ab365b51911abd76255c2b9f78b08b374705aaf7813fd5ba1c99"
+    },
+    {
+      "path": "docs_src/path_params_numeric_validations/tutorial004.py",
+      "bytes": 317,
+      "sha256": "5d0de9ccb1ab36167f0a9e1cc4700ed1e9fff2c921c2a2293c7566b2803347bf"
+    },
+    {
+      "path": "docs_src/path_params_numeric_validations/tutorial004_non_an.py",
+      "bytes": 280,
+      "sha256": "a8941b5cbe0afbe5f38a0ce3c1c007a070b4fd81718e0bb292e215b2e9053ddf"
+    },
+    {
+      "path": "docs_src/path_params_numeric_validations/tutorial005.py",
+      "bytes": 331,
+      "sha256": "b97ad7c6fbaebd3fcba4393670558f4b465c0981a3e5eb46e7cc540272464895"
+    },
+    {
+      "path": "docs_src/path_params_numeric_validations/tutorial005_non_an.py",
+      "bytes": 298,
+      "sha256": "f04c821c27f018d6e87d7b23aff2706a0f03315a99c5c8974c536dbd18f5d834"
+    },
+    {
+      "path": "docs_src/path_params_numeric_validations/tutorial006.py",
+      "bytes": 447,
+      "sha256": "f6941282c5fd391d457d9e89679a6224e9882f6c54ab13da95701ba8142ebfb0"
+    },
+    {
+      "path": "docs_src/path_params_numeric_validations/tutorial006_non_an.py",
+      "bytes": 397,
+      "sha256": "2db35e6dfae885eb557b7347becf3a02dbe203a2ef33226b4adb80fea337b08d"
+    },
+    {
+      "path": "docs_src/pydantic_v1_in_v2/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/pydantic_v1_in_v2/tutorial001.py",
+      "bytes": 124,
+      "sha256": "56139c1ce31067e6ee5b2f731077032d14a076eaa9e9fed35a20a19cc3b26438"
+    },
+    {
+      "path": "docs_src/pydantic_v1_in_v2/tutorial002.py",
+      "bytes": 252,
+      "sha256": "1454ac1c0a4e551cff35f6d78cd17656bc2ccdc892f36a3a5c6006e950f94cef"
+    },
+    {
+      "path": "docs_src/pydantic_v1_in_v2/tutorial003.py",
+      "bytes": 407,
+      "sha256": "1e00b193a436b1a5cd9deecaf6c1b31a49fd9cc43491a4e4069af318a0045be6"
+    },
+    {
+      "path": "docs_src/pydantic_v1_in_v2/tutorial004.py",
+      "bytes": 360,
+      "sha256": "43d90608f70c884010d8984b4aee1e9845e1047b2449ad8ca04a80502de984cf"
+    },
+    {
+      "path": "docs_src/python_types/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/python_types/tutorial001.py",
+      "bytes": 162,
+      "sha256": "7e0aec6cd29ab9831d0703b5f6d5674c825ac3cc8947d039f30697934ed93f2e"
+    },
+    {
+      "path": "docs_src/python_types/tutorial002.py",
+      "bytes": 172,
+      "sha256": "d816e1f852c5b4cb90b2ad64bc5f304757c7f2c1e900601aea0c2a354384b034"
+    },
+    {
+      "path": "docs_src/python_types/tutorial003.py",
+      "bytes": 119,
+      "sha256": "01e3456e1ae5a448238d2d379313728f493668a752425f2f45848d210f1a16b3"
+    },
+    {
+      "path": "docs_src/python_types/tutorial004.py",
+      "bytes": 124,
+      "sha256": "d034531ea797bc39eec359c114f8fbfcc2d7493b9f924a4e5467aff24ad927a5"
+    },
+    {
+      "path": "docs_src/python_types/tutorial005.py",
+      "bytes": 135,
+      "sha256": "2d6ad781186f6ddca6d47bb04cd555f67e060e21fada1ce33e1d4e3df5401d03"
+    },
+    {
+      "path": "docs_src/python_types/tutorial006.py",
+      "bytes": 80,
+      "sha256": "6209b3ae55ed5297fb7de08dba704e4d5160b230f276f8e86ec1db90ca891653"
+    },
+    {
+      "path": "docs_src/python_types/tutorial007.py",
+      "bytes": 99,
+      "sha256": "c2f63b40414097c2923eeabcf9e06ad6163265d8751a36afa38e0a0b4a53fb08"
+    },
+    {
+      "path": "docs_src/python_types/tutorial008.py",
+      "bytes": 145,
+      "sha256": "a1b4e813afe09257103367466bb8ebba05151944ed7c1378c5be8a986a7f9cca"
+    },
+    {
+      "path": "docs_src/python_types/tutorial008b.py",
+      "bytes": 51,
+      "sha256": "ddc9af8f84bf36a6f213e947bb3a9b1f3a6468536784e782cba20f589e80e077"
+    },
+    {
+      "path": "docs_src/python_types/tutorial009.py",
+      "bytes": 131,
+      "sha256": "93444240869e299ea096053d9bf2ed470ca75efa0dac299b1692839e07ed64e8"
+    },
+    {
+      "path": "docs_src/python_types/tutorial010.py",
+      "bytes": 144,
+      "sha256": "e482f69ff93d2d7b9668df7cec33e93809efe4362302ebf374416066055207b8"
+    },
+    {
+      "path": "docs_src/python_types/tutorial011.py",
+      "bytes": 461,
+      "sha256": "384d3edc3ab67d335abe244771eba274b50280ebefb06128d975afde8361c7e5"
+    },
+    {
+      "path": "docs_src/python_types/tutorial013.py",
+      "bytes": 127,
+      "sha256": "6067db57d990b0bd6a35f71205b0f8bd834d4f6a61adbe021fc57f937876044f"
+    },
+    {
+      "path": "docs_src/query_param_models/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/query_param_models/tutorial001.py",
+      "bytes": 443,
+      "sha256": "c4871df1d1fb3f9b9e09490e1b4c4423065cd9ce4973a21769fe88e9d0c480ae"
+    },
+    {
+      "path": "docs_src/query_param_models/tutorial001_non_an.py",
+      "bytes": 422,
+      "sha256": "9492d8ee1bc325709bb39122cf4fb7c655a3ce8c3fcb98b052944570abcab9e4"
+    },
+    {
+      "path": "docs_src/query_param_models/tutorial002.py",
+      "bytes": 483,
+      "sha256": "0f288bf22e6bd78b3a43bb71069f021044d31c4e9abc5cd14d717ecefc91ed27"
+    },
+    {
+      "path": "docs_src/query_param_models/tutorial002_non_an.py",
+      "bytes": 462,
+      "sha256": "da0863ec78ee5ad38ab135b2769f704cf40810053cfbf983608b54ea51cd1d52"
+    },
+    {
+      "path": "docs_src/query_param_models/tutorial003.py",
+      "bytes": 508,
+      "sha256": "161ac60fd390e91e52e38f317f7d1f962574e488269ab171057499666f8f6660"
+    },
+    {
+      "path": "docs_src/query_param_models/tutorial003_non_an.py",
+      "bytes": 458,
+      "sha256": "fe5de3ec9dd7ff597dc0c0d616c2d1ff40fc666840841c55adc7413de77008a0"
+    },
+    {
+      "path": "docs_src/query_param_models/tutorial004.py",
+      "bytes": 382,
+      "sha256": "94ab856cfff93db4283f71d802d62a66ba6aceb9c173598901059acf409b77df"
+    },
+    {
+      "path": "docs_src/query_param_models/tutorial004_non_an.py",
+      "bytes": 348,
+      "sha256": "257fa270963dc28268d96d7652a6150b6e56388157e62be34af4b4cd7fbd7f9f"
+    },
+    {
+      "path": "docs_src/query_params/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/query_params/tutorial001.py",
+      "bytes": 250,
+      "sha256": "6adfaedf0f557cb2ebe4b75b805c7f6c783c61e50845572f4020e888dac69489"
+    },
+    {
+      "path": "docs_src/query_params/tutorial002.py",
+      "bytes": 219,
+      "sha256": "17d2182e85ea040919e7b965c428147f30a203f9c7d6e9d1da0bd55ae502f88b"
+    },
+    {
+      "path": "docs_src/query_params/tutorial003.py",
+      "bytes": 374,
+      "sha256": "a2db585926ed6c203565561ae8e1bbf74b5e27d78cf50a2c58f139085957e2d8"
+    },
+    {
+      "path": "docs_src/query_params/tutorial004.py",
+      "bytes": 436,
+      "sha256": "105c31a085865fd99bb5336c5e0168dbced8eed9ddf0f37f89cdfe5e8a657697"
+    },
+    {
+      "path": "docs_src/query_params/tutorial005.py",
+      "bytes": 192,
+      "sha256": "c532cc66d7a9b90cf79773b7fcbdbe306a88353aac72bc72ffd7bc990d91c25f"
+    },
+    {
+      "path": "docs_src/query_params/tutorial006.py",
+      "bytes": 269,
+      "sha256": "d39ad4b41b19a6af1528e46eccac3c149d6128e98a2cb935575cf85142c10c9a"
+    },
+    {
+      "path": "docs_src/query_params_str_validations/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/query_params_str_validations/tutorial001.py",
+      "bytes": 239,
+      "sha256": "2b7731e82fe407fc7671fbe318c7b34e8ee4845641059605984d12d952d9bf92"
+    },
+    {
+      "path": "docs_src/query_params_str_validations/tutorial002.py",
+      "bytes": 309,
+      "sha256": "2e2cae5a6fe128a779f95956c8757f88ddd86821060a6f13941cfc26c9610e60"
+    },
+    {
+      "path": "docs_src/query_params_str_validations/tutorial002_non_an.py",
+      "bytes": 276,
+      "sha256": "e4e66e868ebba9893683a7aba20af83094c565751e663df8a780d0f08357b271"
+    },
+    {
+      "path": "docs_src/query_params_str_validations/tutorial003.py",
+      "bytes": 330,
+      "sha256": "c94ab9a267ca951bad9ad2969b0f5aabf4eeee687d7f995a8da74a5ce7725e71"
+    },
+    {
+      "path": "docs_src/query_params_str_validations/tutorial003_non_an.py",
+      "bytes": 290,
+      "sha256": "4dbac4fb9cc5072e69664beee6801c49e05796dba94f867db95cd7df80fdb2b3"
+    },
+    {
+      "path": "docs_src/query_params_str_validations/tutorial004.py",
+      "bytes": 368,
+      "sha256": "0015133df52af9ad8d550f24306e88cc965bf8ad1297c8f99fa4158c1ff04e71"
+    },
+    {
+      "path": "docs_src/query_params_str_validations/tutorial004_non_an.py",
+      "bytes": 335,
+      "sha256": "30fc00ab2bef2a07a85f4d423f8704f619b7e80d6e8fcf1b778a693c7b860674"
+    },
+    {
+      "path": "docs_src/query_params_str_validations/tutorial005.py",
+      "bytes": 309,
+      "sha256": "607c264e49d76a2cf7f151492904a17f48423efbaaf6e7b0f845ad5605ee8830"
+    },
+    {
+      "path": "docs_src/query_params_str_validations/tutorial005_non_an.py",
+      "bytes": 276,
+      "sha256": "e26433821eb629149b5199cda7cfb67c88f11123fe7d27880670a4f5a8194c16"
+    },
+    {
+      "path": "docs_src/query_params_str_validations/tutorial006.py",
+      "bytes": 294,
+      "sha256": "a2d3a025f2b4864b2d73768ca28058caa18b3bbd276b1706a2d35e835d697a40"
+    },
+    {
+      "path": "docs_src/query_params_str_validations/tutorial006_non_an.py",
+      "bytes": 254,
+      "sha256": "683f2564fe38de353ab03720ec2fbd3f4d132bac9c98c0bb68c118cc0370537e"
+    },
+    {
+      "path": "docs_src/query_params_str_validations/tutorial006c.py",
+      "bytes": 301,
+      "sha256": "c7d8961cea44e552a4a650951821db9df024350c427027c8b70747bc9a3096f3"
+    },
+    {
+      "path": "docs_src/query_params_str_validations/tutorial006c_non_an.py",
+      "bytes": 261,
+      "sha256": "31b64e29baa190068001594dc5cb8a854849c0d5e1dc0d23639f7a826f715f1f"
+    },
+    {
+      "path": "docs_src/query_params_str_validations/tutorial007.py",
+      "bytes": 337,
+      "sha256": "8e79bb50c8a27dde121ab2a677e28cff3dd350292892f9f404cb089797c4c57c"
+    },
+    {
+      "path": "docs_src/query_params_str_validations/tutorial007_non_an.py",
+      "bytes": 304,
+      "sha256": "689463b167a9e76813b5c0ea977fc27b0c3e7eeb2cdb3871ce040311599dbd1b"
+    },
+    {
+      "path": "docs_src/query_params_str_validations/tutorial008.py",
+      "bytes": 498,
+      "sha256": "3ac8b6fcb5f587b222c83f1c6db01bd22e933d888e13f439d556b528524b9886"
+    },
+    {
+      "path": "docs_src/query_params_str_validations/tutorial008_non_an.py",
+      "bytes": 434,
+      "sha256": "da8c6bfa6c54efec1b242492b3224fa8526883227752578aa576b8a8e7b74f2f"
+    },
+    {
+      "path": "docs_src/query_params_str_validations/tutorial009.py",
+      "bytes": 314,
+      "sha256": "adb6fd7928dd5e920bf4868a8088317661c4f84ba5ee0edf16ba034f220ad3f0"
+    },
+    {
+      "path": "docs_src/query_params_str_validations/tutorial009_non_an.py",
+      "bytes": 281,
+      "sha256": "e5f71a370b20fb8bd5ddf83c04ad7219b0669e96d23379b6c54a79df8b02c15b"
+    },
+    {
+      "path": "docs_src/query_params_str_validations/tutorial010.py",
+      "bytes": 622,
+      "sha256": "c365909dda8da8a296b5534c9e58f73240a5d30dca46a65bee3b43e5b89748a2"
+    },
+    {
+      "path": "docs_src/query_params_str_validations/tutorial010_non_an.py",
+      "bytes": 542,
+      "sha256": "4ad430b55d601152dd2f64052b73fdf81a484ec85bb2e08e99810f2f1386f730"
+    },
+    {
+      "path": "docs_src/query_params_str_validations/tutorial011.py",
+      "bytes": 224,
+      "sha256": "7c3e2fba61db5efe50b1fb4487035eee89ca319354ba5cd12288b754061e8e8d"
+    },
+    {
+      "path": "docs_src/query_params_str_validations/tutorial011_non_an.py",
+      "bytes": 189,
+      "sha256": "8054a2305000ca9ab83d3364a7457ec9a71b55d63d2d345ec95b7e06a99b6aa2"
+    },
+    {
+      "path": "docs_src/query_params_str_validations/tutorial012.py",
+      "bytes": 227,
+      "sha256": "4b0ebb050444a27d4257c4c6de2ceec9dce293ae2dcbb49af6ca16d99affcc2a"
+    },
+    {
+      "path": "docs_src/query_params_str_validations/tutorial012_non_an.py",
+      "bytes": 192,
+      "sha256": "004cdba982eb1a3baeaafd75ccdde637fca0bb6f0ca063b7e4f20225d9da4553"
+    },
+    {
+      "path": "docs_src/query_params_str_validations/tutorial013.py",
+      "bytes": 210,
+      "sha256": "3bbe0bff7b257dfcb8ce3ab88dfc315504d40174fbb13f19a7e8b05f245ac7ca"
+    },
+    {
+      "path": "docs_src/query_params_str_validations/tutorial013_non_an.py",
+      "bytes": 175,
+      "sha256": "019fa9f61aca81d3e15b7d9fff040f8416ececf97a7732b1ad83d4a44caff682"
+    },
+    {
+      "path": "docs_src/query_params_str_validations/tutorial014.py",
+      "bytes": 331,
+      "sha256": "bf9f7d50c110b09f5315c1b7971a511566acc4e8a50b7df8894c9856c6ed40dd"
+    },
+    {
+      "path": "docs_src/query_params_str_validations/tutorial014_non_an.py",
+      "bytes": 298,
+      "sha256": "8f7cf4930be3b59fee09e8cd465db13eaea47debdfdcbfd5aafef048668e6d84"
+    },
+    {
+      "path": "docs_src/query_params_str_validations/tutorial015.py",
+      "bytes": 768,
+      "sha256": "359386768e5c88cb8d3a028b482fffbbcbebb7a9d78ffe229222ce9b907f58cf"
+    },
+    {
+      "path": "docs_src/request_body_limits/tutorial001.py",
+      "bytes": 527,
+      "sha256": "03e13bf698ab11d5c595263c7b9ba5af892007b1deb9dce653de8941d95fd05a"
+    },
+    {
+      "path": "docs_src/request_body_limits/tutorial002.py",
+      "bytes": 378,
+      "sha256": "9f20e225df9e529a38400ddef5d0e815df8a342820ecaf4ac373b0bc33422d61"
+    },
+    {
+      "path": "docs_src/request_files/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/request_files/tutorial001.py",
+      "bytes": 322,
+      "sha256": "66cf0179871ac472b209bfa902e10b17f3239dc195a737d34e096ca2e75bbc38"
+    },
+    {
+      "path": "docs_src/request_files/tutorial001_02.py",
+      "bytes": 505,
+      "sha256": "34a045fa42502d4d9d45bf00df6610dbd61db9af2fefc52b66a625c050f0e42d"
+    },
+    {
+      "path": "docs_src/request_files/tutorial001_02_non_an.py",
+      "bytes": 470,
+      "sha256": "64d83c4899f9b2d15d33551e62d5fa154995c355fff2884690591b35dcc6eaa5"
+    },
+    {
+      "path": "docs_src/request_files/tutorial001_03.py",
+      "bytes": 421,
+      "sha256": "3b61fea1850d8452204c0f8e9c9f4f93a3f41297b08e2ce31757740701056e51"
+    },
+    {
+      "path": "docs_src/request_files/tutorial001_03_non_an.py",
+      "bytes": 371,
+      "sha256": "6e054f7f7bedeb06e366cf6b0dd2834acda38d5b1c002eeb6fed0d5ea248edb3"
+    },
+    {
+      "path": "docs_src/request_files/tutorial001_non_an.py",
+      "bytes": 282,
+      "sha256": "6054527e53c62a9ecaeae39a335acf144040d8e6ba9ee1c2fcd0291a41d6cca6"
+    },
+    {
+      "path": "docs_src/request_files/tutorial002.py",
+      "bytes": 826,
+      "sha256": "1baf19baa107addb9f1f579868ff1c91aa093745aee09e7ec3964e2d83d94aa6"
+    },
+    {
+      "path": "docs_src/request_files/tutorial002_non_an.py",
+      "bytes": 786,
+      "sha256": "989895ac7d5e93dac0b108bb7311e5f74e5d76ecf50b3dac89ecd3078ca0cf50"
+    },
+    {
+      "path": "docs_src/request_files/tutorial003.py",
+      "bytes": 952,
+      "sha256": "2ab291c8bb6a5c1c1da07a2fb2e6bac5b216b590e2fecf564f002107348cc7d8"
+    },
+    {
+      "path": "docs_src/request_files/tutorial003_non_an.py",
+      "bytes": 888,
+      "sha256": "7cf24e56bc59319a89bf0bdcff21cc464d488785a634350aa0e59c2d32e1311d"
+    },
+    {
+      "path": "docs_src/request_form_models/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/request_form_models/tutorial001.py",
+      "bytes": 268,
+      "sha256": "60f771d48e0b803e31762a7c05ba688a5a11bae2b3f0f7ea79cee51fc074ac4c"
+    },
+    {
+      "path": "docs_src/request_form_models/tutorial001_non_an.py",
+      "bytes": 228,
+      "sha256": "da100c712e30384be02edf8cf71053d194830c30760fa12af3157ac78fd1795e"
+    },
+    {
+      "path": "docs_src/request_form_models/tutorial002.py",
+      "bytes": 307,
+      "sha256": "b24ae4e96efcb571bd9b22225f6ec811c45ac20844c08e3a75c19b3acd9f9fa7"
+    },
+    {
+      "path": "docs_src/request_form_models/tutorial002_non_an.py",
+      "bytes": 267,
+      "sha256": "516167a04a79593fcbfad25aebac4330ff47e5a65883fd697c7a28c7a83652fc"
+    },
+    {
+      "path": "docs_src/request_form_models/tutorial003.py",
+      "bytes": 467,
+      "sha256": "f27de6706af5f6000c7653b270fcc0bba8e5767e0ba31cc2029c6af650ff8b08"
+    },
+    {
+      "path": "docs_src/request_form_models/tutorial003_non_an.py",
+      "bytes": 407,
+      "sha256": "ed9cddd08dd6c60c268543ed594ff27749c8c6662b7b2919b1ae80014dacfa08"
+    },
+    {
+      "path": "docs_src/request_form_models/tutorial004.py",
+      "bytes": 336,
+      "sha256": "78947787a34dd6f71abbf2f13936a9edb3b6ab8028b3a7fe09b2741fa4c3c2b8"
+    },
+    {
+      "path": "docs_src/request_form_models/tutorial004_non_an.py",
+      "bytes": 311,
+      "sha256": "dd6087368f64abbf6c5ddcf65261baacf49a6762816310e8055f5fcae0791aa3"
+    },
+    {
+      "path": "docs_src/request_form_models/tutorial005.py",
+      "bytes": 360,
+      "sha256": "8f0f0674c417116fdffb00ababb2dbf85f53aff1f4bd72a8756f3a13f839f774"
+    },
+    {
+      "path": "docs_src/request_form_models/tutorial005_non_an.py",
+      "bytes": 315,
+      "sha256": "7a6d1755ebcc8c1c1179cbf1431975c5582ff126cace3a6220b6240b8193daa8"
+    },
+    {
+      "path": "docs_src/request_form_models/tutorial006.py",
+      "bytes": 427,
+      "sha256": "acb397654468a51c2c2c5f16311ab1238dc94782e6fcc0d8d4f1655681b45d5d"
+    },
+    {
+      "path": "docs_src/request_form_models/tutorial006_non_an.py",
+      "bytes": 413,
+      "sha256": "5305cf3b9b1ea55d52ae182c3363a938ead31d1b1cca8de345ebb0f844371f87"
+    },
+    {
+      "path": "docs_src/request_form_models/tutorial007.py",
+      "bytes": 800,
+      "sha256": "32d5f75142cd0005c241816c28d8bdb9c23d20d412b31634cfec26d8440d5e8d"
+    },
+    {
+      "path": "docs_src/request_form_models/tutorial007_non_an.py",
+      "bytes": 766,
+      "sha256": "087efcb99182a8d7120f112a6dac42a576d543fd4b6a8b89e725fa7d569bf7a7"
+    },
+    {
+      "path": "docs_src/request_forms/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/request_forms/tutorial001.py",
+      "bytes": 223,
+      "sha256": "d44d9cc0b9d12ddc085cbabec3df8cb4ae5f7cd5182def9ca611adc6300af6ec"
+    },
+    {
+      "path": "docs_src/request_forms/tutorial001_non_an.py",
+      "bytes": 173,
+      "sha256": "617de3d14e86e398a7986ee34d672879ae05c73579cda70fd752eec29fd558a3"
+    },
+    {
+      "path": "docs_src/request_forms/tutorial002.py",
+      "bytes": 220,
+      "sha256": "5943df4797cce752453be1a4f8c5dd7e510ec569504352e526b4c5a6b1e1b470"
+    },
+    {
+      "path": "docs_src/request_forms/tutorial002_non_an.py",
+      "bytes": 185,
+      "sha256": "81011c473a28f618b9def6377147c35b30af5b2a3f0e6c9fa61cc2c24f713029"
+    },
+    {
+      "path": "docs_src/request_forms_and_files/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/request_forms_and_files/tutorial001.py",
+      "bytes": 386,
+      "sha256": "b5851f71f8686b97c5ec67dde3fc2994a21e26406fd58d78ea86f0b3b9dfc29d"
+    },
+    {
+      "path": "docs_src/request_forms_and_files/tutorial001_non_an.py",
+      "bytes": 317,
+      "sha256": "4ad31d9a5ff9ad625ed175cb9259d4e50c76dfd7bb186a8fea2858b33e50e1e7"
+    },
+    {
+      "path": "docs_src/response_change_status_code/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/response_change_status_code/tutorial001.py",
+      "bytes": 391,
+      "sha256": "cc2916314eab6f07a744315095e2fd00f2cdcde87ce3cd6224ffcf032896aa3f"
+    },
+    {
+      "path": "docs_src/response_cookies/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/response_cookies/tutorial001.py",
+      "bytes": 344,
+      "sha256": "20e088e3f6cad720af9afcd30a9958d601e0eb530c80edde2b60e45997e10700"
+    },
+    {
+      "path": "docs_src/response_cookies/tutorial002.py",
+      "bytes": 272,
+      "sha256": "c22a7c4c597b9052574f049019547b83fbeef9140a57456cab1573a5c90f7dfc"
+    },
+    {
+      "path": "docs_src/response_directly/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/response_directly/tutorial001.py",
+      "bytes": 474,
+      "sha256": "d13109e313bc878ba85f606fd247ffdc186a86ca606697bc65cb6a5a88b5a066"
+    },
+    {
+      "path": "docs_src/response_directly/tutorial002.py",
+      "bytes": 354,
+      "sha256": "3f8847fe8bb068a4f0875c547c17f558459ae22f46e04f669659514d206bb73d"
+    },
+    {
+      "path": "docs_src/response_headers/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/response_headers/tutorial001.py",
+      "bytes": 309,
+      "sha256": "5c6bd5e2ddca15c83f03cec57fab08ea6b6d45c6763314e20a9076448bf5b9cf"
+    },
+    {
+      "path": "docs_src/response_headers/tutorial002.py",
+      "bytes": 222,
+      "sha256": "7cf8b0ea27ada146dc03730990016a611e7170867e73d60f25a1b66625c46216"
+    },
+    {
+      "path": "docs_src/response_model/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/response_model/tutorial001.py",
+      "bytes": 537,
+      "sha256": "780e13196289168227c3a5b59c063e9637e796c7285347c4d875a5c956f3f599"
+    },
+    {
+      "path": "docs_src/response_model/tutorial001_01.py",
+      "bytes": 469,
+      "sha256": "1c543fb76ad6bff0a424fbbdd94e185cb43949970d39aaede0b44d5f5ff57d7e"
+    },
+    {
+      "path": "docs_src/response_model/tutorial002.py",
+      "bytes": 318,
+      "sha256": "a370d1428ffcd8a85bb6a7c0ebb9df03b59389a556723319fdcd051963e64895"
+    },
+    {
+      "path": "docs_src/response_model/tutorial003.py",
+      "bytes": 431,
+      "sha256": "f0f863999159135b89dcbbc063e57e1c3c693e53c5cae2cfb0f540873525f3ec"
+    },
+    {
+      "path": "docs_src/response_model/tutorial003_01.py",
+      "bytes": 317,
+      "sha256": "b42cde7525d1b1877c67fba8a1b99fc68bdc452dbd1a1e5835ed36bc20168ed7"
+    },
+    {
+      "path": "docs_src/response_model/tutorial003_02.py",
+      "bytes": 381,
+      "sha256": "2714bf1aaee30d7e73c0e5855d5154079b9bdf39ef13d93800f111370cd2853b"
+    },
+    {
+      "path": "docs_src/response_model/tutorial003_03.py",
+      "bytes": 241,
+      "sha256": "a7da6882c20c39f6533c4f926463babc652343a4fe6f54ed9d27cbc36f06faca"
+    },
+    {
+      "path": "docs_src/response_model/tutorial003_04.py",
+      "bytes": 352,
+      "sha256": "b2ef95cbeda4aa9e48bfe1e980c3fb0d3329090a72b8dc4865abd38be4b6f05c"
+    },
+    {
+      "path": "docs_src/response_model/tutorial003_05.py",
+      "bytes": 373,
+      "sha256": "ebf21a204c0000a19c556b5ec36bb1078f3faed2a245fcf6c5fe453b3ceb50b0"
+    },
+    {
+      "path": "docs_src/response_model/tutorial004.py",
+      "bytes": 595,
+      "sha256": "5903bb91bb7c84654e2fda58b13b443df4a6fd1fce9cd3e8c62e6f62a88ac9a1"
+    },
+    {
+      "path": "docs_src/response_model/tutorial005.py",
+      "bytes": 816,
+      "sha256": "280e9186c9284cb4155551c05b76c03117e2a2bee4cdffd519d075137f548bb1"
+    },
+    {
+      "path": "docs_src/response_model/tutorial006.py",
+      "bytes": 816,
+      "sha256": "8783dd5c462cda961ea0b2f6ed6d3aaac6ca66b6441c5ad3e091c108d9e1cbcd"
+    },
+    {
+      "path": "docs_src/response_status_code/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/response_status_code/tutorial001.py",
+      "bytes": 145,
+      "sha256": "0315c8641f1ceeb35e89813bb09edb1d236c458c6c3f096184f5b3c2e0db044b"
+    },
+    {
+      "path": "docs_src/response_status_code/tutorial002.py",
+      "bytes": 173,
+      "sha256": "b24731e628edfb200844448186a7b5ca6a8a72d49f00da253226b87e18a5383f"
+    },
+    {
+      "path": "docs_src/schema_extra_example/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/schema_extra_example/tutorial001.py",
+      "bytes": 646,
+      "sha256": "954941c1af84ed36610b04c81e8643ecfda559acde6927a0a248bb0b62012531"
+    },
+    {
+      "path": "docs_src/schema_extra_example/tutorial002.py",
+      "bytes": 479,
+      "sha256": "4d7a858c2bc411fa8c27c4c0ca4e833ea73e159d170301ec9f27f0adf8434e9e"
+    },
+    {
+      "path": "docs_src/schema_extra_example/tutorial003.py",
+      "bytes": 673,
+      "sha256": "2b62a3c31c88908e1803295931ae1f1c32c4ff7b18eb85b4e2ed334de7365b41"
+    },
+    {
+      "path": "docs_src/schema_extra_example/tutorial003_non_an.py",
+      "bytes": 574,
+      "sha256": "11d1b2ab53de79b4a9e521f8230584c89ceda7db38eb06d821e9a6db2324c4b7"
+    },
+    {
+      "path": "docs_src/schema_extra_example/tutorial004.py",
+      "bytes": 917,
+      "sha256": "12f1e7458fa845143443855f07bd7b25dadbcf2d764c0be22dc2aac746badca8"
+    },
+    {
+      "path": "docs_src/schema_extra_example/tutorial004_non_an.py",
+      "bytes": 786,
+      "sha256": "15fb9c8ff2f3d13d7e9d5a6c61207e68cbb0a74339181d75cd664549311546e8"
+    },
+    {
+      "path": "docs_src/schema_extra_example/tutorial005.py",
+      "bytes": 1523,
+      "sha256": "a0ecb034853c70e22d89839dd6cb3eb2a418f9f49c75daee70bd1f8142222598"
+    },
+    {
+      "path": "docs_src/schema_extra_example/tutorial005_non_an.py",
+      "bytes": 1348,
+      "sha256": "900288890ba697b13c2dbc17efa09c5be0d6623d71564c2b3071acfc46f05751"
+    },
+    {
+      "path": "docs_src/security/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/security/tutorial001.py",
+      "bytes": 309,
+      "sha256": "5ab2af6e39293cbd409b6d9531e7ebb58f9c426d2f6de4f29bde298aeae4893d"
+    },
+    {
+      "path": "docs_src/security/tutorial001_non_an.py",
+      "bytes": 269,
+      "sha256": "2982d6ebeb11a3d83de3fb5735306151341b1a34cae8aaede5580ede9f733f5a"
+    },
+    {
+      "path": "docs_src/security/tutorial002.py",
+      "bytes": 761,
+      "sha256": "283118fd9e215a258a9bf844849f372dee27c823691b5f5e5387012ba593365f"
+    },
+    {
+      "path": "docs_src/security/tutorial002_non_an.py",
+      "bytes": 711,
+      "sha256": "272d917c36eb45496a52b21c23429897a6ccbaf50df37982adb8d76ed9bbb922"
+    },
+    {
+      "path": "docs_src/security/tutorial003.py",
+      "bytes": 2517,
+      "sha256": "281933ce3935deaf2dd9c8451be3d0556cd216703ccfb555208d1e4cea308bf7"
+    },
+    {
+      "path": "docs_src/security/tutorial003_non_an.py",
+      "bytes": 2433,
+      "sha256": "c2892451d62c994c237224530486b02f4b5bb8ec7f3b638d853fe7272c53cc31"
+    },
+    {
+      "path": "docs_src/security/tutorial004.py",
+      "bytes": 4277,
+      "sha256": "601f710f927400858412f9877eda1a6ce5cb8bb15d4c0db5e0d8a575e6e606f7"
+    },
+    {
+      "path": "docs_src/security/tutorial004_non_an.py",
+      "bytes": 4177,
+      "sha256": "9e8cea7eb3a0f4a36ded8db8914fbe178f52763521b1532556a9ae1f55bd981f"
+    },
+    {
+      "path": "docs_src/security/tutorial005.py",
+      "bytes": 5486,
+      "sha256": "d387ab2f8be2a58fe5a2f6ef38bbd4e4bef9d2ae99646d1c837c66354837c70a"
+    },
+    {
+      "path": "docs_src/security/tutorial005_non_an.py",
+      "bytes": 5395,
+      "sha256": "5f09d29f1830eb9b6d1aec6abf33f8741b954cb0709feb470d199d8a65b33702"
+    },
+    {
+      "path": "docs_src/security/tutorial006.py",
+      "bytes": 361,
+      "sha256": "88fd2c719371c99b72bc09d5b1d53a24587a0721c7b9f48887b7a90abe751904"
+    },
+    {
+      "path": "docs_src/security/tutorial006_non_an.py",
+      "bytes": 321,
+      "sha256": "ede0ecaab51b57274b91d9d5eeb32b6056fd68908d253f5d837de822d741b03c"
+    },
+    {
+      "path": "docs_src/security/tutorial007.py",
+      "bytes": 1172,
+      "sha256": "6353cc7020169222debb21fdedc40cab78140bbd92f6266fabfe5a42ca9cd18a"
+    },
+    {
+      "path": "docs_src/security/tutorial007_non_an.py",
+      "bytes": 1116,
+      "sha256": "d299f14b731edbcbe86683258136d5a9d110907cbb6ec291b96c10a9c94ad2d4"
+    },
+    {
+      "path": "docs_src/separate_openapi_schemas/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/separate_openapi_schemas/tutorial001.py",
+      "bytes": 451,
+      "sha256": "f28903f1f327cd968ec4e2c2f65e91441cc2ad711a3674daf1df1a085cba0785"
+    },
+    {
+      "path": "docs_src/separate_openapi_schemas/tutorial002.py",
+      "bytes": 486,
+      "sha256": "36456bbd371bed8b6d39f455c9cf27dd920c51bf17fb78273a40ae6b6b4e0149"
+    },
+    {
+      "path": "docs_src/server_sent_events/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/server_sent_events/tutorial001.py",
+      "bytes": 1112,
+      "sha256": "b809dd761e4ca6106aa5d1ac49f6beaa7320f328e31d12a3e7d7ef08f148af83"
+    },
+    {
+      "path": "docs_src/server_sent_events/tutorial002.py",
+      "bytes": 686,
+      "sha256": "6abb8b2214c5a00f2d855d77ccc79a40c36ff52546ac85406ad6c51a3e8b6ff7"
+    },
+    {
+      "path": "docs_src/server_sent_events/tutorial003.py",
+      "bytes": 518,
+      "sha256": "a4c8790fc19ee284f97303c78018f25f0073372b5fac1b1400d0a7f960c92629"
+    },
+    {
+      "path": "docs_src/server_sent_events/tutorial004.py",
+      "bytes": 795,
+      "sha256": "489f9a7f06c381332af4132166d4561999b7dd4b1c108a00587295307d4ceb93"
+    },
+    {
+      "path": "docs_src/server_sent_events/tutorial005.py",
+      "bytes": 528,
+      "sha256": "bfa3e1a61c6d52471249dae0cd4b803b6536f17a83bfb7a49a364e7bf093c859"
+    },
+    {
+      "path": "docs_src/settings/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/settings/app01/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/settings/app01/config.py",
+      "bytes": 183,
+      "sha256": "a6e40f2c1e1d56bae648463154085b9ac5cc7288fdb3c3a12d57a429f3db8ba3"
+    },
+    {
+      "path": "docs_src/settings/app01/main.py",
+      "bytes": 267,
+      "sha256": "1fe29ca7674dbc1e3ed7a855c8616b98ce0b128d3e61d1d0102ebf15dc77066d"
+    },
+    {
+      "path": "docs_src/settings/app02/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/settings/app02/config.py",
+      "bytes": 159,
+      "sha256": "801c153137938607863a5b453f2f34384889a145539225818b57de08c3093b1d"
+    },
+    {
+      "path": "docs_src/settings/app02/main.py",
+      "bytes": 445,
+      "sha256": "ff640603032bc276cd9c93f593d4bf8bbb0b2fdd97abf7c0f181f2ced4c272d2"
+    },
+    {
+      "path": "docs_src/settings/app02/test_main.py",
+      "bytes": 515,
+      "sha256": "cc6f4b806f7f19165a04a2a1008de1b5609e30d386003013e9d07627d45e99e8"
+    },
+    {
+      "path": "docs_src/settings/app02_non_an/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/settings/app02_non_an/config.py",
+      "bytes": 159,
+      "sha256": "801c153137938607863a5b453f2f34384889a145539225818b57de08c3093b1d"
+    },
+    {
+      "path": "docs_src/settings/app02_non_an/main.py",
+      "bytes": 406,
+      "sha256": "5ef25825323bd511428241a187718e71333199b51c90b9ea004875f3252e0431"
+    },
+    {
+      "path": "docs_src/settings/app02_non_an/test_main.py",
+      "bytes": 515,
+      "sha256": "cc6f4b806f7f19165a04a2a1008de1b5609e30d386003013e9d07627d45e99e8"
+    },
+    {
+      "path": "docs_src/settings/app03/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/settings/app03/config.py",
+      "bytes": 235,
+      "sha256": "c864c6632736b98dc5fc06c1950017dc0013fa7cf37ea5b50df9e49269db3c94"
+    },
+    {
+      "path": "docs_src/settings/app03/main.py",
+      "bytes": 451,
+      "sha256": "0428c7af52e2f10683598b0fabd5e8e0aefae720dcec57eff96a95901f5c85e5"
+    },
+    {
+      "path": "docs_src/settings/app03_non_an/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/settings/app03_non_an/config.py",
+      "bytes": 235,
+      "sha256": "c864c6632736b98dc5fc06c1950017dc0013fa7cf37ea5b50df9e49269db3c94"
+    },
+    {
+      "path": "docs_src/settings/app03_non_an/main.py",
+      "bytes": 412,
+      "sha256": "c168fa5aedf100114fd0c71e3ddfd64bc36c017aa9976d744603b1ed56ec53fc"
+    },
+    {
+      "path": "docs_src/settings/tutorial001.py",
+      "bytes": 419,
+      "sha256": "be7edaa65333c934ddeeaca325814ab28f7edd197f81e5dfc0bcd609022664f3"
+    },
+    {
+      "path": "docs_src/sql_databases/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/sql_databases/tutorial001.py",
+      "bytes": 1758,
+      "sha256": "f2a50c55cd9a46be9f8a45901f6a1bae6de039d2cf8650a3005baeec325e34a2"
+    },
+    {
+      "path": "docs_src/sql_databases/tutorial001_non_an.py",
+      "bytes": 1750,
+      "sha256": "cdc1a7270db9f06be3c736a25828a75f90f26fffac5be82af01dc913b5a99bb2"
+    },
+    {
+      "path": "docs_src/sql_databases/tutorial002.py",
+      "bytes": 2557,
+      "sha256": "c47c69a4005f82221a6f50fe096724149e97ff92999ae0b2fee704f75a049030"
+    },
+    {
+      "path": "docs_src/sql_databases/tutorial002_non_an.py",
+      "bytes": 2576,
+      "sha256": "452e8c13ffc9cc6b4476a9ade80e876770ca8d2a604be3852b48ca63b98044df"
+    },
+    {
+      "path": "docs_src/static_files/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/static_files/tutorial001.py",
+      "bytes": 159,
+      "sha256": "968815810bb48e51e25bb62fdb07ce3a54aab1dfe14aa838edec4e4a5b244186"
+    },
+    {
+      "path": "docs_src/stream_data/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/stream_data/tutorial001.py",
+      "bytes": 2243,
+      "sha256": "00b247b22a7bf32280000c541d71927ae7215b4957d42eebca3fd6e80845b87a"
+    },
+    {
+      "path": "docs_src/stream_data/tutorial002.py",
+      "bytes": 5717,
+      "sha256": "1c90aced01a7f57fe7686a7500ff32c1096be9e0724caa4467f5df4840804e39"
+    },
+    {
+      "path": "docs_src/stream_json_lines/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/stream_json_lines/tutorial001.py",
+      "bytes": 936,
+      "sha256": "0dc3fe34ab453f8f45c7d6f94f105d9ad4d152e9ef860da0555cfb7c268a6cda"
+    },
+    {
+      "path": "docs_src/strict_content_type/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/strict_content_type/tutorial001.py",
+      "bytes": 231,
+      "sha256": "15afb6e09773c946b51fc28f9d4ac399a25fffa600c7402ebc498815aaec9a5f"
+    },
+    {
+      "path": "docs_src/sub_applications/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/sub_applications/tutorial001.py",
+      "bytes": 274,
+      "sha256": "764a51c3e376f88929ebc779e7b848c89bab37b299ec562b56154182bdd9ee2a"
+    },
+    {
+      "path": "docs_src/templates/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/templates/static/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/templates/static/styles.css",
+      "bytes": 25,
+      "sha256": "ea1071274c154fcc6f6747d11f13d3770e1c9ea703a76cc022474c6e4a0617e5"
+    },
+    {
+      "path": "docs_src/templates/templates/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/templates/templates/item.html",
+      "bytes": 235,
+      "sha256": "c15145e8a288ce8f7061151196e5e094639d366a8b110605f205023e9a6d73da"
+    },
+    {
+      "path": "docs_src/templates/templates/item_path.html",
+      "bytes": 245,
+      "sha256": "86cc84ccad76e349ed82ea00899e75ffcc23d7a7c37e4affd0d5bc030b20570e"
+    },
+    {
+      "path": "docs_src/templates/tutorial001.py",
+      "bytes": 521,
+      "sha256": "78bc615ab7d2c64c2c477c31498318609b75746c61b658b5a4209f0f2905a008"
+    },
+    {
+      "path": "docs_src/templates/tutorial002.py",
+      "bytes": 526,
+      "sha256": "7cc5fb38409a1d1ab07533d0799ee5aa7463e20a62cf83704b2760a0abba4f82"
+    },
+    {
+      "path": "docs_src/using_request_directly/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/using_request_directly/tutorial001.py",
+      "bytes": 230,
+      "sha256": "cca55fa50223dfba42463047082af6ad5bbb3c76cdc449187cf00c0b23eedd07"
+    },
+    {
+      "path": "docs_src/websockets_/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/websockets_/tutorial001.py",
+      "bytes": 1432,
+      "sha256": "019a26f75f288635b7f5046b12e58858c0844e46ad1d524d760af7cb22bdbe5e"
+    },
+    {
+      "path": "docs_src/websockets_/tutorial002.py",
+      "bytes": 2855,
+      "sha256": "31648bf5a0dbea36535a39ddd25f79eeaa509441cded81234298e89f28d39d67"
+    },
+    {
+      "path": "docs_src/websockets_/tutorial002_non_an.py",
+      "bytes": 2798,
+      "sha256": "3c6e0f5ff954211492361591a7607b788adf0011226d8fadf120f34205a5f3ef"
+    },
+    {
+      "path": "docs_src/websockets_/tutorial003.py",
+      "bytes": 2549,
+      "sha256": "cd2cb212a5ece980adb8a47f279b9aea9a34785280d1451a027167ad49397e30"
+    },
+    {
+      "path": "docs_src/wsgi/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs_src/wsgi/tutorial001.py",
+      "bytes": 426,
+      "sha256": "9680bb4c1c9f27fda310b23b49958f43283f4ffb10ac54ac1e6ddc1b7833eb5f"
+    }
+  ]
+}
