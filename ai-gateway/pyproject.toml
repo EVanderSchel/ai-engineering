@@ -6,9 +6,9 @@ requires-python = ">=3.14,<3.15"
 # Direct dependencies; exact versions with checksums live in uv.lock. Install with `uv sync`.
 # Added by the steps that need them (the gateway service in step 2, PostgreSQL in step 4, ...).
 dependencies = [
-    "anthropic>=2.18.0",
-    "boto3>=1.44.21",
-    "fastapi>=0.166.0",
+    "anthropic>=2.20.0",
+    "boto3>=1.44.23",
+    "fastapi>=0.168.0",
     "httpx2>=2.18.1",
     "opentelemetry-api>=1.46.1",
     "opentelemetry-exporter-otlp-proto-http>=1.45.2",
@@ -22,12 +22,12 @@ dependencies = [
 
 [dependency-groups]
 lint = [
-    "ruff>=0.17.6",
+    "ruff>=0.17.7",
 ]
 dev = [
     "botocore[crt]>=1.44.21",
     "httpx>=0.29.0",
-    "openai>=3.66.0",
+    "openai>=3.68.0",
     "pytest>=9.2.0",
     { include-group = "lint" },
     { include-group = "classifier" },
@@ -42,8 +42,8 @@ classifier = [
 ]
 # Step 10 stage 4: a LangChain app run against both gateways (src/langchain_app.py); in dev so CI runs its tests.
 compare = [
-    "langchain-core==1.9.2",
-    "langchain-openai==1.8.8",
+    "langchain-core==1.9.4",
+    "langchain-openai==1.8.9",
 ]
 
 [tool.uv]
