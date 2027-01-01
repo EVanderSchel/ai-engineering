@@ -8,17 +8,17 @@
     "synth": "cdk synth --strict"
   },
   "devDependencies": {
-    "@swc/core": "^1.16.30",
+    "@swc/core": "^1.16.32",
     "@swc/jest": "^0.2.39",
     "@types/jest": "^30",
-    "@types/node": "^26.6.11",
-    "aws-cdk": "2.1149.0",
+    "@types/node": "^26.6.12",
+    "aws-cdk": "2.1152.0",
     "jest": "^30",
-    "tsx": "^4.23.0",
-    "typescript": "~7.0.2"
+    "tsx": "^4.23.16",
+    "typescript": "~7.1.2"
   },
   "dependencies": {
-    "aws-cdk-lib": "^2.278.0",
+    "aws-cdk-lib": "^2.279.0",
     "cdk-nag": "^3.1.0",
     "constructs": "^10.5.0"
   },
